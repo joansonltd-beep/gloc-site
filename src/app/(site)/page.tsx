@@ -27,7 +27,7 @@ export default async function Home() {
           <div className="home-invitation-copy">
             <h2>Talk through your insurance options</h2>
             <Link href="/book" className="button-gold">
-              Book a consultation <span aria-hidden>→</span>
+              Book a free financial assessment <span aria-hidden>→</span>
             </Link>
           </div>
         </section>
@@ -38,8 +38,8 @@ export default async function Home() {
           <div>
             <p>
               {settings.agentName} is a financial advisor serving Jamaica.
-              Joanson helps you compare options from multiple insurers and explains
-              how each option fits your needs.
+              Let’s compare options from different insurers and work through
+              how each one fits your needs.
             </p>
             <Link href="/about" className="button-text">
               More about Joanson <span aria-hidden>↗</span>

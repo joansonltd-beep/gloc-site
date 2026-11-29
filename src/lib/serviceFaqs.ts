@@ -3,14 +3,14 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     { question: "What does ‘cover’ mean?", answer: "‘Cover’ means the protection an insurance policy provides. It describes the events or expenses the policy can pay for, how much it may pay and the conditions that apply. When a policy states an amount of cover, that is an insured amount or benefit limit, not a promise to pay for every situation. For example, life insurance can pay a benefit when the insured person dies, while health insurance can help pay eligible medical bills. You may see the word in an insurer’s brochure or policy document." },
     {
       "question": "How much life insurance do I need?",
-      "answer": "Add up what your family would need if your income stopped: debts such as a mortgage or car loan, school fees, funeral costs and enough to pay for household bills for the years they would depend on you. Take away savings and any insurance you already have, excluding group insurance from work. What is left is the gap to fill. The life insurance calculator gives you a first figure. Then book a one-on-one consultation so you and Joanson can go through it together and you know exactly where you stand.",
+      "answer": "Add up what your family would need if your income stopped: debts such as a mortgage or car loan, school fees, funeral costs and enough to pay for household bills for the years they would depend on you. Take away savings and any insurance you already have, excluding group insurance from work. What is left is the gap to fill. The life insurance calculator gives you a first figure. Then book a free financial assessment so we can go through it together and you know exactly where you stand.",
       "links": [
         {
           "label": "Life insurance needs calculator",
           "href": "/tools#life-insurance"
         },
         {
-          "label": "Book a one-on-one consultation",
+          "label": "Book a free financial assessment",
           "href": "/book"
         }
       ]
@@ -29,11 +29,11 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "What happens if I miss a premium payment?",
-      "answer": "Most policies give a grace period, often about 30 days, during which your insurance stays in force. If the premium is still unpaid when it ends, the policy can lapse. A policy with a cash value may be able to use it to keep the insurance active for a while. Getting a lapsed policy reinstated can mean answering health questions again, so call your insurer or Joanson as soon as you know a payment will be late."
+      "answer": "Most policies give a grace period, often about 30 days, during which your insurance stays in force. If the premium is still unpaid when it ends, the policy can lapse. A policy with a cash value may be able to use it to keep the insurance active for a while. Getting a lapsed policy reinstated can mean answering health questions again, so contact your insurer or get in touch as soon as you know a payment will be late."
     },
     {
       "question": "Why would a life insurance claim be refused?",
-      "answer": "A claim can be refused if important information was missing from the application or if a policy exclusion applies. Answer every health question fully and honestly, including questions about earlier illness or treatment. Joanson goes through the exclusions with you before you apply, and the insurer assesses any claim under the contract."
+      "answer": "A claim can be refused if important information was missing from the application or if a policy exclusion applies. Answer every health question fully and honestly, including questions about earlier illness or treatment. We can go through what the policy does not include before you apply, and the insurer assesses any claim under the contract."
     },
     {
       "question": "Who should I name as my beneficiary?",
@@ -45,19 +45,19 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "How can I pay my premiums?",
-      "answer": "Options usually include salary deduction, an automatic bank deduction, or paying online or at a branch, monthly or less often. An automatic deduction makes a missed payment less likely. Tell Joanson what suits you and Joanson will set it up when you apply."
+      "answer": "Options usually include salary deduction, an automatic bank deduction, or paying online or at a branch, monthly or less often. An automatic deduction makes a missed payment less likely. Let’s discuss what suits you and check the payment options when you apply."
     },
     {
       "question": "How does my family make a claim?",
-      "answer": "They should contact the insurer or Joanson as soon as they can. The insurer will usually ask for a claim form, a certified copy of the death certificate, the policy details and ID and TRN for each beneficiary, and it may request medical records. Joanson can help the family gather the documents and follow up with the insurer."
+      "answer": "They should contact the insurer or get in touch as soon as they can. The insurer will usually ask for a claim form, a certified copy of the death certificate, the policy details and ID and TRN for each beneficiary, and it may request medical records. We can work through the documents your family needs and follow up with the insurer."
     },
     {
       "question": "What if I’m unhappy with how my insurer handles a claim?",
-      "answer": "Put your complaint to the insurer in writing first and ask for their final decision in writing. If it is still not resolved, you can complain to the Financial Services Commission at complaints@fscjamaica.org, with copies of your documents. Joanson can help you put the complaint together."
+      "answer": "Put your complaint to the insurer in writing first and ask for their final decision in writing. If it is still not resolved, you can complain to the Financial Services Commission at complaints@fscjamaica.org, with copies of your documents. We can work on putting the complaint together."
     },
     {
       "question": "Can you review my existing policy?",
-      "answer": "Yes. Bring your policy schedule and latest statement. Joanson will check how much insurance you have, how long it lasts, who your beneficiaries are and whether the premium can change, then compare that with what your family needs now."
+      "answer": "Yes. Bring your policy schedule and latest statement. Let’s check how much insurance you have, how long it lasts, who would receive a payment and whether the price can change. Then we can compare that with what your family needs now."
     },
     {
       "question": "What should I prepare to apply?",
@@ -103,7 +103,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "What if I’m unhappy with how my insurer handles a claim?",
-      "answer": "Put your complaint to the insurer in writing first and ask for their final decision in writing. If it is still not resolved, you can complain to the Financial Services Commission at complaints@fscjamaica.org, with copies of your documents. Joanson can help you put the complaint together."
+      "answer": "Put your complaint to the insurer in writing first and ask for their final decision in writing. If it is still not resolved, you can complain to the Financial Services Commission at complaints@fscjamaica.org, with copies of your documents. We can work on putting the complaint together."
     },
     {
       "question": "What documents should I prepare?",
@@ -113,7 +113,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
   "critical-illness": [
     {
       "question": "Does every serious diagnosis qualify?",
-      "answer": "No. The policy names the conditions it covers and defines each one, often including how severe it must be. Certain cancers, heart attack and stroke are commonly covered, but an early-stage cancer or a milder heart event may not meet the definition. Joanson goes through the definitions with you before you apply."
+      "answer": "No. The policy names the conditions it covers and defines each one, often including how severe it must be. Certain cancers, heart attack and stroke are commonly covered, but an early-stage cancer or a milder heart event may not meet the definition. We can go through the definitions together before you apply."
     },
     {
       "question": "How is the benefit paid?",
@@ -137,7 +137,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "How do I make a claim?",
-      "answer": "Contact the insurer or Joanson once you have a diagnosis. You will usually need a claim form and a report from your specialist confirming the diagnosis, with the test results it is based on. The insurer checks this against the policy definition before paying."
+      "answer": "Contact the insurer or get in touch once you have a diagnosis. You will usually need a claim form and a report from your specialist confirming the diagnosis, with the test results it is based on. The insurer checks this against the policy definition before paying."
     },
     {
       "question": "Will a condition I already have be covered?",
@@ -169,14 +169,14 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
   "pension-annuities": [
     {
       "question": "Where should retirement planning start?",
-      "answer": "With a number. Estimate what your household will need each month in retirement, then add up what you expect from NIS, any employer pension and your own savings. The difference is what you need to build. The retirement savings calculator gives a first estimate. Then book a one-on-one consultation so you and Joanson can go through it together and you know exactly where you stand.",
+      "answer": "With a number. Estimate what your household will need each month in retirement, then add up what you expect from NIS, any employer pension and your own savings. The difference is what you need to build. The retirement savings calculator gives a first estimate. Then book a free financial assessment so we can go through it together and you know exactly where you stand.",
       "links": [
         {
           "label": "Retirement savings calculator",
           "href": "/tools#retirement"
         },
         {
-          "label": "Book a one-on-one consultation",
+          "label": "Book a free financial assessment",
           "href": "/book"
         }
       ]
@@ -237,7 +237,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "Can I review what I already hold?",
-      "answer": "Yes. Bring statements and product documents so Joanson can discuss your existing arrangements, costs and goals."
+      "answer": "Yes. Bring statements and product documents so we can discuss your existing arrangements, costs and goals."
     }
   ],
   "motor": [
@@ -255,7 +255,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "Can I review my current motor policy?",
-      "answer": "Yes. Joanson can compare its benefits, exclusions, excesses and renewal terms with options suited to your current circumstances."
+      "answer": "Yes. We can compare its benefits, what is not included, the amount you pay towards a claim and the renewal terms with options suited to your circumstances."
     }
   ],
   "home": [
@@ -297,7 +297,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
   "group-employee-benefits": [
     {
       "question": "Which benefits can we offer our team?",
-      "answer": "The usual starting points are group life, group health and a group pension. Some employers add critical illness or accident benefits. You can start with one benefit and add others later. Joanson can talk through what matters most to your staff and what fits your budget."
+      "answer": "The usual starting points are group life, group health and a group pension. Some employers add critical illness or accident benefits. You can start with one benefit and add others later. Let’s talk through what matters most to your staff and what fits your budget."
     },
     {
       "question": "What affects the cost?",
@@ -329,7 +329,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "Can we review our existing plan?",
-      "answer": "Yes. Bring the benefit schedule, the latest renewal notice and any employee feedback you have. Joanson will look at what the plan costs, how it is used and where it falls short, then compare it with other options."
+      "answer": "Yes. Bring the benefit schedule, the latest renewal notice and any employee feedback you have. We can look at what the plan costs, how it is used and where it falls short, then compare it with other options."
     }
   ]
 };

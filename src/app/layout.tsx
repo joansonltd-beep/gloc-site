@@ -68,8 +68,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        {/* Cover the first paint only when this visit will show the intro. */}
+        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var p=location.pathname;if(p!=="/"&&p!=="/book")return;var preview=${process.env.INTRO_PREVIEW === "1"}&&new URLSearchParams(location.search).get("introPreview")==="1";if(!preview&&(matchMedia("(prefers-reduced-motion: reduce)").matches||sessionStorage.getItem("joanson-intro-v2-seen")))return;document.documentElement.dataset.joansonIntroPending="true";setTimeout(function(){delete document.documentElement.dataset.joansonIntroPending},4000)}catch(e){}})();` }} />
+      </head>
       <body className="min-h-full text-slate-900">
         {/* Google tag (gtag.js) ,  Google Ads conversion tracking.
             afterInteractive keeps the tag out of the critical rendering path

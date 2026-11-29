@@ -78,13 +78,13 @@ export default function ClusterHub({
         )}
       </header>
 
-      <p className="max-w-2xl text-slate-600">Joanson “Joey” Baptiste James helps you understand and compare options from multiple insurers across Jamaica. Joanson explains benefits, exclusions and costs so you can choose with confidence.</p>
+      <p className="max-w-2xl text-slate-600">Let’s compare your insurance options in Jamaica. We can work through the benefits, what is not included and the costs, so you can choose what suits your needs.</p>
       {!linesLast && lineCards}
 
       <section className="space-y-12">{children}</section>
 
       {linesLast && lineCards}
-      <section className="bg-brand p-6 text-white"><h2 className="text-xl font-semibold">Talk through your options</h2><Link href="/book" className="button-gold mt-4">Book a consultation</Link></section>
+      <section className="bg-brand p-6 text-white"><h2 className="text-xl font-semibold">Talk through your options</h2><Link href="/book" className="button-gold mt-4">Book a free financial assessment</Link></section>
     </div>
   );
 }

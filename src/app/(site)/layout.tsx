@@ -120,7 +120,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
             </div>
             <div className="footer-links">
               <Link href="/about">About Joanson</Link>
-              <Link href="/book">Book a consultation</Link>
+              <Link href="/book">Book a free financial assessment</Link>
               <Link href="/contact">Get in touch</Link>
               <a href={buildWhatsAppLink(settings.whatsappNumber, "Hi, I would like to discuss my insurance options.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
               <Link href="/brochures">Product documents</Link>

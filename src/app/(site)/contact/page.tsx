@@ -7,7 +7,7 @@ import { Chat, Mobile, Facebook, Instagram } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Joanson | Financial Advisor Jamaica",
   description:
-    "Contact Joanson “Joey” Baptiste James for independent insurance guidance across Jamaica. Call me, message me on WhatsApp or book a consultation.",
+    "Contact Joanson “Joey” Baptiste James for independent insurance guidance across Jamaica. Call me, message me on WhatsApp or book a free financial assessment.",
   alternates: { canonical: "/contact" },
 });
 export default async function ContactPage() {
@@ -83,7 +83,7 @@ export default async function ContactPage() {
         ))}
       </div>
       <Link href="/book" className="button-primary">
-        Book a consultation <span aria-hidden>↗</span>
+        Book a free financial assessment <span aria-hidden>↗</span>
       </Link>
     </div>
   );

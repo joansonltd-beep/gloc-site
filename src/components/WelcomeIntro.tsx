@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { logoOutline } from "@/lib/logo-outline";
 import { jamaicaOutline } from "@/lib/jamaica-outline";
 
@@ -23,8 +23,9 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   const [active, setActive] = useState(0);
   const [run, setRun] = useState(0);
   const [reduced, setReduced] = useState(false);
+  const [transition, setTransition] = useState("mixed");
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     setVisible(false);
     setPreview(false);
     if (!eligiblePage) return;
@@ -49,6 +50,12 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     setVisible(true);
   }, [previewEnabled, pathname, eligiblePage]);
 
+  useLayoutEffect(() => {
+    // React flushes the setup state before paint, so the intro replaces the
+    // initial black cover without revealing the page between them.
+    delete document.documentElement.dataset.joansonIntroPending;
+  }, [visible, pathname]);
+
   useEffect(() => {
     if (!visible || !playing) return;
     const timer = window.setTimeout(() => {
@@ -63,7 +70,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   if (!eligiblePage || !visible) return null;
 
   return (
-    <aside className="welcome-intro" aria-label="Website introduction" data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active}>
+    <aside className="welcome-intro" aria-label="Website introduction" data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition={transition}>
       <div key={run} className="intro-frames" aria-hidden="true">
         {slides.map(slide => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo}>
@@ -86,11 +93,15 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
               {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${6800 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
             <div className="intro-name-lockup">
+
+              <span className={brandClassName}>Joa<span className="intro-first-n">n
+                <span className="intro-map-logo">
               <svg className="intro-logo" viewBox={logoOutline.viewBox} aria-hidden="true">
                 <image className="intro-logo-colour" href="/brand/joanson-pillars-green-yellow-black.png" width="160" height="160" />
                 {logoOutline.paths.map((d, i) => <path key={i} d={d} fill="none" stroke="white" strokeWidth="1.5" strokeLinejoin="round" pathLength="1" />)}
               </svg>
-              <span className={brandClassName}>Joanson</span>
+                </span>
+              </span>son</span>
             </div>
           </div>
           <div className="intro-brand-signoff">
@@ -101,6 +112,12 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
       </div>
       {preview ? <nav className="intro-preview-controls" aria-label="Intro preview controls">
         {words.map((word, index) => <button key={word} type="button" aria-pressed={!playing && active === index} onClick={() => { setPlaying(false); setActive(index); }}>{word}</button>)}
+        <label className="intro-transition-picker">Transition <select value={transition} onChange={event => { setTransition(event.target.value); setRun(value => value + 1); setPlaying(true); }} disabled={reduced}>
+          <option value="mixed">Different on each slide</option>
+          <option value="dissolve">Soft dissolve</option>
+          <option value="slide">Sideways slide</option>
+          <option value="wipe">Clean wipe</option>
+        </select></label>
         <button type="button" className="intro-play" disabled={reduced} onClick={() => { setRun(value => value + 1); setPlaying(true); }}>Play intro</button>
         <button type="button" onClick={() => setVisible(false)}>Close preview</button>
       </nav> : <button type="button" className="intro-skip" onClick={() => setVisible(false)}>Skip intro</button>}

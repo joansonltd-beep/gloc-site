@@ -1,5 +1,7 @@
 export function plainInsuranceText(text: string): string {
   return text
+    .replace(/\bconsultations\b/gi, match => match[0] === 'C' ? 'Free financial assessments' : 'free financial assessments')
+    .replace(/\bconsultation\b/gi, match => match[0] === 'C' ? 'Free financial assessment' : 'free financial assessment')
     .replace(/Health Card\s*&\s*Health Insurance/g, 'Health Insurance')
     .replace(/\bhealth card\b/gi, match => match[0] === 'H' ? 'Health Insurance' : 'health insurance')
     .replace(/\bfree cover limit\b/gi, 'limit for joining without medical evidence')

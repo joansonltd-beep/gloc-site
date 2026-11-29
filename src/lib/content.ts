@@ -281,8 +281,8 @@ export const LINE_DETAILS: LineDetail[] = [
     slug: "life-insurance",
     clusterKey: "protect",
     title: "Life Insurance",
-    tagline: "Help your family meet everyday commitments, education costs and debts when you die. Compare life insurance options in Jamaica with independent guidance from Joanson.",
-    what: ["Life insurance can provide a payment to your chosen beneficiaries if the policy conditions are met. Joanson helps you compare insurance amounts, policy duration, exclusions and premiums across insurer options."],
+    tagline: "Help your family meet everyday commitments, education costs and debts when you die. Compare life insurance options in Jamaica with independent guidance along the way.",
+    what: ["Life insurance can provide a payment to your chosen beneficiaries if the policy conditions are met. We can compare insurance amounts, policy duration, exclusions and premiums across insurer options."],
     why: [
       "Review who depends on your income.",
       "Consider the insurance you already have.",
@@ -295,7 +295,7 @@ export const LINE_DETAILS: LineDetail[] = [
     clusterKey: "protect",
     title: "Health Insurance",
     tagline: "Understand your medical insurance and compare health insurance options in Jamaica, including benefits, limits and your share of the costs.",
-    what: ["Health insurance can help with eligible medical expenses. Joanson helps you compare hospital and outpatient benefits, prescriptions, provider arrangements and exclusions alongside any employer insurance."],
+    what: ["Health insurance can help with eligible medical expenses. We can compare hospital and outpatient benefits, prescriptions, provider arrangements and exclusions alongside any employer insurance."],
     why: [
       "Read the exclusions as well as the benefits.",
       "Check deductibles and annual limits.",
@@ -308,7 +308,7 @@ export const LINE_DETAILS: LineDetail[] = [
     clusterKey: "protect",
     title: "Critical Illness Insurance",
     tagline: "Compare critical illness insurance in Jamaica to help plan for household expenses and recovery after a covered serious illness.",
-    what: ["Critical illness insurance may pay a benefit when an illness meets the policy definition. Joanson helps you compare covered conditions, benefit amounts, waiting periods and how it works with life and health insurance."],
+    what: ["Critical illness insurance may pay a benefit when an illness meets the policy definition. We can compare covered conditions, benefit amounts, waiting periods and how it works with life and health insurance."],
     why: [
       "Check the exact definitions of covered conditions.",
       "Ask about waiting and survival periods.",
@@ -321,7 +321,7 @@ export const LINE_DETAILS: LineDetail[] = [
     clusterKey: "protect",
     title: "Personal Accident Insurance",
     tagline: "Compare personal accident insurance in Jamaica for specified injuries, disability or accidental death, with practical guidance on benefits and exclusions.",
-    what: ["Personal accident insurance may provide benefits for specified accidental injuries, disability or death. Joanson helps you understand the benefit schedule, occupation requirements and how it complements your existing insurance."],
+    what: ["Personal accident insurance may provide benefits for specified accidental injuries, disability or death. We can work through the benefit schedule, occupation requirements and how it complements your existing insurance."],
     why: [
       "Ask which activities are excluded.",
       "Check how benefits are calculated.",
@@ -334,7 +334,7 @@ export const LINE_DETAILS: LineDetail[] = [
     clusterKey: "grow",
     title: "Pensions and Annuities",
     tagline: "Review retirement planning options in Jamaica. Compare pension and annuity arrangements, contributions, fees and access to your money.",
-    what: ["Retirement planning connects your future income needs with the savings and benefits already in place. Joanson helps you compare pension and annuity options, including contribution arrangements and income choices."],
+    what: ["Retirement planning connects your future income needs with the savings and benefits already in place. We can compare pension and annuity options, including contribution arrangements and income choices."],
     why: [
       "Include your household and care commitments.",
       "Ask about fees and access to your money.",
@@ -347,7 +347,7 @@ export const LINE_DETAILS: LineDetail[] = [
     clusterKey: "grow",
     title: "Investments and Mutual Funds",
     tagline: "Compare investment and mutual fund options in Jamaica based on your goals, time horizon, fees, access needs and tolerance for risk.",
-    what: ["Investment funds pool money under a defined strategy. Joanson helps you understand options, costs and risk so you can assess how they fit your goals alongside emergency savings and other commitments."],
+    what: ["Investment funds pool money under a defined strategy. We can work through options, costs and risk so you can assess how they fit your goals alongside emergency savings and other commitments."],
     why: [
       "Read the fund documents and fees.",
       "Understand that investment values can fall.",
@@ -360,7 +360,7 @@ export const LINE_DETAILS: LineDetail[] = [
     clusterKey: "business",
     title: "Group insurance",
     tagline: "Compare group life, health and pension options in Jamaica. Build employee benefits around your team’s needs and a budget your business can maintain.",
-    what: ["Group insurance brings life, health and pension benefits into your employee planning. Joanson helps business owners compare insurer options, eligibility, contributions and administration requirements."],
+    what: ["Group insurance brings life, health and pension benefits into your employee planning. We can compare insurer options, eligibility, contributions and administration requirements."],
     why: [
       "Ask who can join and when insurance begins.",
       "Understand employer and employee contributions.",

@@ -12,7 +12,7 @@ export const contactWindows = ["Morning (8 am to noon)", "Afternoon (noon to 4 p
 export const coverStatuses = ["Don't understand insurance", "Don't have but considering", "Don't have and not considering", "Have coverage", "Have some coverage", "Not sure"] as const;
 export const timeframes = ["Within a month", "In the next few months", "Just exploring"] as const;
 export const contactMethods = ["Phone", "WhatsApp", "iMessage", "Email"] as const;
-export const enquiryEntries = ["Coverage finder", "Consultation request", "Coverage enquiry", "Term insurance enquiry", "Group benefits enquiry", "Market survey"] as const;
+export const enquiryEntries = ["Coverage finder", "Financial assessment request", "Conversation request", "Consultation request", "Coverage enquiry", "Term insurance enquiry", "Group benefits enquiry", "Market survey"] as const;
 export type EnquiryEntry = typeof enquiryEntries[number];
 export const enquiryConsent = "I agree that Joanson Baptiste James may use these details to respond to my enquiry by my chosen contact method.";
 
@@ -45,7 +45,7 @@ export function parseEnquiry(body: Record<string, unknown>) {
   const timeframe = enquiryChoice(body.timeframe, timeframes);
   const method = enquiryChoice(body.method, contactMethods);
   const entry = enquiryChoice(body.entry, enquiryEntries);
-  const consultation = entry === "Consultation request";
+  const consultation = ["Financial assessment request", "Conversation request", "Consultation request"].includes(entry);
   const messagingPermission = consultation ? enquiryChoice(body.messagingPermission, ["Yes", "No"]) : "";
   const incomeOmitted = consultation && body.incomeType === undefined && body.incomeAmount === undefined && body.incomeFrequency === undefined;
   const timeframeOmitted = consultation && body.timeframe === undefined;
