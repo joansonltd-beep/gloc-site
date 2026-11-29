@@ -1,6 +1,7 @@
 "use client";
 
 import { plainInsuranceText } from "@/lib/plain-insurance-text";
+import { trackBookingConversion } from "@/lib/booking-conversion";
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type InputHTMLAttributes } from "react";
@@ -17,8 +18,8 @@ type Question = {
   attributes?: InputHTMLAttributes<HTMLInputElement>;
 };
 
-export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverage finder", name = "", survey }: {
-  age?: string; goal?: string; entry?: EnquiryEntry; name?: string; survey?: Answers;
+export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverage finder", name = "", survey, conversionSendTo }: {
+  age?: string; goal?: string; entry?: EnquiryEntry; name?: string; survey?: Answers; conversionSendTo?: string;
 }) {
   const [values, setValues] = useState<Record<string, string>>({ name, goal });
   const [schedule, setSchedule] = useState<Record<string, string[]>>({ contactDays: [], contactWindows: [] });
@@ -109,9 +110,10 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
         signal: AbortSignal.timeout(15000),
       });
       const result = await response.json();
-      if (response.ok && result.saved) {
+      if (response.ok && result.saved === true) {
         focusOnChange.current = true;
         setStatus("sent");
+        if (conversionSendTo) trackBookingConversion(conversionSendTo, requestId.current);
       } else {
         setStatus("error");
       }
