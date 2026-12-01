@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import ts from 'typescript';
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const {NextRequest,NextResponse}=require('next/server');
+const load=async source=>import('data:text/javascript;base64,'+Buffer.from(ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ES2022}}).outputText).toString('base64'));
+const session=await load(readFileSync('src/lib/dashboard/session.ts','utf8'));
+let bucket={count:0,until:0};class Conflict extends Error{}
+globalThis.gatewayTest={NextResponse,...session,Conflict,readDocument:async()=>({value:bucket,etag:'test'}),writeDocument:async(_,value)=>{bucket=value;}};
+let source=readFileSync('src/app/quote-desk/[[...path]]/route.ts','utf8').replace(/import \{ NextRequest, NextResponse \} from 'next\/server';/, 'const {NextResponse}=globalThis.gatewayTest;').replace(/import \{ issueSession, passwordMatches, validSession \} from '@\/lib\/dashboard\/session';/,'const {issueSession,passwordMatches,validSession}=globalThis.gatewayTest;').replace(/import \{ readDocument, writeDocument, Conflict \} from '@\/lib\/dashboard\/storage';/,'const {readDocument,writeDocument,Conflict}=globalThis.gatewayTest;');
+const route=await load(source);
+process.env.DASHBOARD_PASSWORD='test-only-secret-12345';process.env.QUOTES_BACKEND_KEY='backend-test-only';process.env.QUOTES_BACKEND_URL='https://test.tail0000.ts.net:8443';
+const host='quotes.joansonbjames.com',cookie=session.issueSession(process.env.DASHBOARD_PASSWORD,host);
+let calls=0,last;
+globalThis.fetch=async(url,options)=>{calls++;last={url:String(url),options};return new Response('%PDF-test',{headers:{'content-type':'application/pdf'}});};
+const req=(path,method='GET',extra={})=>new NextRequest('https://'+host+'/quote-desk'+path,{method,headers:{host,...extra},...(method==='POST'?{body:'password=test-only-secret-12345'}:{})});
+const ctx=(...path)=>({params:Promise.resolve({path})});
+assert.match(await(await route.GET(req('/'),ctx())).text(),/Sign in with your dashboard password/);assert.equal(calls,0);
+assert.equal((await route.POST(req('/jobs','POST'),ctx('jobs'))).status,401);assert.equal(calls,0);
+assert.equal((await route.GET(new NextRequest('https://www.joansonbjames.com/quote-desk',{headers:{host:'www.joansonbjames.com'}}),ctx())).status,404);
+assert.equal((await route.POST(req('/jobs','POST',{cookie:'joanson_quotes_session='+cookie,origin:'https://evil.example'}),ctx('jobs'))).status,403);
+const res=await route.GET(req('/pdf?a=1','GET',{cookie:'joanson_quotes_session='+cookie+'; joanson_dashboard_session=do-not-forward; csrf=keep',range:'bytes=0-99'}),ctx('pdf'));
+assert.equal(res.status,200);assert.equal(await res.text(),'%PDF-test');assert.equal(res.headers.get('cache-control'),'private, no-store');assert.equal(last.url,'https://test.tail0000.ts.net:8443/pdf?a=1');assert.equal(last.options.headers.get('authorization'),'Bearer backend-test-only');assert.equal(last.options.headers.get('cookie'),'csrf=keep');assert.equal(last.options.headers.get('range'),'bytes=0-99');
+const sign=await route.POST(req('/_quotes/login','POST',{origin:'https://'+host}),ctx('_quotes','login'));assert.equal(sign.status,303);assert.match(sign.headers.get('set-cookie'),/Secure/);assert.match(sign.headers.get('set-cookie'),/HttpOnly/);assert.equal(bucket.count,1);
+bucket.count=10;assert.equal((await route.POST(req('/_quotes/login','POST',{origin:'https://'+host}),ctx('_quotes','login'))).status,429);
+globalThis.fetch=async()=>new Response(null,{status:302,headers:{location:'https://evil.example'}});assert.equal((await route.GET(req('/','GET',{cookie:'joanson_quotes_session='+cookie}),ctx())).status,502);
+console.log('Passed gateway host/session/CSRF/rate-limit checks, streamed PDF, query/Range, secret-cookie isolation and redirect confinement.');
