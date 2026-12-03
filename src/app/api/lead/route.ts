@@ -77,7 +77,15 @@ export async function POST(request: Request): Promise<Response> {
         : /cache|max.?age/i.test(message) ? 'storage-cache-setting'
         : /fetch|network|timeout/i.test(message) ? 'storage-connection'
         : /precondition|conflict/i.test(message) ? 'storage-conflict' : 'storage-unavailable';
-      console.error('[enquiry] save failed', { category });
+      let detail = message;
+      for (const value of Object.values(enquiry)) {
+        if (typeof value === 'string' && value.length > 3) detail = detail.split(value).join('[redacted]');
+      }
+      for (const [key, value] of Object.entries(process.env)) {
+        if (/TOKEN|PASSWORD|SECRET|KEY/.test(key) && value && value.length > 3) detail = detail.split(value).join('[redacted]');
+      }
+      detail = detail.replace(/https?:\/\/[^\s]+/g, '[url]').slice(0, 500);
+      console.error('[enquiry] save failed', { category, detail });
       return Response.json({ ok: false }, { status: 503 });
     }
   }
