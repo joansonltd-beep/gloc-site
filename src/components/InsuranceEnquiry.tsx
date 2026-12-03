@@ -200,7 +200,7 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
           {status === "sending" ? "Sending…" : consultation ? "Send request" : last ? "Send enquiry" : "Continue"}
         </button>
       </div>
-      {status === "error" && <p role="alert" className="mt-4 text-sm text-flame">Your enquiry could not be saved. Your answers are still here. Check your details and try again.</p>}
+      {status === "error" && <p role="alert" className="mt-4 text-sm text-flame">Your enquiry could not be sent. Your answers are still here. Please try again shortly.</p>}
     </form>
   );
 }

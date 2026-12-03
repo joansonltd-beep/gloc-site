@@ -69,7 +69,15 @@ export async function POST(request: Request): Promise<Response> {
     try {
       await saveEnquiry(enquiry);
       return Response.json({ ok: true, saved: true }, { status: 201 });
-    } catch {
+    } catch (error) {
+      // Log only fixed diagnostic categories, never submitted details or credentials.
+      const message = error instanceof Error ? error.message : '';
+      const category = /credentials|token|oidc/i.test(message) ? 'storage-authentication'
+        : /403|forbidden|access denied/i.test(message) ? 'storage-permission'
+        : /cache|max.?age/i.test(message) ? 'storage-cache-setting'
+        : /fetch|network|timeout/i.test(message) ? 'storage-connection'
+        : /precondition|conflict/i.test(message) ? 'storage-conflict' : 'storage-unavailable';
+      console.error('[enquiry] save failed', { category });
       return Response.json({ ok: false }, { status: 503 });
     }
   }
