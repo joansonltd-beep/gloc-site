@@ -197,7 +197,7 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
         {!consultation && step > 0 && <button type="button" className="button-text" disabled={status === "sending"} onClick={() => go(step - 1)}>Back</button>}
         {!consultation && optional && <button type="button" className="button-text" onClick={() => { update(key, ""); go(step + 1); }}>Skip</button>}
         <button type="submit" disabled={!ready || status === "sending"} className="button-primary ml-auto disabled:opacity-50">
-          {status === "sending" ? "Sending…" : consultation ? "Send request" : last ? "Send enquiry" : "Continue"}
+          {status === "sending" ? "Sending…" : consultation ? "Start conversation" : last ? "Send enquiry" : "Continue"}
         </button>
       </div>
       {status === "error" && <p role="alert" className="mt-4 text-sm text-flame">Your enquiry could not be sent. Your answers are still here. Please try again shortly.</p>}
