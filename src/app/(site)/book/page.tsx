@@ -6,8 +6,8 @@ import { getSiteSettings } from "@/lib/siteData";
 import { buildWhatsAppLink } from "@/config/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Request a free financial assessment",
-  description: "Request a free financial assessment with Joanson Baptiste James about insurance in Jamaica. Share a few details and choose when to be contacted.",
+  title: "Let's talk.",
+  description: "Let's talk about your goals and what it will take financially to achieve them. Share a little about yourself to arrange a conversation.",
   alternates: { canonical: "/book" },
 });
 
@@ -17,9 +17,10 @@ export default async function BookPage() {
   return (
     <div className="mx-auto max-w-2xl">
       <header>
-        <h1 className="mt-2 text-3xl font-semibold">Request a free financial assessment</h1>
-        <p className="mt-3">Let’s take the first step towards a more secure financial future. Your free financial assessment is a chance to review your insurance needs, retirement goals and what fits your budget. Share a little about yourself and what you would like help with below.</p>
-        <p className="mt-3">When you&apos;re finished, tap <strong>Send request</strong>. I will contact you within 48 hours to arrange a suitable time. If you would like to contact me right away, you can <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a> me.</p>
+        <h1 className="mt-2 text-3xl font-semibold">Let&apos;s talk.</h1>
+        <p className="mt-3">Don’t worry, our conversation isn’t about reviewing insurance needs. It’s about identifying your goals, working out what you need financially to achieve them, and starting on the right path to financial success. I’ll be with you from start to finish. After all, I’m your agent for Life™.</p>
+        <p className="mt-3">Share a little about yourself and tap <strong>Send request</strong>. Just like that, you’ve taken the first step on that journey. If you would like to contact me right away, you can <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a> me.</p>
+        <p className="mt-3"><strong>NB:</strong> I’m unavailable during Sabbath hours.</p>
         <p className="mt-3">Sending a request does not create an obligation to buy insurance.</p>
       </header>
       <InsuranceEnquiry entry="Financial assessment request" conversionSendTo="AW-18282133568/QM1DCMyU7sccEMDwzI1E" />

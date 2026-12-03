@@ -8,7 +8,8 @@ import { jamaicaOutline } from "@/lib/jamaica-outline";
 
 const slides = [
   { word: "Life", photo: "life", alt: "A family spending time together at home" },
-  { word: "Health and Critical Illness", photo: "health", alt: "A patient talking with her doctor" },
+  { word: "Health", photo: "health-doctor", alt: "A Black female doctor wearing a white coat and stethoscope" },
+  { word: "Critical Illness", photo: "critical-illness-care", alt: "A healthcare professional caring for a patient in a hospital bed" },
   { word: "Pension and Retirement Plans", photo: "pensions-couple", alt: "An older Black couple smiling together outdoors" },
   { word: "Group Coverage", photo: "group", alt: "Three colleagues wearing matching red and grey work uniforms" },
 ];
@@ -23,7 +24,6 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   const [active, setActive] = useState(0);
   const [run, setRun] = useState(0);
   const [reduced, setReduced] = useState(false);
-  const [transition, setTransition] = useState("mixed");
 
   useLayoutEffect(() => {
     setVisible(false);
@@ -61,7 +61,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     const timer = window.setTimeout(() => {
       if (preview) { setPlaying(false); setActive(slides.length); }
       else setVisible(false);
-    }, 12300);
+    }, 13900);
     const dismiss = () => { if (!preview) setVisible(false); };
     window.addEventListener("keydown", dismiss, { once: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };
@@ -70,12 +70,12 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   if (!eligiblePage || !visible) return null;
 
   return (
-    <aside className="welcome-intro" aria-label="Website introduction" data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition={transition}>
+    <aside className="welcome-intro" aria-label="Website introduction" data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
       <div key={run} className="intro-frames" aria-hidden="true">
         {slides.map(slide => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo}>
             <div className="intro-image"><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
-            <span className={`intro-slide-label ${taglineClassName}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "health" ? <>Health and<br />Critical Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
+            <span className={`intro-slide-label ${taglineClassName}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
           </div>
         ))}
         <div className="intro-slide intro-brand">
@@ -90,7 +90,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
               </g>
               <path className="intro-coastline intro-coastline-north" pathLength="1" d={jamaicaOutline.north} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
               <path className="intro-coastline intro-coastline-south" pathLength="1" d={jamaicaOutline.south} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
-              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${6800 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
+              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${8400 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
             <div className="intro-name-lockup">
 
@@ -112,12 +112,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
       </div>
       {preview ? <nav className="intro-preview-controls" aria-label="Intro preview controls">
         {words.map((word, index) => <button key={word} type="button" aria-pressed={!playing && active === index} onClick={() => { setPlaying(false); setActive(index); }}>{word}</button>)}
-        <label className="intro-transition-picker">Transition <select value={transition} onChange={event => { setTransition(event.target.value); setRun(value => value + 1); setPlaying(true); }} disabled={reduced}>
-          <option value="mixed">Different on each slide</option>
-          <option value="dissolve">Soft dissolve</option>
-          <option value="slide">Sideways slide</option>
-          <option value="wipe">Clean wipe</option>
-        </select></label>
+        <span>Soft dissolve</span>
         <button type="button" className="intro-play" disabled={reduced} onClick={() => { setRun(value => value + 1); setPlaying(true); }}>Play intro</button>
         <button type="button" onClick={() => setVisible(false)}>Close preview</button>
       </nav> : <button type="button" className="intro-skip" onClick={() => setVisible(false)}>Skip intro</button>}
