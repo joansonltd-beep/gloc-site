@@ -1,0 +1,36 @@
+// Opens only the fixed Joanson Leads spreadsheet.
+// Bound to Joanson™ Leads. Never return rows or accept unsigned requests.
+function doPost(e) {
+  var lock = LockService.getScriptLock();
+  try {
+    var envelope = JSON.parse(e.postData.contents);
+    var secret = PropertiesService.getScriptProperties().getProperty('BOOKING_SHEET_WEBHOOK_SECRET');
+    if (!secret || typeof envelope.payload !== 'string' || envelope.payload.length > 16384 || typeof envelope.timestamp !== 'number' || Math.abs(Date.now()-envelope.timestamp)>300000) throw Error('Rejected');
+    var expected = Utilities.computeHmacSha256Signature(envelope.timestamp+'.'+envelope.payload,secret).map(function(b){return ('0'+((b+256)%256).toString(16)).slice(-2);}).join('');
+    if (typeof envelope.signature !== 'string' || envelope.signature.length !== expected.length) throw Error('Rejected');
+    var difference=0;
+    for(var i=0;i<expected.length;i++) difference |= expected.charCodeAt(i)^envelope.signature.charCodeAt(i);
+    if(difference) throw Error('Rejected');
+    var data=JSON.parse(envelope.payload);
+    if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.name || !data.phone) throw Error('Rejected');
+    lock.waitLock(10000);
+    var sheet=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s').getSheetByName('Leads');
+    if(!sheet || sheet.getRange('B5').getValue()!=='Name' || sheet.getRange('AC5').getValue()!=='Request ID') throw Error('Sheet changed');
+    var last=sheet.getLastRow();
+    if(last>=6 && sheet.getRange(6,29,last-5,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
+    var receivedAt=new Date().toISOString();
+    var list=function(value){return Array.isArray(value)?value.join(', '):'';};
+    var row=[data.name,data.phone,data.email,data.emailConsent?'Permission given':'Permission not given',data.dateOfBirth,data.employment,data.employmentBasis,data.incomeAmount,data.incomeType,data.incomeFrequency,data.goal,data.currentCover,data.method,data.messagingPermission,list(data.contactDays),list(data.contactWindows),data.notes,'New lead','','',data.company,data.headcount,data.coverAmount,data.purpose,data.entry,receivedAt,receivedAt,data.requestId,'1',JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
+    // Prefix strings so spreadsheet formulas in visitor input remain literal text.
+    row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
+    sheet.getRange(Math.max(6,last+1),2,1,30).setValues([row]);
+    SpreadsheetApp.flush();
+    return reply({ok:true,saved:true,requestId:data.requestId});
+  } catch(error) {
+    return reply({ok:false,saved:false});
+  } finally {
+    if(lock.hasLock()) lock.releaseLock();
+  }
+}
+function doGet(){return reply({ok:true,service:'Joanson booking intake'});}
+function reply(body){return ContentService.createTextOutput(JSON.stringify(body)).setMimeType(ContentService.MimeType.JSON);}

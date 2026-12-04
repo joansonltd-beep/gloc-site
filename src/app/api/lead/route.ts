@@ -9,6 +9,7 @@
 
 import { sameOrigin } from '@/lib/dashboard/auth';
 import { saveEnquiry } from '@/lib/dashboard/lead-desk/workspace';
+import { saveBookingToSheet } from '@/lib/booking-sheet';
 import { parseEnquiry } from '@/lib/insurance-enquiry';
 import { surveyLead } from '@/lib/market-survey';
 
@@ -67,7 +68,11 @@ export async function POST(request: Request): Promise<Response> {
     const enquiry = parseEnquiry(lead);
     if (!enquiry) return Response.json({ ok: false }, { status: 400 });
     try {
-      await saveEnquiry(enquiry);
+      if (['Financial assessment request','Conversation request','Consultation request'].includes(enquiry.entry) && process.env.BOOKING_SHEET_WEBHOOK_URL) {
+        await saveBookingToSheet(enquiry);
+      } else {
+        await saveEnquiry(enquiry);
+      }
       return Response.json({ ok: true, saved: true }, { status: 201 });
     } catch (error) {
       // Log only fixed diagnostic categories, never submitted details or credentials.
