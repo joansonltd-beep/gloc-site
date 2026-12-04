@@ -5,6 +5,7 @@ Owner request: build63 pages in batches of7. Preview only. Never push this branc
 Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1.7.
 
 ## Owner-approved copy exceptions
+- Why plan this with Joanson strip focuses on a patient, educational conversation with a Financial Advisor, goals, suitability and the reason for a recommendation. Carrier names removed from this strip.
 - Brochure form uses Phone Number, with optional unticked WhatsApp permission. Permission is saved explicitly in the visible Consent cell and full record.
 - Main hero CTA reads Learn More on all pages; its page-specific WhatsApp destination is retained.
 - Keep the supplied wording otherwise exact.
