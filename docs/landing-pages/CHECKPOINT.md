@@ -145,3 +145,8 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Commit87e2d1e pushedmainandpreview. TypeScriptand63route/formvalidationpassed.
 - Vercelidentityverificationcompleted. Olderduplicatepromotioncancelled; newestmainproductionreleasequeued automatically. Actualpublicdomainverificationpending; donotassumepreviewstatusmeanslive.
 - Liveverificationcomplete: production87e2d1e servesall63pages. Everyproductcard hasTalkaboutmyoptions linking/book directlyunderGetthisbrochure; allgenericWhatsAppactionsrenderWhatsapphimnow withnowunderlined. All63liveHTTPchecks passed. BrochurePDFURL404; bothQRratesheetPNGURLs200. TypeScript/bookingconversion/Sheetreceivertests passed. ConsolidatedreviewPDFcommitted77e27f0andpushedpreviewbranch. RemainingownerreviewitemsareinthePDF; no morelandingbatchesremain.
+
+## Bulwark branding update
+- Owner requested Advisor orange across branding and discreet About employment note. Sampled suppliedlogo dominantorangeRGB233,118,52/#e97634.
+- Sharedstatic/cyclingtaglines, loadingcaption andbookingbrandwordupdated; Lifecoloursretained. Fixedmain/footerblacktextoverrides; browserconfirmedallthreeAboutpageAdvisorinstancesorange.
+- About nowincludes P.S. I am employed with Bulwark Insurance Agency. outsidecollapsedbiography. TypeScriptpassed. Publishingrequestedsiteupdateunderexistingliveworkflow.

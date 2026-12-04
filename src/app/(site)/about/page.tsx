@@ -63,6 +63,7 @@ export default async function AboutPage() {
           )}
         </LearnMore>
       </div>
+      <p className="text-sm">P.S. I am employed with Bulwark Insurance Agency.</p>
       <Link href="/book" className="button-primary">Start a conversation</Link>
     </div>
   );
