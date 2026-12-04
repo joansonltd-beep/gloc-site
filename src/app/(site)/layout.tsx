@@ -2,7 +2,8 @@ import BrandTagline from "@/components/BrandTagline";
 import WelcomeIntro from "@/components/WelcomeIntro";
 import PublicPageImage from "@/components/PublicPageImage";
 import Image from "next/image";
-import { Archivo, Barlow_Semi_Condensed, DM_Sans, Syne, Outfit, Dancing_Script } from "next/font/google";
+import { Archivo, Barlow_Semi_Condensed, DM_Sans, Syne, Dancing_Script } from "next/font/google";
+import localFont from "next/font/local";
 import Link from "next/link";
 import Script from "next/script";
 const GOOGLE_ADS_ID="AW-18282133568";
@@ -15,7 +16,7 @@ import { SiteSettingsProvider } from "@/components/SiteSettingsProvider";
 import { getSiteSettings } from "@/lib/siteData";
 import { SITE_URL } from "@/lib/siteUrl";
 
-const introTaglineFont = Outfit({ weight: ["400", "600"], subsets: ["latin"], display: "swap" });
+const introTaglineFont = localFont({ src: [{ path: "./fonts/outfit-latin.woff2", weight: "100 900" }, { path: "./fonts/outfit-latin-ext.woff2", weight: "100 900" }], display: "swap" });
 const introLifeFont = Dancing_Script({ weight: "600", subsets: ["latin"], display: "swap" });
 
 const wordmarkFont = Syne({ weight: "700", subsets: ["latin"], display: "swap" });
