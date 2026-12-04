@@ -1204,3 +1204,9 @@ body { background: #fff; }
 /* Keep both people visible in the Health consultation on narrow screens. */
 .intro-slide-health-doctor .intro-image img { object-position:55% center; }
 @media(max-width:600px) { .intro-slide-health-doctor .intro-image img { object-fit:contain; } }
+
+/* Centre the visible tagline beneath Joanson, rather than its hidden options. */
+.header-brand-copy { justify-items:center; }
+.header-service-slot { position:relative; display:inline-block; }
+.header-service-word { position:absolute; left:0; top:0; }
+.header-service-word[data-active="true"] { position:relative; }
