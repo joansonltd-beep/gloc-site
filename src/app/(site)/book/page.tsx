@@ -20,7 +20,7 @@ export default async function BookPage() {
         <h1 className="mt-2 text-3xl font-semibold">Let&apos;s talk.</h1>
         <p className="mt-3">Don’t worry, our conversation isn’t solely about insurance. It’s about identifying your goals, working out what you need financially to achieve them, and starting on the right path to financial success. I’ll be with you from start to finish. After all, I’m Your Advisor for Life™.</p>
         <p className="mt-3">Share a little about yourself and tap <strong>Start conversation</strong>. Just like that, you’ve taken the first step on that journey. If you would like to contact me right away, you can <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a> me.</p>
-        <p className="mt-3"><strong>NB:</strong> I’m unavailable during Sabbath hours.</p>
+        <p className="mt-3"><strong>NB:</strong> I’m <strong className="sabbath-not">NOT</strong> available during Sabbath hours.</p>
       </header>
       <InsuranceEnquiry entry="Financial assessment request" conversionSendTo={process.env.VERCEL_ENV === "production" ? "AW-18282133568/QM1DCMyU7sccEMDwzI1E" : undefined} />
       <div className="mt-8">

@@ -1152,3 +1152,5 @@ body { background: #fff; }
 .intro-advisor-cycle .intro-service-word { top: .3em; font-size: 1em; line-height: 1.4; }
 
 .intro-advisor-cycle .intro-service-cycle { overflow: visible; }
+
+.sabbath-not { font-weight: 900; text-decoration-line: underline; text-decoration-style: double; text-underline-offset: .16em; }
