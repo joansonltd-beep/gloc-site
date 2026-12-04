@@ -14,6 +14,7 @@ function doPost(e) {
     var data=JSON.parse(envelope.payload);
     if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.name || !data.phone) throw Error('Rejected');
     lock.waitLock(10000);
+    if(data.entry==='Brochure request') return saveBrochureRequest(data);
     var sheet=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s').getSheetByName('Leads');
     if(!sheet || sheet.getRange('B5').getValue()!=='Name' || sheet.getRange('AC5').getValue()!=='Request ID') throw Error('Sheet changed');
     var last=sheet.getLastRow();
@@ -34,3 +35,17 @@ function doPost(e) {
 }
 function doGet(){return reply({ok:true,service:'Joanson booking intake'});}
 function reply(body){return ContentService.createTextOutput(JSON.stringify(body)).setMimeType(ContentService.MimeType.JSON);}
+
+function saveBrochureRequest(data) {
+  if(!data.email || !data.product || !data.pageId || data.contactConsent!==true) throw Error('Rejected');
+  var sheet=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s').getSheetByName('Brochure Requests');
+  if(!sheet || sheet.getRange('B5').getValue()!=='Name' || sheet.getRange('N5').getValue()!=='Request ID') throw Error('Sheet changed');
+  var last=sheet.getLastRow();
+  if(last>=6 && sheet.getRange(6,14,last-5,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
+  var receivedAt=new Date().toISOString();
+  var row=[data.name,data.phone,data.email,data.product,data.type,data.age,data.pageId,data.utmSource,data.consentText,receivedAt,'New request','',data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
+  row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
+  sheet.getRange(Math.max(6,last+1),2,1,14).setValues([row]);
+  SpreadsheetApp.flush();
+  return reply({ok:true,saved:true,requestId:data.requestId});
+}
