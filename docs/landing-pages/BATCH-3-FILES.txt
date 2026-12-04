@@ -1,0 +1,8 @@
+A	docs/landing-pages/BATCH-3-REVIEW.md
+M	docs/landing-pages/CHECKPOINT.md
+M	src/app/(site)/insurance/[type]/[age]/landing.css
+A	src/components/HealthLandingDetails.tsx
+M	src/components/InsuranceLanding.tsx
+M	src/lib/insurance-landings.ts
+M	src/lib/landing-photos.json
+M	tests/insurance-landings.ts

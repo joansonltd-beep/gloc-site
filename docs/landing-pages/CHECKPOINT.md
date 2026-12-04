@@ -90,3 +90,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Isolated release worktree ../gloc-header-intro-release, branchcodex/header-intro-release, based onproduction1428733. Only6header/intro/credit/asset files copied; landing routes, homepage picker changes and new form code excluded.
 - Production commitf255dd5. Vercel status success. Live browser confirmed photo prefixYourAdvisor/for, goldAdvisor, absentdrawingbottomtagline and cyclingheader. Header midpointdifference0.004px/nooverflow checkedlocally. Bookingconversionregression passed.
 - Landingpreviewbranch retains21routesinprogress; latestcompletedbatch2, thirdbatchHealth pendingphotosandverification. GuardianIndividualHealth remainsflaggedoff.
+
+## Batch3 completed
+- Health3.1–3.7 implemented;21of63routes now enabled in preview. Added requested explainers/member row/retirement timeline/screening highlight/cash labels. Guardian Individual Health remainshidden.
+- Sevennewlicensedrealphotos with documentedscenesubstitutions; duplicatechecks passed. NoPDFlinksvisible. No new crosslinks tolandingroutes, soselector-only discoveryretained.
+- All21localrenderedroutes200/noindex/currentdataCopychecked. TS,21route/formvalidation,brochureSheettestspass. Mobile390pxnooverflow,66+18px/Callfirst; cardselectionafterhiddenfilterworks.
+- Sourcecopyaccuracy/clichéflags inBATCH-3-REVIEW.md. Waitingfinalpreviewdeployment. Productionstillisolatedf255dd5, no landingpagespublished.

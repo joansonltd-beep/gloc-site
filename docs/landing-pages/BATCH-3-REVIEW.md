@@ -31,3 +31,10 @@ Supplied wording is preserved. These are flags for owner decision, not silent re
 ## Verification
 
 In progress. Photos and preview link will be recorded after checks.
+
+## Photos and checks completed
+- Seven new real licensed photographs, 1800px landscape. Sources/license URLs and scene notes are in src/lib/landing-photos.json. Duplicate checks against original site, earlier14 landing photographs and intro images passed.
+- Scene alternatives:3.2 pregnancy close-up without faces;3.5 office meeting rather than retirement celebration;3.6 mature Black couple outdoors, exact ages/retirement status unverified;3.7 doctor with Black patient rather than family reception.
+- All21 rendered routes returned200, noindex, complete current supplied copy, and noPDF links. Guardian Individual Health is absent from visible page copy and options.
+- TypeScript and21-route data/form validation passed. Spreadsheet receiver tests passed, including explicit WhatsApp permission and duplicate suppression.
+- Browser:3.1 Cancer Plus card correctly selects Sagicor Cancer Plus after hidden Guardian card filtering; permission checkbox is unticked. Mobile390px has no overflow, definition strip stacks,66+ copy18px and Call first.
