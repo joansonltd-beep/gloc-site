@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { landingPages, finderDestination, landingOptions, landingFor } from '../src/lib/insurance-landings';
 import { parseBrochureRequest } from '../src/lib/brochure-request';
-assert.equal(landingPages.length,14);
+assert.equal(landingPages.length,21);
 assert.equal(new Set(landingPages.map(p=>p.age)).size,7);
 for(const page of landingPages){
  assert.equal(page.primaryCTA,'Learn More');
@@ -16,6 +16,7 @@ for(const page of landingPages){
  assert.equal(parseBrochureRequest({...body,email:'bad'}),null);
  assert.equal(finderDestination(page.ageLabel,page.typeLabel),`/insurance/${page.type}/${page.age}`);
 }
-assert.equal(landingFor('health-insurance','18-to-25'),undefined);
-assert.ok(finderDestination('18 to 25','Health insurance').startsWith('/insurance-enquiry?'));
-console.log('Batches one and two passed: all14 routes, data, options, consent, valid submissions, rejected tampering, no invented KYC, picker fallback.');
+assert.ok(landingFor('health-insurance','18-to-25'));
+for(const page of landingPages.filter(p=>p.type==='health-insurance')) { assert.ok(page.cards.find(c=>c.product==='Guardian Individual Health')?.hidden); assert.ok(!landingOptions(page).includes('Guardian Individual Health')); }
+assert.ok(finderDestination('18 to 25','Health insurance').startsWith('/insurance/health-insurance/'));
+console.log('Batches one to three passed: all21 routes, data, options, consent, valid submissions, rejected tampering, no invented KYC, picker fallback.');

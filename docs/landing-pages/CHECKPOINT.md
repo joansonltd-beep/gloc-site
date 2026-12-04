@@ -84,3 +84,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Owner requested Joanson sequence a touch faster: drawing shortened500ms (coast/logo3200ms, parishes2900ms), flag/colour reveal and page exit500ms earlier. Photo timing unchanged800ms. Home9850ms total, book5850ms. Preview only.
 
 - Owner clarified Advisor alwaysLife gold; set every photo prefixAdvisor tointro-product-life. Health photo replaced with Francisco Venancio2018Angola consultation: Black clinician andBlack patient, UnsplashM4Xloxsg0Gw/photo1536064479547-7ee40b74b807, freeUnsplashLicense. Sourcecreditsupdated. Mobilecontainkeepsbothpeoplevisible. CandidateAsianpatientneverused. Previewonly.
+
+## Live header and intro release, December 4
+- Owner explicitly authorised publication of header/loading edits while landing-page work resumes in preview.
+- Isolated release worktree ../gloc-header-intro-release, branchcodex/header-intro-release, based onproduction1428733. Only6header/intro/credit/asset files copied; landing routes, homepage picker changes and new form code excluded.
+- Production commitf255dd5. Vercel status success. Live browser confirmed photo prefixYourAdvisor/for, goldAdvisor, absentdrawingbottomtagline and cyclingheader. Header midpointdifference0.004px/nooverflow checkedlocally. Bookingconversionregression passed.
+- Landingpreviewbranch retains21routesinprogress; latestcompletedbatch2, thirdbatchHealth pendingphotosandverification. GuardianIndividualHealth remainsflaggedoff.
