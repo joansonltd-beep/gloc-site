@@ -5,14 +5,14 @@ import Link from "next/link";
 export default function ConsultationLink({ withNote = false }: { withNote?: boolean }) {
   const link = (
     <Link className="button-text" href="/book">
-      Book a free financial assessment <span aria-hidden>→</span>
+      Start a conversation <span aria-hidden>→</span>
     </Link>
   );
   if (!withNote) return link;
   return (
     <div className="max-w-2xl space-y-2 border-l-2 border-slate-300 pl-4">
       <p className="text-slate-600">
-        A calculator gives you an estimate. Book a free financial assessment so we can go through your figures together and you know exactly where you stand.
+        A calculator gives you an estimate. Start a conversation so we can go through your figures together and you know exactly where you stand.
       </p>
       {link}
     </div>

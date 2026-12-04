@@ -21,7 +21,7 @@ export default function JnLifePrograms({ pageKey }: { pageKey?: string }) {
           <article key={path} className="space-y-2 bg-white p-5">
             <h3 className="text-lg font-semibold text-slate-800">{name}</h3>
             <p className="text-sm leading-relaxed text-slate-600">{summary}</p>
-            <a href={`https://www.jnlifeinsurance.com/${path}/`} className="inline-block text-sm font-semibold text-brand underline underline-offset-4" aria-label={`Read about ${name} on JN Life`}>Read the official plan details</a>
+            <a href="/book" className="inline-block text-sm font-semibold text-brand underline underline-offset-4" aria-label={`Find out more about ${name}`}>Find out more</a>
           </article>
         ))}
       </div>

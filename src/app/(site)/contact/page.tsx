@@ -3,11 +3,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { buildWhatsAppLink } from "@/config/site";
 import { getSiteSettings } from "@/lib/siteData";
-import { Chat, Mobile, Facebook, Instagram } from "@/components/icons";
+import { Chat, Mobile } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Joanson | Financial Advisor Jamaica",
   description:
-    "Contact Joanson “Joey” Baptiste James for independent insurance guidance across Jamaica. Call me, message me on WhatsApp or book a free financial assessment.",
+    "Contact Joanson “Joey” Baptiste James for independent insurance guidance across Jamaica. Call me, message me on WhatsApp or start a conversation.",
   alternates: { canonical: "/contact" },
 });
 export default async function ContactPage() {
@@ -36,22 +36,6 @@ export default async function ContactPage() {
       external: false,
     },
   ];
-  if (settings.facebookUrl)
-    methods.push({
-      label: "Facebook",
-      value: "Connect on Facebook",
-      href: settings.facebookUrl,
-      icon: Facebook,
-      external: true,
-    });
-  if (settings.instagramUrl)
-    methods.push({
-      label: "Instagram",
-      value: "Connect on Instagram",
-      href: settings.instagramUrl,
-      icon: Instagram,
-      external: true,
-    });
   return (
     <div className="space-y-10">
       <header>
@@ -83,7 +67,7 @@ export default async function ContactPage() {
         ))}
       </div>
       <Link href="/book" className="button-primary">
-        Book a free financial assessment <span aria-hidden>↗</span>
+        Start a conversation <span aria-hidden>↗</span>
       </Link>
     </div>
   );

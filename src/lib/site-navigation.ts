@@ -29,7 +29,6 @@ export const siteMenus = {
       ["Help Choosing Insurance", "/tools#router"],
       ["Term Insurance Enquiry", "/tools#term-insurance"],
       ["Group Benefits Enquiry", "/tools#group-benefits"],
-      ["Product Documents", "/brochures"],
     ] },
   ] },
 } as const;

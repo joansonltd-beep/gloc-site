@@ -84,7 +84,7 @@ export default function ClusterHub({
       <section className="space-y-12">{children}</section>
 
       {linesLast && lineCards}
-      <section className="bg-brand p-6 text-white"><h2 className="text-xl font-semibold">Talk through your options</h2><Link href="/book" className="button-gold mt-4">Book a free financial assessment</Link></section>
+      <section className="bg-brand p-6 text-white"><h2 className="text-xl font-semibold">Talk through your options</h2><Link href="/book" className="button-gold mt-4">Start a conversation</Link></section>
     </div>
   );
 }

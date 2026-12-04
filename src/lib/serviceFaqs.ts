@@ -3,14 +3,14 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     { question: "What does ‘cover’ mean?", answer: "‘Cover’ means the protection an insurance policy provides. It describes the events or expenses the policy can pay for, how much it may pay and the conditions that apply. When a policy states an amount of cover, that is an insured amount or benefit limit, not a promise to pay for every situation. For example, life insurance can pay a benefit when the insured person dies, while health insurance can help pay eligible medical bills. You may see the word in an insurer’s brochure or policy document." },
     {
       "question": "How much life insurance do I need?",
-      "answer": "Add up what your family would need if your income stopped: debts such as a mortgage or car loan, school fees, funeral costs and enough to pay for household bills for the years they would depend on you. Take away savings and any insurance you already have, excluding group insurance from work. What is left is the gap to fill. The life insurance calculator gives you a first figure. Then book a free financial assessment so we can go through it together and you know exactly where you stand.",
+      "answer": "Add up what your family would need if your income stopped: debts such as a mortgage or car loan, school fees, funeral costs and enough to pay for household bills for the years they would depend on you. Take away savings and any insurance you already have, excluding group insurance from work. What is left is the gap to fill. The life insurance calculator gives you a first figure. Then start a conversation so we can go through it together and you know exactly where you stand.",
       "links": [
         {
           "label": "Life insurance needs calculator",
           "href": "/tools#life-insurance"
         },
         {
-          "label": "Book a free financial assessment",
+          "label": "Start a conversation",
           "href": "/book"
         }
       ]
@@ -169,14 +169,14 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
   "pension-annuities": [
     {
       "question": "Where should retirement planning start?",
-      "answer": "With a number. Estimate what your household will need each month in retirement, then add up what you expect from NIS, any employer pension and your own savings. The difference is what you need to build. The retirement savings calculator gives a first estimate. Then book a free financial assessment so we can go through it together and you know exactly where you stand.",
+      "answer": "With a number. Estimate what your household will need each month in retirement, then add up what you expect from NIS, any employer pension and your own savings. The difference is what you need to build. The retirement savings calculator gives a first estimate. Then start a conversation so we can go through it together and you know exactly where you stand.",
       "links": [
         {
           "label": "Retirement savings calculator",
           "href": "/tools#retirement"
         },
         {
-          "label": "Book a free financial assessment",
+          "label": "Start a conversation",
           "href": "/book"
         }
       ]

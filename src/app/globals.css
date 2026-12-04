@@ -1093,3 +1093,14 @@ body { background: #fff; }
 .site-shell .site-nav,.site-shell .site-nav-panel { background: #fff; }
 .site-shell .site-header :is(a,button,p) { color: #000; }
 .site-shell .nav-book,.site-shell .nav-book:hover { color: #000; background: #fff; border-color: #000; }
+/* Booking opens with the Jamaica drawing only; homepage keeps its slideshow. */
+.welcome-intro[data-page="book"][data-mode="playing"] { animation-delay: 5650ms; }
+.welcome-intro[data-page="book"] .intro-brand { animation: none; opacity: 1; display: flex; }
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-coastline,
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-logo path { animation-delay: 300ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-logo-colour { animation-delay: 4150ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-jamaica > svg { animation-delay: 0ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-brand-tagline,
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-book-services { animation: intro-text-in 1100ms ease 1500ms both; }
+.intro-book-services { max-width: 92vw; margin: 12px auto 0; color: #fff; font-size: clamp(17px, 2.5vw, 34px); line-height: 1.6; text-wrap: balance; }

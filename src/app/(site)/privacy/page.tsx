@@ -27,7 +27,7 @@ export default function PrivacyPage() {
       <section className="space-y-3 text-slate-700">
         <h2 className="text-xl font-semibold text-brand">Information collected</h2>
         <p>
-          Joanson “Joey” Baptiste James uses the details you provide when you request a free financial assessment or book a meeting. Joanson collects the details
+          Joanson “Joey” Baptiste James uses the details you provide when you start a conversation or book a meeting. Joanson collects the details
           you choose to give: your name, phone number, and any optional
           information you add, such as your preferred contact time, insurance needs or message. Other enquiry forms may request information relevant to the insurance you are considering. The interactive
           calculators run in your browser; the numbers you enter there are only

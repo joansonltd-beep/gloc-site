@@ -20,14 +20,14 @@ export default async function Home() {
           <nav className="home-quick-links" aria-label="Tools and resources">
             <Link href="/tools">Browse calculators and planning tools <span aria-hidden>→</span></Link>
             <Link href="/tools#router">Find a starting point <span aria-hidden>→</span></Link>
-            <Link href="/brochures">Browse product documents <span aria-hidden>→</span></Link>
+            <Link href="/book">Find out more <span aria-hidden>→</span></Link>
           </nav>
         </section>
         <section className="home-invitation">
           <div className="home-invitation-copy">
             <h2>Talk through your insurance options</h2>
             <Link href="/book" className="button-gold">
-              Book a free financial assessment <span aria-hidden>→</span>
+              Start a conversation <span aria-hidden>→</span>
             </Link>
           </div>
         </section>

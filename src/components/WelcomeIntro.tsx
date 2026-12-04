@@ -17,6 +17,7 @@ const words = [...slides.map(slide => slide.word), "Joanson"];
 
 export default function WelcomeIntro({ brandClassName, taglineClassName, lifeClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
   const pathname = usePathname();
+  const bookingPage = pathname === "/book";
   const eligiblePage = pathname === "/" || pathname === "/book";
   const [visible, setVisible] = useState(false);
   const [preview, setPreview] = useState(false);
@@ -30,7 +31,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     setPreview(false);
     if (!eligiblePage) return;
     setPlaying(true);
-    setActive(0);
+    setActive(bookingPage ? slides.length : 0);
     setRun(value => value + 1);
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setReduced(reduce);
@@ -42,13 +43,14 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     }
     if (reduce) return;
     try {
-      if (sessionStorage.getItem("joanson-intro-v2-seen")) return;
-      sessionStorage.setItem("joanson-intro-v2-seen", "1");
+      const seenKey = bookingPage ? "joanson-book-intro-v1-seen" : "joanson-intro-v2-seen";
+      if (sessionStorage.getItem(seenKey)) return;
+      sessionStorage.setItem(seenKey, "1");
     } catch {
       // Storage is optional; the page remains available underneath the intro.
     }
     setVisible(true);
-  }, [previewEnabled, pathname, eligiblePage]);
+  }, [previewEnabled, pathname, eligiblePage, bookingPage]);
 
   useLayoutEffect(() => {
     // React flushes the setup state before paint, so the intro replaces the
@@ -61,18 +63,18 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     const timer = window.setTimeout(() => {
       if (preview) { setPlaying(false); setActive(slides.length); }
       else setVisible(false);
-    }, 13900);
+    }, bookingPage ? 5900 : 13900);
     const dismiss = () => { if (!preview) setVisible(false); };
     window.addEventListener("keydown", dismiss, { once: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };
-  }, [visible, playing, preview, run]);
+  }, [visible, playing, preview, run, bookingPage]);
 
   if (!eligiblePage || !visible) return null;
 
   return (
-    <aside className="welcome-intro" aria-label="Website introduction" data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
+    <aside className="welcome-intro" aria-label="Website introduction" data-page={bookingPage ? "book" : "home"} data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
       <div key={run} className="intro-frames" aria-hidden="true">
-        {slides.map(slide => (
+        {!bookingPage && slides.map(slide => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo}>
             <div className="intro-image"><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
             <span className={`intro-slide-label ${taglineClassName}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
@@ -90,7 +92,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
               </g>
               <path className="intro-coastline intro-coastline-north" pathLength="1" d={jamaicaOutline.north} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
               <path className="intro-coastline intro-coastline-south" pathLength="1" d={jamaicaOutline.south} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
-              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${8400 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
+              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${(bookingPage ? 400 : 8400) + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
             <div className="intro-name-lockup">
 
@@ -105,7 +107,10 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
             </div>
           </div>
           <div className="intro-brand-signoff">
-            <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">agent</span> for <em className={lifeClassName}>life</em></p>
+            {bookingPage ? <>
+              <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">advisor</span> for</p>
+              <p className={`intro-book-services ${taglineClassName}`}>Life · Critical Illness · Health · Financial Planning</p>
+            </> : <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">agent</span> for <em className={lifeClassName}>life</em></p>}
           </div>
           </div>
         </div>

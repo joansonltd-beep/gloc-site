@@ -13,7 +13,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default async function BookPage() {
   const settings = await getSiteSettings();
-  const whatsappLink = buildWhatsAppLink(settings.whatsappNumber, "Hi Joanson, I would like to arrange a free financial assessment.");
+  const whatsappLink = buildWhatsAppLink(settings.whatsappNumber, "Hi Joanson, I would like to arrange a conversation.");
   return (
     <div className="mx-auto max-w-2xl">
       <header>
@@ -25,7 +25,7 @@ export default async function BookPage() {
       <InsuranceEnquiry entry="Financial assessment request" conversionSendTo={process.env.VERCEL_ENV === "production" ? "AW-18282133568/QM1DCMyU7sccEMDwzI1E" : undefined} />
       <div className="mt-8">
         <p className="mb-3">Prefer to message now?</p>
-        <WhatsAppCTA message="Hi Joanson, I would like to arrange a free financial assessment." label="Message on WhatsApp" lead={{ source: "book-page" }} />
+        <WhatsAppCTA message="Hi Joanson, I would like to arrange a conversation." label="Message on WhatsApp" lead={{ source: "book-page" }} />
       </div>
     </div>
   );

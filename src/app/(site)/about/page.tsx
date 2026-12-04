@@ -63,7 +63,7 @@ export default async function AboutPage() {
           )}
         </LearnMore>
       </div>
-      <Link href="/book" className="button-primary">Book a free financial assessment</Link>
+      <Link href="/book" className="button-primary">Start a conversation</Link>
     </div>
   );
 }
