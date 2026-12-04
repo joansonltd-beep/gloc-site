@@ -13,7 +13,7 @@ Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1
 ## Prepared
 - One JSON content file preserves all63 source entries; only7 Life routes enabled.
 - Reusable template, noindex metadata, cards, product preselection, brochure intake, tracking after confirmed save.
-- Brochure intake uses same saveEnquiry storage destination as /insurance-enquiry. No fake DOB or employment answers.
+- Brochure requests go to Brochure Requests tab in existing Joanson™ Leads spreadsheet via existing signed Apps Script connection. Bookings retain Leads tab. No fake DOB or employment answers.
 - Homepage maps enabled Life pages; other choices retain original enquiry route until their batch exists.
 - New licensed photographs with sources: src/lib/landing-photos.json.
 - Loading screen unchanged.
@@ -24,8 +24,11 @@ Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1
 - First preview build succeeded: https://gloc-site-ejqk3ue7p-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
 - Learn More revision built successfully: https://gloc-site-ixzx9pjb0-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
 - Code commit: f736b95cd1b03c64119db3d57b9bda2676a93c46. Production remains1428733.
-- New writing directive applies to assistant responses: append Human Review: Cliché Check. Preserve owner-supplied website copy.
-- Preview requires Vercel sign-in. End-to-end private-storage delivery is not yet verified. Existing enquiry storage has historical failures; the new form uses that same requested destination and does not show success without saved:true.
+- Cliché check applies to website content only, not assistant conversation. Preserve owner-supplied website copy.
+- End-to-end brochure save verified from deployed preview e4c6617. Product, page ID, UTM source, consent and full JSON confirmed in spreadsheet, then synthetic test row cleared. Preview requires Vercel sign-in.
+- Updated preview: https://gloc-site-ay775i6jg-gloc-s-projects1.vercel.app/insurance/life-insurance/18-to-25
+- Spreadsheet ID1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s; Brochure Requests sheetId207364891; headersB5:O5, dataB6:O, request IDN, fullJSONO(hidden).
+- Existing Apps Script receiver updated toVersion2, same deployment URL and secret. Booking behavior regression tests pass.
 
 ## Deferred shared work
 - Header/footer rotating Financial Advisor tagline, global WhatsApp destination18762109898, /book Financial Advisor wording, private document relocation are not yet changed in batch1.

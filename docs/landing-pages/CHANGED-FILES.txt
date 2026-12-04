@@ -1,3 +1,6 @@
+docs/booking-sheet.gs
+docs/landing-pages/BATCH-1-REVIEW.md
+docs/landing-pages/CHANGED-FILES.txt
 docs/landing-pages/CHECKPOINT.md
 docs/landing-pages/REQUEST.md
 docs/landing-pages/SOURCE-CONTENT.md
@@ -15,10 +18,9 @@ src/app/api/lead/route.ts
 src/components/Hero.tsx
 src/components/InsuranceLanding.tsx
 src/lib/brochure-request.ts
-src/lib/dashboard/lead-desk/workspace.ts
+src/lib/brochure-sheet.ts
 src/lib/insurance-landing-pages.json
 src/lib/insurance-landings.ts
 src/lib/landing-photos.json
-docs/landing-pages/BATCH-1-REVIEW.md
-docs/landing-pages/CHANGED-FILES.txt
+tests/brochure-sheet.mjs
 tests/insurance-landings.ts
