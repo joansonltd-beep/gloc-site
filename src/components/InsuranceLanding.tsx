@@ -43,7 +43,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       setFirstName(String(values.name).trim().split(/\s+/)[0]);setState("success");track("brochure_request",page.id,requestId.current);
     } catch {setState("error");}
   }
-  const whatsapp=(label="WhatsApp Joanson",primary=true)=><a className={`landing-button ${primary?"landing-primary":"landing-outline"}`} href={wa()} target="_blank" rel="noopener noreferrer" onClick={()=>track("whatsapp_click",page.id)}>{label}</a>;
+  const whatsapp=(label="WhatsApp Joanson",primary=true)=><a className={`landing-button ${primary?"landing-primary":"landing-outline"}`} href={wa()} target="_blank" rel="noopener noreferrer" onClick={()=>track("whatsapp_click",page.id)}>{label === "WhatsApp Joanson" ? <span>Whatsapp him <u>now</u></span> : label}</a>;
   return <article className="insurance-landing" data-senior={page.age==="66-or-older"} data-page-id={page.id}>
     <section className="landing-hero">
       <Image src={photo.src} alt={photo.alt} fill sizes="100vw" priority className="landing-hero-photo" />
@@ -71,6 +71,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
           {card.why&&<p><strong>Why it fits:</strong> {card.why}</p>}
           {card.premiumCTA&&<a href={wa(`Hi Joanson, I would like to ask about premiums for ${card.heading}.`)} onClick={()=>track("whatsapp_click",page.id)} target="_blank" rel="noopener noreferrer">Message about premiums</a>}
           <button className="landing-text-link" type="button" onClick={()=>choose(index)}>Get this brochure</button>
+          <Link className="landing-options-link" href="/book">Talk about my options</Link>
         </article>)}
       </div>
       {page.id==="1.5"&&<div className="landing-table"><h3>Maximum cover by age</h3><table><thead><tr><th>Plan and age</th><th>Maximum cover</th></tr></thead><tbody><tr><td>Purple Shield, 51 to 60</td><td>J$4M</td></tr><tr><td>Purple Shield, 61 to 65</td><td>J$2M</td></tr><tr><td>Instant Coverage Plan, from 65</td><td>J$2M</td></tr></tbody></table></div>}
