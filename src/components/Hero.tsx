@@ -43,9 +43,9 @@ export default function Hero({ headline, description }: { headline: string; desc
           <h1 className="sr-only">{headline}</h1>
           {finder ? (
             <>
-              <h2>Find insurance</h2>
-              <form action="/insurance-enquiry" onSubmit={event => { event.preventDefault(); const data=new FormData(event.currentTarget); router.push(finderDestination(String(data.get("age")),String(data.get("goal")))); }} className="hero-finder" aria-label="Find insurance">
-                <label>Your age range
+              <h2>Let’s get you started.</h2>
+              <form action="/insurance-enquiry" onSubmit={event => { event.preventDefault(); const data=new FormData(event.currentTarget); router.push(finderDestination(String(data.get("age")),String(data.get("goal")))); }} className="hero-finder" aria-label="Let’s get you started.">
+                <label>I am
                   <select name="age" defaultValue="" required>
                     <option value="" disabled>Select an age range</option>
                     {ageRanges.map(age => <option key={age}>{age}</option>)}

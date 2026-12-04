@@ -123,3 +123,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 -28of63 landing pages ready for review. Next batch5 is seven Personal Accident pages. Remaining35 routes disabled until their batches. Batch4 source flags/photo substitutes in BATCH-4-REVIEW; all changed files in BATCH-4-FILES.
 - Production main6acbe48 has restored looping Your Advisor for beneath drawing and no photo prefixes. Production retains no landing routes. Landing preview branch codex/insurance-landing-pages remains separate.
 - Local dev still http://localhost:3264, INTRO_PREVIEW=1. Browser/photo checks completed before final build. No pending user permission or browser takeover.
+
+- Owner requested selector copy only: heading Let's get you started. and age label I am. Updated Hero heading/form accessible name/label on landing preview branch; routing unchanged. No production request for this edit.
