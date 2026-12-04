@@ -1210,3 +1210,9 @@ body { background: #fff; }
 .header-service-slot { position:relative; display:inline-block; }
 .header-service-word { position:absolute; left:0; top:0; }
 .header-service-word[data-active="true"] { position:relative; }
+
+.intro-loop-caption { font-size:clamp(21px,3.8vw,56px); line-height:1.4; color:#fff; }
+.intro-loop-caption .header-advisor-accent,.intro-loop-caption .header-service-5 { color:#edc66c; }
+.intro-loop-caption .header-service-0 { color:#ff9f8f; }.intro-loop-caption .header-service-1 { color:#7cd8f3; }.intro-loop-caption .header-service-2 { color:#d1b3ff; }.intro-loop-caption .header-service-3 { color:#2ac880; }.intro-loop-caption .header-service-4 { color:#8edbc7; }
+.intro-loop-caption .header-service-slot { margin-left:.22em; }
+@media(max-width:600px) { .intro-loop-caption { font-size:clamp(16px,4vw,24px); } }
