@@ -26,7 +26,9 @@ Branch: codex/insurance-landing-pages. Batches1–2: Life pages1.1–1.7 and Ter
 - Browser checked mobile comparison table.
 - Batch2 photos are new, real and unique; sources and alternatives recorded.
 - JN table missing ages use owner-approved Ask about eligibility.
-- Pending preview deployment and end-to-end Term brochure save.
+- Initial batch2 preview built: https://gloc-site-bgb6m1woj-gloc-s-projects1.vercel.app/insurance/term-insurance/26-to-35
+- End-to-end2.3brochure save confirmed: JN Life Term Series, type term-insurance, page2.3 and WhatsApp permission not given. Synthetic test row cleared.
+- Desktop full-bleed width fix verified locally: clientWidth and scrollWidth both1605. Pending final CSS preview deployment.
 
 ## Batch1 verification history
 - TypeScript, seven-route crawl, noindex, brochure validation and existing booking/conversion checks passed.

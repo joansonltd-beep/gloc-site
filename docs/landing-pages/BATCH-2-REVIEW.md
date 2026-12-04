@@ -28,11 +28,15 @@ Suggested Fix: "Term insurance for your family’s financial commitments."
 The supplied headline is retained for owner review.
 
 ## Verification and deployment
-Pending photos, browser checks and preview build. Brochure requests use the previously verified signed spreadsheet connection. Booking route unchanged.
+
+Initial preview: https://gloc-site-bgb6m1woj-gloc-s-projects1.vercel.app/insurance/term-insurance/26-to-35
+
+Local: http://localhost:3264/insurance/term-insurance/26-to-35
+Photos, TypeScript,14-route copy/noindex crawl and browser checks passed. Initial preview built successfully. End-to-end Term brochure save verified in Brochure Requests, including WhatsApp permission not given. Synthetic test row removed. Booking route unchanged.
 
 
 Photos2.2and2.3 use close alternatives.2.5 uses an older Black man reviewing a laptop, rather than a couple reviewing papers. Source/license details are in landing-photos.json.
 
-TypeScript, brochure/booking receiver tests,14-route copy/noindex/photo crawl and mobile comparison-table checks passed. Pending deployed-preview intake check.
+TypeScript, brochure/booking receiver tests,14-route copy/noindex/photo crawl and mobile comparison-table checks passed. Deployed-preview intake check passed.
 
 Additional copy flag:2.2subheadline ends "so the house stays with your family whatever happens." This is broader than an insurance claim can guarantee. Suggested alternative: "to help your family pay the mortgage after a valid claim." Supplied wording retained for owner review.

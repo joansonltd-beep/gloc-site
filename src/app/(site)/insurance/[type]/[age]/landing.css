@@ -85,3 +85,6 @@ body:has(.insurance-landing) .mobile-cta-bar,body:has(.insurance-landing) .whats
 .term-layered>div:nth-child(2) { background:#20242b; }
 @media(max-width:639px) { .landing-table-scroll :is(td,th) { padding:12px; } }
 .site-shell .site-main .insurance-landing .term-duration,.site-shell .site-main .insurance-landing .term-layered>div { color:#fff; }
+
+.site-shell .site-main:has(>.insurance-landing) { max-width:none; width:100%; padding:0; margin:0; }
+.site-shell .site-main .insurance-landing { width:100%; left:auto; margin-left:0; }
