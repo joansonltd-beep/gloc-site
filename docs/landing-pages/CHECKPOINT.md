@@ -5,6 +5,7 @@ Owner request: build63 pages in batches of7. Preview only. Never push this branc
 Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1.7.
 
 ## Owner-approved copy exceptions
+- Main hero CTA reads Learn More on all pages; its page-specific WhatsApp destination is retained.
 - Keep the supplied wording otherwise exact.
 - Replace free financial assessment wording with Start a conversation.
 - Replace premium quotations with WhatsApp CTAs. Benefit sums are retained.
@@ -18,8 +19,11 @@ Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1
 - Loading screen unchanged.
 
 ## Remaining in this batch
-- Finish type/build/browser and live preview checks; verify submission storage behavior.
-- Publish preview branch only and record its literal URL here.
+- TypeScript, seven-route crawl, noindex, brochure validation and existing booking/conversion checks passed.
+- Mobile product preselection was checked successfully.
+- First preview build succeeded: https://gloc-site-ejqk3ue7p-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
+- Latest Learn More revision needs its own deployment link recorded after it finishes.
+- Preview requires Vercel sign-in. End-to-end private-storage delivery is not yet verified. Existing enquiry storage has historical failures; the new form uses that same requested destination and does not show success without saved:true.
 
 ## Deferred shared work
 - Header/footer rotating Financial Advisor tagline, global WhatsApp destination18762109898, /book Financial Advisor wording, private document relocation are not yet changed in batch1.
