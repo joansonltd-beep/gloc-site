@@ -66,3 +66,7 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 ## Selector-only navigation
 - Owner requests new landing pages only through homepage selector. Removed cross-links from Life1.3 toTerm2.3 andTerm2.6 toLife1.6. No header/footer/catalogue links or sitemap entries exist for these landing routes. Existing noindex retained. URLs remain directly accessible if known/shared; this is navigation visibility, not authentication.
 - TypeScript and14-route landing validation passed.
+
+## Header tagline loop
+- Owner requests header Your Advisor for with same six services as intro. Header-only cycle prop; footer/About unchanged. Critical Illness, Health, Pensions, Financial Planning, Group Cover1600ms each; LifeTM4000ms, repeat. Muted readable service colors; Advisor matches goldLife. Soft300ms upward fade. Longest phrase reserves width; reduced motion staticLifeTM; screen reader gets static tagline.
+- TypeScript passed. Local browser saw Pensions thenLifeTM, width unchanged179.53px and no page overflow. Preview branch only.
