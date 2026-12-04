@@ -462,7 +462,12 @@
     "brochureHeadline": "Get the life insurance brochures",
     "brochureValue": "Pick one plan or ask for a recommendation.",
     "options": [
-      "all six plans above",
+      "Sagicor Life Purple Shield",
+      "Guardian Lifesaver",
+      "Sagicor Life Ultra Lifeline",
+      "Sagicor Life Term for Life",
+      "Guardian Life Instant Coverage Plan",
+      "JN Life COMFORT",
       "Not sure yet, recommend one"
     ],
     "brochureButton": "Send me the brochure",
@@ -1900,7 +1905,12 @@
     "brochureHeadline": "Get the critical illness brochures",
     "brochureValue": "Pick one or ask for a recommendation.",
     "options": [
-      "all six plans above",
+      "JN Life AIDE",
+      "JN Life Family AIDE",
+      "Sagicor Life Cancer Plus",
+      "Sagicor Life Ultra Lifeline",
+      "Sagicor Life Total Woman",
+      "Sagicor Life Maximum Protector",
       "Not sure yet, recommend one"
     ],
     "brochureButton": "Send me the brochures",
@@ -2792,7 +2802,11 @@
     "brochureHeadline": "Get the retirement brochures",
     "brochureValue": "Pick one or ask for a recommendation.",
     "options": [
-      "all five plans above",
+      "JN Life JNRS",
+      "Sagicor Lifestyle",
+      "Guardian Life Guardian Retirement Scheme",
+      "Sagicor Life Sagi-Gold Accumulator",
+      "Sagicor Life Guaranteed Investor",
       "Not sure yet, recommend one"
     ],
     "brochureButton": "Send me the brochures",
@@ -3231,7 +3245,11 @@
     "brochureHeadline": "Get the investment plan brochures",
     "brochureValue": "Pick one or ask for a recommendation.",
     "options": [
-      "all five plans above",
+      "Sagicor Life Guaranteed Investor",
+      "Sagicor Life Sagi-Gold Accumulator",
+      "Guardian Life Guardian Investor",
+      "Guardian Life Guardian Investor Plus",
+      "Guardian Life Guardian Achiever",
       "Not sure yet, recommend one"
     ],
     "brochureButton": "Send me the brochures",

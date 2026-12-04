@@ -105,3 +105,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - RevisedHealthcheckscomplete:21routedata/formsandTSandrenderedcopypass. BrowserOption4preselectworks;mobilecomparison619pxscrollsinside335pxregion,page375pxvs390viewport. NoPDFlinks/publicratesheetlinks. ExistingSheetconnectioncompatiblewithnewoptionnames. Finalpreviewbuildpending.
 
 - Final revised Health preview deployment succeeded377093b5764beef131f0ed4c5d70c8daa5f7302e: https://gloc-site-354omc712-gloc-s-projects1.vercel.app/insurance/health-insurance/26-to-35 . Regeneration tested with no Git diff.21of63 readyforreview, remaining42 pages/6batches. Mainproductionf255dd5onlyheader/intro; Healthandotherlandingroutesremainpreview.
+
+## December 4 intro adjustment and batch4
+- Owner requested photo-prefix removal and restoration of looping Your Advisor for under the Joanson drawing, on home/book. Reuses BrandTagline with intro timing800ms each/1800msLifeTM, repeats instead of stopping. Page exit timing remains unchanged5850ms drawing sequence. Intro ends at whichever word is active. Header timing unchanged.
+- Live isolated commit6acbe48, only3intro/headercomponent/CSSfiles fromproductionf255dd5. Verceldeployment succeeded. Localbrowser verifieddrawingtagline; live/bookpageopens. No landingpagespublished.
+- CriticalIllnessbatch4.1–4.7codebuilt. Sourcecopyflags inBATCH-4-REVIEW.md.28routesenabledinpreview; photoassetreviewpending.
+- FixedCriticalpickerlabelalias and all-six/all-five productoptionexpansion. Life1.7fixed; future6.7/7.7dataalsofixedbutroutesnotenabled.28route/formvalidationandTSpass.

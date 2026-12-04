@@ -37,7 +37,7 @@ for i in range(1,len(parts),3):
   elif ': ' in heading:risk,product=heading.split(': ',1)
   cards.append(dict(heading=heading,carrier=carrier,product=product,risk=risk,text=text,why=whyFit,hidden='Guardian Individual Health' in heading,premiumCTA=premiumCTA))
  fields=field('Request Brochure','Fields');opts=fields[fields.index('(')+1:fields.rindex(')')].split(' / ')
- if opts[0]=='all five options above':opts=[c['heading'].replace(' · ',' ') for c in cards]+['Not sure yet, recommend one']
+ if re.fullmatch(r'all \w+ (?:options|plans) above',opts[0]):opts=[c['product'] if c['product'].startswith(c['carrier']) else (c['carrier']+' '+c['product']).strip() for c in cards]+['Not sure yet, recommend one']
  discuss=sec['Discuss My Options']
  msg=re.search(r'(?:Prefilled message|prefilled message): "([^"]+)"',discuss).group(1)
  ageLabel=title.split(' · ')[1];typeLabel=title.split(' · ')[0]
