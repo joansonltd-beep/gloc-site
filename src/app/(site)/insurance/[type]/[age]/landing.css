@@ -125,3 +125,7 @@ body:has(.insurance-landing) .mobile-cta-bar,body:has(.insurance-landing) .whats
 .site-shell .site-main .landing-split-bar span+span { background:#20242b; }
 .landing-quote-list { list-style:disc; padding-left:24px; }
 @media(max-width:639px) { .insurance-landing[data-page-id="9.6"] .landing-book { order:0; } .insurance-landing[data-page-id="9.6"] .landing-discuss-actions>a:first-child { order:1; } }
+.health-additional-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; margin:24px 0; }
+.health-additional-options dt { font-weight:600; margin-bottom:10px; }.health-additional-options dd { margin:0; }.health-additional-options a { display:block; margin-top:10px; color:#006740; text-decoration:underline; }
+.health-how-title { margin-top:32px!important; }
+@media(max-width:639px) { .health-additional-options { grid-template-columns:1fr; } }

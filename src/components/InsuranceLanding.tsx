@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import TermLandingDetails from "./TermLandingDetails";
-import HealthLandingDetails, { HealthMembershipOptions, HealthBenefitsTable } from "./HealthLandingDetails";
+import HealthLandingDetails, { HealthMembershipOptions, HealthBenefitsTable, HealthAdditionalOptions } from "./HealthLandingDetails";
 import CriticalLandingDetails, { CriticalFamilyRow, criticalAgeTag } from "./CriticalLandingDetails";
 import RemainingLandingDetails, { FamilyAccidentBenefits, remainingAgeTag } from "./RemainingLandingDetails";
 import Link from "next/link";
@@ -77,6 +77,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       {page.type==="term-insurance"&&<TermLandingDetails pageId={page.id} onWhatsApp={()=>track("whatsapp_click",page.id)}/>}
       {page.id==="3.5"&&<HealthLandingDetails pageId={page.id}/>}
       {page.type==="health-insurance"&&<HealthBenefitsTable/>}
+      {page.type==="health-insurance"&&<HealthAdditionalOptions onWhatsApp={()=>track("whatsapp_click",page.id)}/>}
       {page.type==="critical-illness-insurance"&&<CriticalLandingDetails pageId={page.id}/>}
       <RemainingLandingDetails pageId={page.id}/>
     </section>

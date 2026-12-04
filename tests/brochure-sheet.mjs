@@ -19,7 +19,7 @@ const {saveBrochureToSheet}=await import('data:text/javascript;base64,'+Buffer.f
 process.env.BOOKING_SHEET_WEBHOOK_URL='https://script.google.com/macros/s/fixture/exec';process.env.BOOKING_SHEET_WEBHOOK_SECRET='fixture-only';
 const originalFetch=globalThis.fetch;
 for(const permission of ['Yes','No']){
- globalThis.fetch=async(url,options)=>{const envelope=JSON.parse(options.body),payload=JSON.parse(envelope.payload);assert.equal(payload.messagingPermission,permission);assert.equal(payload.consentText,'I agree to be contacted about this request. WhatsApp permission: '+(permission==='Yes'?'given':'not given')+'.');return Response.json({ok:true,saved:true,requestId:data.requestId})};
+ globalThis.fetch=async(url,options)=>{const envelope=JSON.parse(options.body),payload=JSON.parse(envelope.payload);assert.equal(payload.messagingPermission,permission);assert.equal(payload.consentText,'I agree to be contacted about this request. WhatsApp permission: '+(permission==='Yes'?'given':'not given')+'. Email permission: not given.');return Response.json({ok:true,saved:true,requestId:data.requestId})};
  await saveBrochureToSheet({...data,messagingPermission:permission});
 }
 globalThis.fetch=originalFetch;delete process.env.BOOKING_SHEET_WEBHOOK_URL;delete process.env.BOOKING_SHEET_WEBHOOK_SECRET;

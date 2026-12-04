@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
-import { landingPages, finderDestination, landingOptions, landingFor } from '../src/lib/insurance-landings';
+import { landingPages, landingCardOption, finderDestination, landingOptions, landingFor } from '../src/lib/insurance-landings';
 import { parseBrochureRequest } from '../src/lib/brochure-request';
-assert.equal(landingPages.length,28);
+assert.equal(landingPages.length,63);
 assert.equal(new Set(landingPages.map(p=>p.age)).size,7);
 for(const page of landingPages){
  assert.equal(page.primaryCTA,'Learn More');
@@ -24,4 +24,11 @@ assert.equal(landingFor('critical-illness-insurance','all-ages')?.options.length
 assert.ok(landingFor('critical-illness-insurance','all-ages')?.options.includes('JN Life AIDE'));
 
 for(const page of landingPages) assert.ok(page.options.every(option=>!/^all .* above$/i.test(option)),page.id);
-console.log('Batches one to four passed: all28 routes, real plan options, consent, valid submissions, rejected tampering, no invented KYC and picker mappings.');
+console.log('All63 routes passed, real plan options, consent, valid submissions, rejected tampering, no invented KYC and picker mappings.');
+
+for(const page of landingPages) for(const [index,card] of page.cards.filter(c=>!c.hidden).entries()) assert.ok(landingOptions(page).includes(landingCardOption(page,card,index)),page.id);
+assert.equal(landingCardOption(landingFor('personal-accident','all-ages')!,landingFor('personal-accident','all-ages')!.cards[1],1),'Sagicor Protectors');
+
+const emailPage=landingPages[0]; const emailBody={name:'Fixture',email:'test@example.com',phone:'+12025550147',type:emailPage.type,age:emailPage.age,pageId:emailPage.id,product:landingOptions(emailPage)[0],contactConsent:true,requestId:randomUUID()};
+assert.equal(parseBrochureRequest(emailBody)?.emailPermission,'Permission not given');
+assert.equal(parseBrochureRequest({...emailBody,emailConsent:true})?.emailPermission,'Permission given');
