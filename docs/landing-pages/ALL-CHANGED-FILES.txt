@@ -1,0 +1,113 @@
+M	docs/booking-sheet.gs
+A	docs/landing-pages/BATCH-1-REVIEW.md
+A	docs/landing-pages/BATCH-2-FILES.txt
+A	docs/landing-pages/BATCH-2-REVIEW.md
+A	docs/landing-pages/BATCH-3-FILES.txt
+A	docs/landing-pages/BATCH-3-REVIEW.md
+A	docs/landing-pages/BATCH-4-FILES.txt
+A	docs/landing-pages/BATCH-4-REVIEW.md
+A	docs/landing-pages/CHANGED-FILES.txt
+A	docs/landing-pages/CHECKPOINT.md
+A	docs/landing-pages/HEALTH-COPY-OVERRIDES.json
+A	docs/landing-pages/REQUEST.md
+A	docs/landing-pages/SOURCE-CONTENT.md
+R100	public/documents/g-assure.pdf	private/documents/g-assure.pdf
+R100	public/documents/g-care.pdf	private/documents/g-care.pdf
+R100	public/documents/g-evolution.pdf	private/documents/g-evolution.pdf
+R100	public/documents/g-flexi.pdf	private/documents/g-flexi.pdf
+R100	public/documents/g-health.pdf	private/documents/g-health.pdf
+R100	public/documents/g-instant.pdf	private/documents/g-instant.pdf
+R100	public/documents/g-lifesaver.pdf	private/documents/g-lifesaver.pdf
+R100	public/documents/jn-retirement-faq.pdf	private/documents/jn-retirement-faq.pdf
+R100	public/documents/jn-retirement-handbook.pdf	private/documents/jn-retirement-handbook.pdf
+R100	public/documents/s-hospitality-doc.pdf	private/documents/s-hospitality-doc.pdf
+R100	public/documents/s-max-doc.pdf	private/documents/s-max-doc.pdf
+R100	public/documents/s-pro-doc.pdf	private/documents/s-pro-doc.pdf
+R100	public/documents/s-ultra-doc.pdf	private/documents/s-ultra-doc.pdf
+A	public/images/landing/accident-5-1.jpg
+A	public/images/landing/accident-5-2.jpg
+A	public/images/landing/accident-5-3.jpg
+A	public/images/landing/accident-5-4.jpg
+A	public/images/landing/accident-5-5.jpg
+A	public/images/landing/accident-5-6.jpg
+A	public/images/landing/accident-5-7.jpg
+A	public/images/landing/critical-4-1.jpg
+A	public/images/landing/critical-4-2.jpg
+A	public/images/landing/critical-4-3.jpg
+A	public/images/landing/critical-4-4.jpg
+A	public/images/landing/critical-4-5.jpg
+A	public/images/landing/critical-4-6.jpg
+A	public/images/landing/critical-4-7.jpg
+A	public/images/landing/group-8-1.jpg
+A	public/images/landing/group-8-2.jpg
+A	public/images/landing/group-8-3.jpg
+A	public/images/landing/group-8-4.jpg
+A	public/images/landing/group-8-5.jpg
+A	public/images/landing/group-8-6.jpg
+A	public/images/landing/group-8-7.jpg
+A	public/images/landing/guidance-9-1.jpg
+A	public/images/landing/guidance-9-2.jpg
+A	public/images/landing/guidance-9-3.jpg
+A	public/images/landing/guidance-9-4.jpg
+A	public/images/landing/guidance-9-5.jpg
+A	public/images/landing/guidance-9-6.jpg
+A	public/images/landing/health-3-1.jpg
+A	public/images/landing/health-3-2.jpg
+A	public/images/landing/health-3-3.jpg
+A	public/images/landing/health-3-4.jpg
+A	public/images/landing/health-3-5.jpg
+A	public/images/landing/health-3-6.jpg
+A	public/images/landing/health-3-7.jpg
+A	public/images/landing/investment-7-1.jpg
+A	public/images/landing/investment-7-2.jpg
+A	public/images/landing/investment-7-3.jpg
+A	public/images/landing/investment-7-4.jpg
+A	public/images/landing/investment-7-5.jpg
+A	public/images/landing/investment-7-6.jpg
+A	public/images/landing/investment-7-7.jpg
+A	public/images/landing/joanson-9-7.jpg
+A	public/images/landing/life-1-1.jpg
+A	public/images/landing/life-1-2.jpg
+A	public/images/landing/life-1-3.jpg
+A	public/images/landing/life-1-4.jpg
+A	public/images/landing/life-1-5.jpg
+A	public/images/landing/life-1-6.jpg
+A	public/images/landing/life-1-7.jpg
+A	public/images/landing/retirement-6-1.jpg
+A	public/images/landing/retirement-6-2.jpg
+A	public/images/landing/retirement-6-3.jpg
+A	public/images/landing/retirement-6-4.jpg
+A	public/images/landing/retirement-6-5.jpg
+A	public/images/landing/retirement-6-6.jpg
+A	public/images/landing/retirement-6-7.jpg
+A	public/images/landing/term-2-1.jpg
+A	public/images/landing/term-2-2.jpg
+A	public/images/landing/term-2-3.jpg
+A	public/images/landing/term-2-4.jpg
+A	public/images/landing/term-2-5.jpg
+A	public/images/landing/term-2-6.jpg
+A	public/images/landing/term-2-7.jpg
+A	scripts/import-insurance-landings.py
+M	src/app/(site)/contact/page.tsx
+A	src/app/(site)/insurance/[type]/[age]/landing.css
+A	src/app/(site)/insurance/[type]/[age]/page.tsx
+M	src/app/(site)/layout.tsx
+M	src/app/api/lead/route.ts
+M	src/app/globals.css
+M	src/app/layout.tsx
+M	src/components/BrandTagline.tsx
+A	src/components/CriticalLandingDetails.tsx
+A	src/components/HealthLandingDetails.tsx
+M	src/components/Hero.tsx
+A	src/components/InsuranceLanding.tsx
+A	src/components/RemainingLandingDetails.tsx
+A	src/components/TermLandingDetails.tsx
+M	src/components/WelcomeIntro.tsx
+A	src/lib/brochure-request.ts
+A	src/lib/brochure-sheet.ts
+M	src/lib/defaults.ts
+A	src/lib/insurance-landing-pages.json
+A	src/lib/insurance-landings.ts
+A	src/lib/landing-photos.json
+A	tests/brochure-sheet.mjs
+A	tests/insurance-landings.ts

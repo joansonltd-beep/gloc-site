@@ -138,3 +138,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Remaining: consolidatedreviewPDF; finalproductionbuildandlivecrawl/formsavechecks. Originalbranchmain6acbe48 untilfullrollout.
 
 - LatestownersteeringHealthblendwithhttps://www.bulwarkja.com/health-insurance/. Readsource:options1–3matchownerfigures,option4retainedfromownerconfirmedrates. Addedoriginalshortoverview/useinstructionsandseparateoptionaldependentlife,parentallife,supplementallife,criticalillnesstopics. NolinksawayfromsiteexceptownWA. SourceAdditionalHealth19–64and11illness/25dependantageclaimsNOTappliedtobaseplanbecauseunclearwhichseparateoption;recordinconsolidatedreview.
+
+## Latest link update and publication
+- All63 landing pages complete; consolidated11-page reviewPDF rendered/inspected and saved REVIEW-ALL-PAGES.pdf.
+- Owner requested Talk about my options below every Get this brochure; sharedcard nowlinks /book. WhatsAppJoanson actions nowdisplay Whatsapp him now with nowunderlined. OthercustomCTA wording preserved.
+- Commit87e2d1e pushedmainandpreview. TypeScriptand63route/formvalidationpassed.
+- Vercelidentityverificationcompleted. Olderduplicatepromotioncancelled; newestmainproductionreleasequeued automatically. Actualpublicdomainverificationpending; donotassumepreviewstatusmeanslive.
