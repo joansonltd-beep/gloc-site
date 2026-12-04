@@ -12,3 +12,15 @@ assert.equal(context.doPost(envelope()).saved,true);assert.equal(rows.length,1);
 assert.equal(context.doPost(envelope()).saved,true);assert.equal(rows.length,1);
 assert.equal(context.doPost(envelope({signature:'bad'})).saved,false);assert.equal(context.doPost(envelope({timestamp:0})).saved,false);assert.equal(locked,false);assert.equal('rows' in context.doGet(),false);
 console.log('Brochure receiver passed: fixed tab,14 columns, metadata and consent, formula safety, deduplication and signature rejection.');
+import ts from 'typescript';
+const source=readFileSync('src/lib/brochure-sheet.ts','utf8').replace(/^import 'server-only';\r?\n/,'').replace(/^import \{ brochureConsent.*\r?\n/m,'const brochureConsent="I agree to be contacted about this request.";\n');
+const compiled=ts.transpileModule(source,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ES2022}}).outputText;
+const {saveBrochureToSheet}=await import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
+process.env.BOOKING_SHEET_WEBHOOK_URL='https://script.google.com/macros/s/fixture/exec';process.env.BOOKING_SHEET_WEBHOOK_SECRET='fixture-only';
+const originalFetch=globalThis.fetch;
+for(const permission of ['Yes','No']){
+ globalThis.fetch=async(url,options)=>{const envelope=JSON.parse(options.body),payload=JSON.parse(envelope.payload);assert.equal(payload.messagingPermission,permission);assert.equal(payload.consentText,'I agree to be contacted about this request. WhatsApp permission: '+(permission==='Yes'?'given':'not given')+'.');return Response.json({ok:true,saved:true,requestId:data.requestId})};
+ await saveBrochureToSheet({...data,messagingPermission:permission});
+}
+globalThis.fetch=originalFetch;delete process.env.BOOKING_SHEET_WEBHOOK_URL;delete process.env.BOOKING_SHEET_WEBHOOK_SECRET;
+console.log('Phone permission delivery passed: unchecked explicitly not given, checked explicitly given.');

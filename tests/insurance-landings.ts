@@ -9,7 +9,7 @@ for(const page of landingPages){
  assert.ok(page.headline&&page.subheadline&&page.why&&page.options.length);
  assert.equal(page.options.at(-1),'Not sure yet, recommend one');
  const body={name:'Synthetic brochure test',email:'test@example.com',phone:'+1 202 555 0147',type:page.type,age:page.age,pageId:page.id,product:landingOptions(page)[0],contactConsent:true,requestId:randomUUID(),utmSource:'batch-one-test'};
- const valid=parseBrochureRequest(body);assert.ok(valid);assert.equal(valid.pageId,page.id);assert.equal(valid.dateOfBirth,'');
+ const valid=parseBrochureRequest(body);assert.ok(valid);assert.equal(valid.pageId,page.id);assert.equal(valid.dateOfBirth,'');assert.equal(valid.messagingPermission,"No");assert.equal(parseBrochureRequest({...body,whatsappConsent:true})?.messagingPermission,"Yes");assert.equal(parseBrochureRequest({...body,whatsappConsent:"on"})?.messagingPermission,"No");
  assert.equal(parseBrochureRequest({...body,contactConsent:false}),null);
  assert.equal(parseBrochureRequest({...body,pageId:'9.9'}),null);
  assert.equal(parseBrochureRequest({...body,product:'Invalid product'}),null);

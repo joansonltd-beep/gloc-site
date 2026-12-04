@@ -33,7 +33,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
     if(!requestId.current)requestId.current=crypto.randomUUID();
     setState("sending");
     try {
-      const response=await fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},signal:AbortSignal.timeout(25000),body:JSON.stringify({...values,source:"landing-brochure-request",requestId:requestId.current,contactConsent:values.contactConsent==="on",type:page.type,age:page.age,pageId:page.id,utmSource:new URLSearchParams(location.search).get("utm_source")||""})});
+      const response=await fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},signal:AbortSignal.timeout(25000),body:JSON.stringify({...values,source:"landing-brochure-request",requestId:requestId.current,contactConsent:values.contactConsent==="on",whatsappConsent:values.whatsappConsent==="on",type:page.type,age:page.age,pageId:page.id,utmSource:new URLSearchParams(location.search).get("utm_source")||""})});
       const result=await response.json();
       if(!response.ok || result.saved!==true)throw Error("Not saved");
       setFirstName(String(values.name).trim().split(/\s+/)[0]);setState("success");track("brochure_request",page.id,requestId.current);
@@ -72,7 +72,8 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       {state==="success"?<p className="landing-success" role="status">Thanks, {firstName}. Joanson will send your brochure personally and follow up with you.</p>:<form onSubmit={submit} ref={formRef}>
         <label>Name<input name="name" autoComplete="name" maxLength={100} required/></label>
         <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required/></label>
-        <label>WhatsApp Number<input name="phone" type="tel" autoComplete="tel" defaultValue="+1 876 " maxLength={30} required pattern="[+0-9 ()-]{7,30}"/></label>
+        <label>Phone Number<input name="phone" type="tel" autoComplete="tel" defaultValue="+1 876 " maxLength={30} required pattern="[+0-9 ()-]{7,30}"/></label>
+        <label className="landing-consent"><input type="checkbox" name="whatsappConsent"/><span>You may contact me on WhatsApp at this number.</span></label>
         <label>Preferred Carrier/Product<select name="product" value={product} onChange={e=>setProduct(e.target.value)} required><option value="" disabled>Choose an option</option>{options.map(option=><option key={option}>{option}</option>)}</select></label>
         <input type="hidden" name="age" value={page.age}/><input type="hidden" name="type" value={page.type}/><input type="hidden" name="pageId" value={page.id}/>
         <div hidden aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off"/></label></div>
