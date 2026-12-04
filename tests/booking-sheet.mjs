@@ -19,7 +19,7 @@ assert.equal(records.length,1);assert.equal(locked,false);
 assert.equal('rows' in context.doGet(),false);
 console.log('Booking receiver passed: signed writes, exact 30-column mapping, literal text, permissions, duplicate requests, rejected invalid/expired signatures, no public records.');
 import ts from 'typescript';
-const serverSource=readFileSync('src/lib/booking-sheet.ts','utf8').replace(/^import 'server-only';\r?\n/,'').replace(/^import \{ enquiryConsent.*\r?\n/m,'const enquiryConsent="fixture consent";\n');
+const serverSource=readFileSync('src/lib/booking-sheet.ts','utf8').replace(/^import 'server-only';\r?\n/,'').replace(/^import \{ bookingConsent.*\r?\n/m,'const bookingConsent="fixture booking consent", enquiryConsent="fixture consent";\n');
 const compiled=ts.transpileModule(serverSource,{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.ES2022}}).outputText;
 const {saveBookingToSheet}=await import('data:text/javascript;base64,'+Buffer.from(compiled).toString('base64'));
 await assert.rejects(saveBookingToSheet(data),/not configured/);

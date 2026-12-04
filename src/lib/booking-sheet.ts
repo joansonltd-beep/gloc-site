@@ -1,6 +1,6 @@
 import 'server-only';
 import { createHmac } from 'node:crypto';
-import { enquiryConsent, type parseEnquiry } from '@/lib/insurance-enquiry';
+import { bookingConsent, enquiryConsent, type parseEnquiry } from '@/lib/insurance-enquiry';
 
 type Enquiry = NonNullable<ReturnType<typeof parseEnquiry>>;
 
@@ -11,7 +11,8 @@ export async function saveBookingToSheet(enquiry: Enquiry) {
   const endpoint = new URL(url);
   if (endpoint.protocol !== 'https:' || endpoint.hostname !== 'script.google.com' || !/^\/macros\/s\/[\w-]+\/exec$/.test(endpoint.pathname)) throw new Error('Invalid booking sheet endpoint');
   const timestamp = Date.now();
-  const payload = JSON.stringify({...enquiry,consentText:enquiryConsent});
+  const consentText = 'bookingFormVersion' in enquiry && enquiry.bookingFormVersion === 2 ? bookingConsent : enquiryConsent;
+  const payload = JSON.stringify({...enquiry,consentText});
   const signature = createHmac('sha256',secret).update(`${timestamp}.${payload}`).digest('hex');
   const response = await fetch(endpoint,{
     method:'POST',headers:{'Content-Type':'application/json'},

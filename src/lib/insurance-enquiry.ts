@@ -15,6 +15,7 @@ export const contactMethods = ["Phone", "WhatsApp", "iMessage", "Email"] as cons
 export const enquiryEntries = ["Coverage finder", "Financial assessment request", "Conversation request", "Consultation request", "Coverage enquiry", "Term insurance enquiry", "Group benefits enquiry", "Market survey"] as const;
 export type EnquiryEntry = typeof enquiryEntries[number];
 export const enquiryConsent = "I agree that Joanson Baptiste James may use these details to respond to my enquiry by my chosen contact method.";
+export const bookingConsent = "I agree that Joanson Baptiste James may use these details to contact me about my enquiry.";
 
 export function enquiryChoice(value: unknown, options: readonly string[]) {
   return typeof value === "string" && options.includes(value) ? value : "";
@@ -51,6 +52,27 @@ export function parseEnquiry(body: Record<string, unknown>) {
   const timeframeOmitted = consultation && body.timeframe === undefined;
   const dateOfBirth = text(body.dateOfBirth, 10);
   const birth = new Date(dateOfBirth);
+  if (consultation && body.bookingFormVersion === 2) {
+    const working = employed || employment === "Self-employed";
+    const bestTimeToContact = text(body.bestTimeToContact, 250);
+    const jobTitle = working ? text(body.jobTitle, 100) : "";
+    const company = working ? text(body.company, 100) : "";
+    const pattyShop = text(body.pattyShop, 150);
+    if (!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(requestId) ||
+        !name || !/^\+?[\d\s()-]+$/.test(phone) || digits.length < 7 || digits.length > 15 ||
+        !/^\d{4}-\d{2}-\d{2}$/.test(dateOfBirth) || dateOfBirth < "1900-01-01" || !Number.isFinite(birth.getTime()) ||
+        birth.toISOString().slice(0, 10) !== dateOfBirth || birth > new Date() ||
+        !enquiryChoice(employment, consultationEmploymentTypes) || !bestTimeToContact || !pattyShop ||
+        (working && (!jobTitle || !company)) || body.contactConsent !== true) return null;
+    const whatsapp = body.messagingPermission === "Yes";
+    return { requestId, name, phone, email, emailConsent, emailPermission: emailConsent ? "Permission given" : "Permission not given",
+      age, dateOfBirth, employment, employmentBasis: "", company, jobTitle, pattyShop, bestTimeToContact,
+      bookingFormVersion: 2 as const, messagingPermission: whatsapp ? "Yes" : "No", method: whatsapp ? "WhatsApp" : "Phone",
+      goal: "", currentCover: "", timeframe: "", entry, incomeType: "", incomeAmount: "", incomeFrequency: "",
+      contactDays: [] as string[], contactWindows: [bestTimeToContact],
+      notes: [jobTitle && `Job title: ${jobTitle}`, `Favourite patty shop: ${pattyShop}`].filter(Boolean).join("\n"),
+      contactConsent: true as const, headcount: 0, coverAmount: 0, purpose: "", survey: undefined, informationConsent: undefined };
+  }
   const incomeType = enquiryChoice(body.incomeType, incomeTypes);
   const hasIncome = incomeType !== "No income";
   const amount = text(body.incomeAmount, 18);

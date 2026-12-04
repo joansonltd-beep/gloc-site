@@ -6,7 +6,7 @@ import { trackBookingConversion } from "@/lib/booking-conversion";
 import Link from "next/link";
 import { useEffect, useRef, useState, type InputHTMLAttributes } from "react";
 import type { Answers } from "@/lib/market-survey";
-import { coverageGoals, employmentTypes, consultationEmploymentTypes, employmentBases, coverStatuses, timeframes, contactMethods, enquiryConsent, contactDays, contactWindows, incomeTypes, incomeFrequencies, type EnquiryEntry } from "@/lib/insurance-enquiry";
+import { coverageGoals, employmentTypes, consultationEmploymentTypes, employmentBases, coverStatuses, timeframes, contactMethods, bookingConsent, enquiryConsent, contactDays, contactWindows, incomeTypes, incomeFrequencies, type EnquiryEntry } from "@/lib/insurance-enquiry";
 
 const input = "mt-3 block w-full border border-slate-300 bg-white p-3 font-normal";
 type Question = {
@@ -69,8 +69,22 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
     { key: "notes", title: "Comments", control: "comments", optional: true },
     { key: "contactConsent", title: "Permission to respond", control: "consent" },
   ];
-  const consultationOrder = ["name", "dateOfBirth", "employment", ...(employed ? ["employmentBasis"] : []), "goal", "currentCover", "phone", "messagingPermission", "email", "method", "contactDays", "contactWindows", "notes", "contactConsent"];
-  const questions = consultation ? consultationOrder.map(key => allQuestions.find(question => question.key === key)!) : allQuestions;
+  const existingQuestion = (key: string) => allQuestions.find(question => question.key === key)!;
+  const working = employed || values.employment === "Self-employed";
+  const questions: Question[] = consultation ? [
+    { ...existingQuestion("name"), title: "Name" },
+    existingQuestion("dateOfBirth"),
+    { ...existingQuestion("phone"), title: "Phone number" },
+    existingQuestion("email"),
+    { key: "bestTimeToContact", title: "Best time to contact you", attributes: { maxLength: 250, placeholder: "For example: weekdays after 5 pm (include your time zone)" } },
+    existingQuestion("employment"),
+    ...(working ? [
+      { key: "jobTitle", title: "Job title", attributes: { maxLength: 100, autoComplete: "organization-title" } },
+      { key: "company", title: "Name of company", attributes: { maxLength: 100, autoComplete: "organization" } },
+    ] : []),
+    { key: "pattyShop", title: "What's your favorite Patty Shop?", attributes: { maxLength: 150, placeholder: "No favourite yet? You can say that too." } },
+    existingQuestion("contactConsent"),
+  ] : allQuestions;
   const question = questions[step];
   const { key, optional } = question;
   const last = step === questions.length - 1;
@@ -80,7 +94,7 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
   function update(key: string, value: string) {
     setValues(previous => ({ ...previous, [key]: value,
       ...(key === "messagingPermission" && value !== "Yes" && ["WhatsApp", "iMessage"].includes(previous.method) ? { method: "" } : {}),
-      ...(key === "employment" ? { employmentBasis: "" } : {}),
+      ...(key === "employment" ? { employmentBasis: "", ...(consultation && !["Employed Full time", "Employed Part time", "Self-employed"].includes(value) ? {jobTitle: "", company: ""} : {}) } : {}),
       ...(key === "email" ? { emailConsent: "", ...(previous.method === "Email" ? { method: "" } : {}) } : {}),
       ...(key === "emailConsent" && !value && previous.method === "Email" ? { method: "" } : {}),
       ...(key === "incomeType" && value === "No income" ? { incomeAmount: "", incomeFrequency: "" } : {}),
@@ -106,8 +120,8 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
     try {
       const response = await fetch("/api/lead", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...values, ...schedule, age, entry, survey, informationConsent: Boolean(survey), source: "website-insurance-enquiry", requestId: requestId.current, emailConsent: values.emailConsent === "on", contactConsent: values.contactConsent === "on" }),
-        signal: AbortSignal.timeout(15000),
+        body: JSON.stringify({ ...values, ...schedule, age, entry, ...(consultation ? {bookingFormVersion:2} : {}), survey, informationConsent: Boolean(survey), source: "website-insurance-enquiry", requestId: requestId.current, emailConsent: values.emailConsent === "on", contactConsent: values.contactConsent === "on" }),
+        signal: AbortSignal.timeout(25000),
       });
       const result = await response.json();
       if (response.ok && result.saved === true) {
@@ -127,7 +141,7 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
   if (status === "sent") return (
     <section ref={prompt} tabIndex={-1} role="status" className="mt-6 border border-slate-200 bg-white p-6">
       <h2 className="text-xl font-semibold text-brand">{consultation ? "Your conversation request was received" : "Your enquiry was received"}</h2>
-      <p className="mt-2 text-slate-600">{consultation ? "I will contact you within 48 hours using your chosen contact method to arrange a suitable time. Your appointment is not confirmed yet." : "Let’s continue the conversation using the contact method you selected."}</p>
+      <p className="mt-2 text-slate-600">{consultation ? "I will contact you within 48 hours to arrange a suitable time. Your appointment is not confirmed yet." : "Let’s continue the conversation using the contact method you selected."}</p>
       <Link href="/" className="button-text">Return to the website</Link>
     </section>
   );
@@ -164,7 +178,7 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
             <>
               <label className="mt-4 flex items-start gap-3 text-sm text-slate-700">
                 <input type="checkbox" aria-label="Agree to be contacted" required className="mt-1" checked={value === "on"} onChange={event => update(key, event.target.checked ? "on" : "")} />
-                <span>{enquiryConsent}</span>
+                <span>{consultation ? bookingConsent : enquiryConsent}</span>
               </label>
               <Link href="/privacy" className="mt-3 inline-block text-sm underline">Privacy policy</Link>
             </>
@@ -181,6 +195,10 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
           ) : (
             <>
               <input {...attributes} aria-label={title} required={!optional || (key === "email" && values.emailConsent === "on")} className={input} value={value} onChange={event => update(key, event.target.value)} />
+              {consultation && key === "phone" && <label className="mt-4 flex items-start gap-3 text-sm text-slate-700">
+                <input type="checkbox" className="mt-1" checked={values.messagingPermission === "Yes"} onChange={event => update("messagingPermission", event.target.checked ? "Yes" : "No")} />
+                <span>You may contact me on WhatsApp at this number.</span>
+              </label>}
               {key === "email" && <>
                 <label className="mt-4 flex items-start gap-3 text-sm text-slate-700">
                   <input type="checkbox" className="mt-1" checked={values.emailConsent === "on"} onChange={event => update("emailConsent", event.target.checked ? "on" : "")} />
