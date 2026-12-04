@@ -78,3 +78,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Photo slide line breaks updated per owner: Your Advisor / for / product, each on its own line. Existing font and sizing preserved.
 
 - Loading photo product names use established intro/header colour families: Life gold, Health blue, Critical Illness coral, Pension/Retirement purple, Group mint. Prefix remains white. Line breaks preserved. Preview only.
+
+- Advisor on each photo slide now matches that slide's product colour; Your and for remain white. Preview only.

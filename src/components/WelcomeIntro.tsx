@@ -77,7 +77,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
         {!bookingPage && slides.map((slide, index) => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
             <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
-            <span className={`intro-slide-label ${taglineClassName}`}><span className="intro-slide-prefix">Your Advisor<br />for</span><span className={`intro-product intro-product-${slide.photo}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span></span>
+            <span className={`intro-slide-label ${taglineClassName}`}><span className="intro-slide-prefix">Your <span className={`intro-product-${slide.photo}`}>Advisor</span><br />for</span><span className={`intro-product intro-product-${slide.photo}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span></span>
           </div>
         ))}
         <div className="intro-slide intro-brand">
