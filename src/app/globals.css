@@ -1189,3 +1189,14 @@ body { background: #fff; }
 .intro-product-critical-illness-care { color:#ff9f8f; }
 .intro-product-pensions-couple { color:#d1b3ff; }
 .intro-product-group { color:#8edbc7; }
+
+/* Slightly quicker drawing, with the same post-draw flag reveal. */
+.welcome-intro[data-mode="playing"] .intro-coastline,
+.welcome-intro[data-mode="playing"] .intro-logo path { animation-duration:3200ms; }
+.welcome-intro[data-mode="playing"] .intro-parish { animation-duration:2900ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] { animation-delay:5600ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] { animation-delay:9600ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-logo-colour { animation-delay:3650ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-logo-colour { animation-delay:7650ms; }

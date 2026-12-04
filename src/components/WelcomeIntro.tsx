@@ -63,7 +63,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
     if (!visible || !playing) return;
     const timer = window.setTimeout(() => {
       setVisible(false);
-    }, brandStart + 6350);
+    }, brandStart + 5850);
     const dismiss = () => { if (!preview) setVisible(false); };
     window.addEventListener("keydown", dismiss, { once: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };

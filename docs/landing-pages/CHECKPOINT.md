@@ -80,3 +80,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Loading photo product names use established intro/header colour families: Life gold, Health blue, Critical Illness coral, Pension/Retirement purple, Group mint. Prefix remains white. Line breaks preserved. Preview only.
 
 - Advisor on each photo slide now matches that slide's product colour; Your and for remain white. Preview only.
+
+- Owner requested Joanson sequence a touch faster: drawing shortened500ms (coast/logo3200ms, parishes2900ms), flag/colour reveal and page exit500ms earlier. Photo timing unchanged800ms. Home9850ms total, book5850ms. Preview only.
