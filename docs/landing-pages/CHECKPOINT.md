@@ -117,3 +117,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - All28renderedpages200/noindex/currentcopy/noPDFlinks. TS,28route/formvalidation,brochureSheetandbookingconversiontests pass. Browser4.7sixproducts/selection,4.5age60/60/64/65tags/mobile390singlecolumn/nooverflow,4.2sixpersoniconrowpassed.
 - Sourcewordingflagsretainedforownerreview. NoLife1.6crosslinkfrom4.6dueselector-onlyinstruction. Remaining35pages/5batches.
 - Finalpreviewdeploymentpending. Production6acbe48hasintrochangeonly;alllandingpagesremainpreview.
+
+## Final Batch4 checkpoint
+- Completed code/assets commit b0c0b57c5eddc4cf207ebf01eef1c1dbbcd7d2e4 deployed successfully to https://gloc-site-je2pu7ra8-gloc-s-projects1.vercel.app . Example /insurance/critical-illness-insurance/26-to-35 .
+-28of63 landing pages ready for review. Next batch5 is seven Personal Accident pages. Remaining35 routes disabled until their batches. Batch4 source flags/photo substitutes in BATCH-4-REVIEW; all changed files in BATCH-4-FILES.
+- Production main6acbe48 has restored looping Your Advisor for beneath drawing and no photo prefixes. Production retains no landing routes. Landing preview branch codex/insurance-landing-pages remains separate.
+- Local dev still http://localhost:3264, INTRO_PREVIEW=1. Browser/photo checks completed before final build. No pending user permission or browser takeover.

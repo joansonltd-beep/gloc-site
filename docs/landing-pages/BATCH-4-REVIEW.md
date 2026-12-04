@@ -45,3 +45,8 @@ Scene alternatives:4.3 shows one teenager;4.4 exact ages are unverified;4.5 an o
 All28 rendered pages returned200 with noindex and complete current copy. NoPDF links appeared. TypeScript,28-route form validation, brochure spreadsheet receiver and booking conversion checks passed.
 
 Browser checks:4.7 exposes six real plan options plus Not sure and selecting Maximum Protector chooses the matching product;4.5 entry-age tags are60,60,64,65 and cards stack at390px with no page overflow;4.2 displays six person outlines and You + up to5. No new link between landing pages was added.
+
+Additional copy flag for4.6: "Standalone critical illness plans close before66." The supplied library supports a statement about the plans in this comparison, rather than all plans in the market. Suggested fix: "The standalone critical illness plans in this comparison close before66." Original copy remains unchanged for review.
+
+Final preview deployment succeeded for b0c0b57c5eddc4cf207ebf01eef1c1dbbcd7d2e4:
+https://gloc-site-je2pu7ra8-gloc-s-projects1.vercel.app/insurance/critical-illness-insurance/26-to-35
