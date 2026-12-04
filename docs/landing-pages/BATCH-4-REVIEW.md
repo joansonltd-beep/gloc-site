@@ -35,3 +35,13 @@ Original supplied copy remains unchanged pending owner decision:
 ## Verification
 
 In progress. Photo sources, scene alternatives, final checks and preview URL will be saved below.
+
+## Completed photo and browser checks
+
+Seven real licensed photos are saved, each1800px wide and landscape. Source URLs, licences, dimensions, hashes and scene notes are in src/lib/landing-photos.json. Final hashes and licence records were verified. Visual duplicate checks against existing site, earlier21 landing photos and intro passed.
+
+Scene alternatives:4.3 shows one teenager;4.4 exact ages are unverified;4.5 an older adult and interracial partner rather than verified early60s couple;4.6 one older man reading digitally rather than a retired couple reading together.
+
+All28 rendered pages returned200 with noindex and complete current copy. NoPDF links appeared. TypeScript,28-route form validation, brochure spreadsheet receiver and booking conversion checks passed.
+
+Browser checks:4.7 exposes six real plan options plus Not sure and selecting Maximum Protector chooses the matching product;4.5 entry-age tags are60,60,64,65 and cards stack at390px with no page overflow;4.2 displays six person outlines and You + up to5. No new link between landing pages was added.

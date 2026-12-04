@@ -111,3 +111,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Live isolated commit6acbe48, only3intro/headercomponent/CSSfiles fromproductionf255dd5. Verceldeployment succeeded. Localbrowser verifieddrawingtagline; live/bookpageopens. No landingpagespublished.
 - CriticalIllnessbatch4.1–4.7codebuilt. Sourcecopyflags inBATCH-4-REVIEW.md.28routesenabledinpreview; photoassetreviewpending.
 - FixedCriticalpickerlabelalias and all-six/all-five productoptionexpansion. Life1.7fixed; future6.7/7.7dataalsofixedbutroutesnotenabled.28route/formvalidationandTSpass.
+
+## Batch4 completed
+- Critical4.1–4.7 completed;28of63 routes inpreview. Sevenfinallicensedrealphotos1800pxlandscape/hash/licencerecordsverified. Duplicatevisualcheckspassed;scenesubstitutionsrecordedBATCH-4-REVIEW.
+- All28renderedpages200/noindex/currentcopy/noPDFlinks. TS,28route/formvalidation,brochureSheetandbookingconversiontests pass. Browser4.7sixproducts/selection,4.5age60/60/64/65tags/mobile390singlecolumn/nooverflow,4.2sixpersoniconrowpassed.
+- Sourcewordingflagsretainedforownerreview. NoLife1.6crosslinkfrom4.6dueselector-onlyinstruction. Remaining35pages/5batches.
+- Finalpreviewdeploymentpending. Production6acbe48hasintrochangeonly;alllandingpagesremainpreview.
