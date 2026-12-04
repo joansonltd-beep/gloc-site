@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({
 });
 export default async function ContactPage() {
   const settings = await getSiteSettings();
-  const number = settings.whatsappNumber.replace(/\D/g, "");
+  const number = "18763195639";
   const display =
     number.length === 11 && number.startsWith("1")
       ? `+1 ${number.slice(1, 4)} ${number.slice(4, 7)} ${number.slice(7)}`
@@ -22,7 +22,7 @@ export default async function ContactPage() {
       label: "WhatsApp",
       value: "Send a message",
       href: buildWhatsAppLink(
-        number,
+        settings.whatsappNumber,
         "Hi Joanson, I'd like to discuss my planning questions.",
       ),
       icon: Chat,

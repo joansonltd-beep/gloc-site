@@ -1216,3 +1216,6 @@ body { background: #fff; }
 .intro-loop-caption .header-service-0 { color:#ff9f8f; }.intro-loop-caption .header-service-1 { color:#7cd8f3; }.intro-loop-caption .header-service-2 { color:#d1b3ff; }.intro-loop-caption .header-service-3 { color:#2ac880; }.intro-loop-caption .header-service-4 { color:#8edbc7; }
 .intro-loop-caption .header-service-slot { margin-left:.22em; }
 @media(max-width:600px) { .intro-loop-caption { font-size:clamp(16px,4vw,24px); } }
+
+.welcome-intro[data-mode="playing"] { pointer-events:auto; }
+html:has(.welcome-intro) { overflow:hidden; }

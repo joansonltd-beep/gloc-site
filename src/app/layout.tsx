@@ -73,7 +73,7 @@ export default function RootLayout({
     >
       <head>
         {/* Cover the first paint only when this visit will show the intro. */}
-        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var p=location.pathname;if(p!=="/"&&p!=="/book")return;var preview=${process.env.INTRO_PREVIEW === "1"}&&new URLSearchParams(location.search).get("introPreview")==="1";if(!preview&&(matchMedia("(prefers-reduced-motion: reduce)").matches||sessionStorage.getItem(p==="/book"?"joanson-book-intro-v1-seen":"joanson-intro-v2-seen")))return;document.documentElement.dataset.joansonIntroPending="true";setTimeout(function(){delete document.documentElement.dataset.joansonIntroPending},4000)}catch(e){}})();` }} />
+        <script dangerouslySetInnerHTML={{ __html: `(function(){try{var p=location.pathname;var landing=p.indexOf("/insurance/")===0&&new URLSearchParams(location.search).get("intro")==="1";if(p!=="/"&&p!=="/book"&&!landing)return;var preview=${process.env.INTRO_PREVIEW === "1"}&&new URLSearchParams(location.search).get("introPreview")==="1";if(!preview&&(matchMedia("(prefers-reduced-motion: reduce)").matches||(!landing&&sessionStorage.getItem(p==="/book"?"joanson-book-intro-v1-seen":"joanson-intro-v2-seen"))))return;document.documentElement.dataset.joansonIntroPending="true";setTimeout(function(){delete document.documentElement.dataset.joansonIntroPending},4000)}catch(e){}})();` }} />
       </head>
       <body className="min-h-full text-slate-900">
         {/* Google tag (gtag.js) ,  Google Ads conversion tracking.

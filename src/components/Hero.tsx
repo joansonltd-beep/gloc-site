@@ -44,7 +44,7 @@ export default function Hero({ headline, description }: { headline: string; desc
           {finder ? (
             <>
               <h2>Let’s get you started.</h2>
-              <form action="/insurance-enquiry" onSubmit={event => { event.preventDefault(); const data=new FormData(event.currentTarget); router.push(finderDestination(String(data.get("age")),String(data.get("goal")))); }} className="hero-finder" aria-label="Let’s get you started.">
+              <form action="/insurance-enquiry" onSubmit={event => { event.preventDefault(); const data=new FormData(event.currentTarget); const destination=finderDestination(String(data.get("age")),String(data.get("goal"))); router.push(`${destination}${destination.includes('?')?'&':'?'}intro=1`); }} className="hero-finder" aria-label="Let’s get you started.">
                 <label>I am
                   <select name="age" defaultValue="" required>
                     <option value="" disabled>Select an age range</option>

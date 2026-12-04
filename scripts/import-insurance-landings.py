@@ -8,8 +8,9 @@ def clean(s):
  # Owner approved removal of premium quotations only; benefit sums remain intact.
  s=re.sub(r' from J\$1,000 a month','',s)
  s=s.replace('premiums from J$5,000 a month invested', 'premiums invested')
- s=s.replace('Basic premium J$5,000 a month plus at least J$1,000 invested. ', '')
+ s=s.replace('Basic premium J$5,000 a month plus at least J$1,000 invested.', '')
  s=s.replace('Basic premium J$5,000 a month plus at least J$1,000 invested, no mortality charges taken from the funds and no policy fee.', 'No mortality charges taken from the funds and no policy fee.')
+ s=s.replace('brochure available on the site.', 'plan details on request.').replace('brochure on the site.', 'plan details on request.')
  return s
 pages=[]
 for i in range(1,len(parts),3):

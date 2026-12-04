@@ -41,7 +41,7 @@ export default async function SiteLayout({
     "@id": `${SITE_URL}/#advisor`,
     name: "Joanson “Joey” Baptiste James",
     description: "Independent insurance guidance and comparison across multiple insurers in Jamaica.",
-    telephone: `+${settings.whatsappNumber}`,
+    telephone: "+18763195639",
     jobTitle: "Financial advisor",
     url: SITE_URL,
     image: settings.headshotUrl || undefined,

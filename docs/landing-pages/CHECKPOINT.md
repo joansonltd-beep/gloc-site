@@ -125,3 +125,14 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Local dev still http://localhost:3264, INTRO_PREVIEW=1. Browser/photo checks completed before final build. No pending user permission or browser takeover.
 
 - Owner requested selector copy only: heading Let's get you started. and age label I am. Updated Hero heading/form accessible name/label on landing preview branch; routing unchanged. No production request for this edit.
+
+## Full rollout authorised, December 4
+- Owner explicitly approved publishing all63 landing pages live, with one consolidated review document. Seven-at-a-time preview restriction is superseded. Preserve supplied copy except existing approved transformations and Health plan override.
+- Latest headings: Let's get you started. / I am; Carrier and product options.
+- All63routes nowenabled,63heroassets available.35remaininglayouts/links/icons/age tags/call ordering complete. Actualownerportraitbundled9.7; no duplicateportraitinitswhystrip.
+- Let'sgo addsone-useintro=1 flag. Landingplaysbook/Jamaicaonlysequence,consumesflagpreservingUTM,refresh/directvisitdoesnotreplay. Localbrowserverifieddrawingdata-pagebook/nophotos/refreshnointro.
+- WAdefaultchanged2109898, contactdirectcalls/JSONLDtelephone retained3195639. Footer/AboutstaticAdvisor wordingmatcheslaterownerbranding.13brochurePDFsmovedfrompublic/documents toprivate/documents (kepttracked; noSanityuploads).
+- Cardselectionnowmatchesproduct/carrier safely; ambiguousmulti-productcardsselectNotSure ratherthanwrongproduct.9.7areasexplicitmapped. Premiumquotationleftin6.3removedandmessageCTAkept. Falsebrochure-on-sitephrasesreplacedwithplandetailsonrequest.
+- Addeduncheckedemailpermissionasrequiredbyearlierall-formsinstruction;explicitnotgiveninSheetconsent/fullJSONwhenunticked. NoSpreadsheetreceiverchange.
+- Localall63renderedroutes200/noindex/sourcecopy/noPDFlinks. TSand63route/formtestspass. Browsermobile9.6Call/Book/WAordering18px/nooverflow;9.7actualportrait/greenBook/areapreselect;5.2familybenefits;6.5incomegraphicverified.
+- Remaining: consolidatedreviewPDF; finalproductionbuildandlivecrawl/formsavechecks. Originalbranchmain6acbe48 untilfullrollout.

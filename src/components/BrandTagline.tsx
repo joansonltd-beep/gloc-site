@@ -23,7 +23,7 @@ export default function BrandTagline({ cycle = false, intro = false }: { cycle?:
     media.addEventListener("change", restart);
     return () => { clearTimeout(timer); media.removeEventListener("change", restart); };
   }, [cycle, intro]);
-  if (!cycle) return <>Your Agent for <em className="brand-tagline-life">Life</em></>;
+  if (!cycle) return <>Your Advisor for <em className="brand-tagline-life">Life<sup>™</sup></em></>;
   return <span className="header-advisor-tagline">
     <span className="sr-only">Your Advisor for Life™</span>
     <span aria-hidden="true">Your <span className="header-advisor-accent">Advisor</span> for{" "}</span>

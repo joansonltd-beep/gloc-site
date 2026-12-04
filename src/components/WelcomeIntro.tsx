@@ -19,8 +19,10 @@ const words = [...slides.map(slide => slide.word), "Joanson"];
 export default function WelcomeIntro({ brandClassName, taglineClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
   const pathname = usePathname();
   const bookingPage = pathname === "/book";
-  const brandStart = bookingPage ? 0 : slides.length * 800;
-  const eligiblePage = pathname === "/" || pathname === "/book";
+  const landingPage = pathname.startsWith("/insurance/");
+  const brandOnly = bookingPage || landingPage;
+  const brandStart = brandOnly ? 0 : slides.length * 800;
+  const eligiblePage = pathname === "/" || bookingPage || landingPage;
   const [visible, setVisible] = useState(false);
   const [preview, setPreview] = useState(false);
   const [playing, setPlaying] = useState(true);
@@ -32,8 +34,11 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
     setVisible(false);
     setPreview(false);
     if (!eligiblePage) return;
+    const url=new URL(window.location.href);
+    if(landingPage && url.searchParams.get("intro")!=="1")return;
+    if(landingPage){url.searchParams.delete("intro");window.history.replaceState(window.history.state,"",url.pathname+url.search+url.hash);}
     setPlaying(true);
-    setActive(bookingPage ? slides.length : 0);
+    setActive(brandOnly ? slides.length : 0);
     setRun(value => value + 1);
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setReduced(reduce);
@@ -44,6 +49,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
       return;
     }
     if (reduce) return;
+    if(landingPage){setVisible(true);return;}
     try {
       const seenKey = bookingPage ? "joanson-book-intro-v1-seen" : "joanson-intro-v2-seen";
       if (sessionStorage.getItem(seenKey)) return;
@@ -52,7 +58,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
       // Storage is optional; the page remains available underneath the intro.
     }
     setVisible(true);
-  }, [previewEnabled, pathname, eligiblePage, bookingPage]);
+  }, [previewEnabled, pathname, eligiblePage, bookingPage, landingPage, brandOnly]);
 
   useLayoutEffect(() => {
     // React flushes the setup state before paint, so the intro replaces the
@@ -73,9 +79,9 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
   if (!eligiblePage || !visible) return null;
 
   return (
-    <aside className="welcome-intro" aria-label="Website introduction" data-page={bookingPage ? "book" : "home"} data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
+    <aside className="welcome-intro" aria-label="Website introduction" data-page={brandOnly ? "book" : "home"} data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
       <div key={run} className="intro-frames" aria-hidden="true">
-        {!bookingPage && slides.map((slide, index) => (
+        {!brandOnly && slides.map((slide, index) => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
             <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
             <span className={`intro-slide-label ${taglineClassName}`}><span className={`intro-product intro-product-${slide.photo}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span></span>

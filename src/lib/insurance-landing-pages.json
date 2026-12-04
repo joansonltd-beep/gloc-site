@@ -2453,7 +2453,7 @@
         "carrier": "Sagicor Life",
         "product": "Sagicor Lifestyle",
         "risk": "",
-        "text": "Sagicor's retirement plan, brochure available on the site.",
+        "text": "Sagicor's retirement plan, plan details on request.",
         "why": "a second insurer to compare.",
         "hidden": false,
         "premiumCTA": false
@@ -2525,7 +2525,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue universal life built for goals including retirement. Basic premium J$5,000 a month plus at least J$1,000 invested.",
+        "text": "Guaranteed issue universal life built for goals including retirement. ",
         "why": "no medical underwriting.",
         "hidden": false,
         "premiumCTA": true
@@ -2577,7 +2577,7 @@
         "carrier": "Sagicor Life",
         "product": "Sagicor Lifestyle",
         "risk": "",
-        "text": "Sagicor's retirement plan, brochure on the site.",
+        "text": "Sagicor's retirement plan, plan details on request.",
         "why": "compare funds and fees.",
         "hidden": false,
         "premiumCTA": false
