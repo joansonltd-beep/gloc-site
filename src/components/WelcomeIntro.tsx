@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useLayoutEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { logoOutline } from "@/lib/logo-outline";
 import { jamaicaOutline } from "@/lib/jamaica-outline";
 
@@ -25,6 +25,8 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   const [active, setActive] = useState(0);
   const [run, setRun] = useState(0);
   const [reduced, setReduced] = useState(false);
+  const cycleRef = useRef<HTMLSpanElement>(null);
+  const [serviceWidth, setServiceWidth] = useState<number>();
 
   useLayoutEffect(() => {
     setVisible(false);
@@ -37,7 +39,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     setReduced(reduce);
     if (previewEnabled && new URLSearchParams(window.location.search).get("introPreview") === "1") {
       setPreview(true);
-      setPlaying(false);
+      setPlaying(bookingPage);
       setVisible(true);
       return;
     }
@@ -61,13 +63,33 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   useEffect(() => {
     if (!visible || !playing) return;
     const timer = window.setTimeout(() => {
-      if (preview) { setPlaying(false); setActive(slides.length); }
+      if (preview && !bookingPage) { setPlaying(false); setActive(slides.length); }
       else setVisible(false);
-    }, bookingPage ? 5900 : 13900);
+    }, bookingPage ? 6350 : 13900);
     const dismiss = () => { if (!preview) setVisible(false); };
     window.addEventListener("keydown", dismiss, { once: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };
   }, [visible, playing, preview, run, bookingPage]);
+
+  useLayoutEffect(() => {
+    if (!visible || !bookingPage) return;
+    const cycle = cycleRef.current;
+    if (!cycle) return;
+    const words = Array.from(cycle.querySelectorAll<HTMLElement>(".intro-service-word"));
+    let current = 0;
+    const measure = () => setServiceWidth(words[current]?.offsetWidth);
+    measure();
+    const timers = words.slice(1).map((_, index) => window.setTimeout(() => {
+      current = index + 1;
+      measure();
+    }, (index + 1) * 800));
+    window.addEventListener("resize", measure);
+    document.fonts.ready.then(measure);
+    return () => {
+      timers.forEach(window.clearTimeout);
+      window.removeEventListener("resize", measure);
+    };
+  }, [visible, bookingPage, run]);
 
   if (!eligiblePage || !visible) return null;
 
@@ -107,10 +129,14 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
             </div>
           </div>
           <div className="intro-brand-signoff">
-            {bookingPage ? <>
-              <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">advisor</span> for</p>
-              <p className={`intro-book-services ${taglineClassName}`}>Life · Critical Illness · Health · Financial Planning</p>
-            </> : <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">agent</span> for <em className={lifeClassName}>life</em></p>}
+            {bookingPage ? <p className={`intro-brand-tagline intro-advisor-cycle ${taglineClassName}`}>
+              <span className="intro-advisor-prefix">Your <span className="intro-agent">Advisor</span> for</span>{" "}
+              <span className="intro-service-cycle" ref={cycleRef} style={{ width: serviceWidth }}>
+                {["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life"].map((service, index) => (
+                  <em key={service} className={`intro-service-word intro-service-planning ${service === "Life" ? "intro-service-last" : ""} ${taglineClassName}`} style={{ animationDelay: `${index * 800}ms`, color: ["#ff9f8f", "#7cd8f3", "#d1b3ff", "#2ac880", "#8edbc7", "#edc66c"][index] }}>{service}{service === "Life" && <sup className="intro-service-trademark">™</sup>}</em>
+                ))}
+              </span>
+            </p> : <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">agent</span> for <em className={lifeClassName}>life</em></p>}
           </div>
           </div>
         </div>
