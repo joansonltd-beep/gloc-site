@@ -26,6 +26,9 @@ Cliché Check: No flags in the newly written Health copy. Existing owner-approve
 
 ## Validation
 
-21-route data/form validation and TypeScript pass. Current rendered-copy crawl checks status200, noindex, complete current copy and no PDF links. Browser selection/mobile checks will be repeated for revised Health plan options before delivery. The existing signed spreadsheet receiver is unchanged.
+21-route data/form validation and TypeScript pass. Current rendered-copy crawl checks status200, noindex, complete current copy and no PDF links. Browser checks passed for the revised Health plan options and mobile comparison. The existing signed spreadsheet receiver is unchanged.
 
-Revised-plan checks complete:21renderedpages200/noindex/currentcopy/noPDFlinks; TypeScript and21routeformvalidationpass. BrowserOption4selectsHealthInsuranceOption4. Mobile390pxpagewidth375/table619inside335scrollregion; no pageoverflow. Existing21pageshavefourHealthoptionseach. Sourcebenefitfiguresretained; premiumamountsomitted. Earlier3.1/66+mobileandselectorchecksalsopassed.
+Revised-plan checks complete: all 21 rendered pages return 200 with noindex, complete current copy and no PDF links. TypeScript and form validation pass. Option 4 selects Health Insurance Option 4. On mobile, the 619px table scrolls inside a 335px region without page overflow. Each of the seven Health pages has four plan options. Benefit figures are retained; premium amounts are omitted.
+
+Preview deployment succeeded for377093b: https://gloc-site-354omc712-gloc-s-projects1.vercel.app/insurance/health-insurance/26-to-35 .
+The importer was rerun: regenerated data has no Git diff. The owner-approved Health revision survives regeneration.
