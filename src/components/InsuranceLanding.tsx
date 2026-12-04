@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import TermLandingDetails from "./TermLandingDetails";
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
 import { landingOptions, SHOW_GUARDIAN_INDIVIDUAL_HEALTH, type InsuranceLanding as Page } from "@/lib/insurance-landings";
@@ -64,8 +65,9 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
           <button className="landing-text-link" type="button" onClick={()=>choose(index)}>Get this brochure</button>
         </article>)}
       </div>
-      {page.id==="1.3"&&<Link className="landing-related" href="/tools#term-insurance">Need cover for a set number of years? See term insurance for 36 to 45</Link>}
+      {page.id==="1.3"&&<Link className="landing-related" href="/insurance/term-insurance/36-to-45">Need cover for a set number of years? See term insurance for 36 to 45</Link>}
       {page.id==="1.5"&&<div className="landing-table"><h3>Maximum cover by age</h3><table><thead><tr><th>Plan and age</th><th>Maximum cover</th></tr></thead><tbody><tr><td>Purple Shield, 51 to 60</td><td>J$4M</td></tr><tr><td>Purple Shield, 61 to 65</td><td>J$2M</td></tr><tr><td>Instant Coverage Plan, from 65</td><td>J$2M</td></tr></tbody></table></div>}
+      {page.type==="term-insurance"&&<TermLandingDetails pageId={page.id} onWhatsApp={()=>track("whatsapp_click",page.id)}/>}
     </section>
     <section className="landing-why landing-wrap">{headshot&&<Image src={headshot} alt="Joanson Baptiste James, Financial Advisor" width={88} height={88}/>}<div><h2>Why plan this with Joanson</h2><p>{page.why}</p></div></section>
     <section className="landing-brochure" id="brochure"><div className="landing-wrap landing-form-grid"><div><p className="landing-label">Request Brochure</p><h2>{page.brochureHeadline}</h2><p>{page.brochureValue}</p></div>

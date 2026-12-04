@@ -82,5 +82,89 @@
     "width": 1800,
     "height": 1200,
     "sha256": "98a72600864cfdb3e11d03a378e0d3927736f4c657e76499ac447a0b407b4e19"
+  },
+  "2.1": {
+    "src": "/images/landing/term-2-1.jpg",
+    "alt": "A smiling Black woman holding car keys beside a car",
+    "source": "https://www.pexels.com/photo/woman-in-black-blazer-holding-car-keys-smiling-7144186/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "imageUrl": "https://images.pexels.com/photos/7144186/pexels-photo-7144186.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "reviewNote": "Matches a young adult with car keys.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "b0e97cf8533392aef1e8719def7f067bbf15430b21a1e591eb6dbab1a2070e94"
+  },
+  "2.2": {
+    "src": "/images/landing/term-2-2.jpg",
+    "alt": "A mixed couple holding the keys to their new home",
+    "source": "https://www.pexels.com/photo/happy-couple-after-buying-house-7937716/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "imageUrl": "https://images.pexels.com/photos/7937716/pexels-photo-7937716.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "reviewNote": "Matches a couple with new home keys; photo shows keys already received.",
+    "width": 1800,
+    "height": 1202,
+    "sha256": "9fd506a9c7115ea81013c74e3812a5a570dc35251e07eda0edcd693556e5ca5a"
+  },
+  "2.3": {
+    "src": "/images/landing/term-2-3.jpg",
+    "alt": "A Black father helping two children with a lesson at home",
+    "source": "https://nappy.co/photo/teaching%2B017AaHlqDVw1dg2f07LOI",
+    "license": "CC0 (Nappy License)",
+    "licenseUrl": "https://nappy.co/license",
+    "imageUrl": "https://images.nappy.co/photo/017AaHlqDVw1dg2f07LOI.jpg?width=1800",
+    "reviewNote": "Matches a parent helping children learn at home; a different photograph from page1.3.",
+    "width": 1800,
+    "height": 1350,
+    "sha256": "0b533fd9932d95be5dcdf9bd58a9fb4caaede285b6de1625422f6c8462f96fae"
+  },
+  "2.4": {
+    "src": "/images/landing/term-2-4.jpg",
+    "alt": "A Black bicycle business owner using a laptop beside a bicycle",
+    "source": "https://nappy.co/photo/man-browsing-bikes-on-his-laptop%2BNxmhxtXbkkoIw8_iLTIgL",
+    "license": "CC0 (Nappy License)",
+    "licenseUrl": "https://nappy.co/license",
+    "imageUrl": "https://images.nappy.co/photo/NxmhxtXbkkoIw8_iLTIgL.jpg?width=1800",
+    "reviewNote": "Matches a business owner at their premises; a different photograph from page1.4.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "2661b4f64892fb023a5484baed8412f0654bf0c29a3cb952025d9917a1ae5e58"
+  },
+  "2.5": {
+    "src": "/images/landing/term-2-5.jpg",
+    "alt": "An older Black man reviewing information on a laptop at home",
+    "source": "https://nappy.co/photo/grandpa%2BBIqpkh2AbArXOEJNHR_oO",
+    "license": "CC0 (Nappy License)",
+    "licenseUrl": "https://nappy.co/license",
+    "imageUrl": "https://images.nappy.co/photo/BIqpkh2AbArXOEJNHR_oO.jpg?width=1800",
+    "reviewNote": "Scene alternative: an older Black man reviewing information on a laptop at home, rather than a couple reviewing papers. Their exact age is not verified.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "27db7117d3ac58a4755aa16c3c1d9f91001042d66ef390f81285f5a8e741fc5e"
+  },
+  "2.6": {
+    "src": "/images/landing/term-2-6.jpg",
+    "alt": "An older Black man using a laptop while seated at home",
+    "source": "https://nappy.co/photo/grandpa%2BCs7Obl-LazN6IUInF0rQ_",
+    "license": "CC0 (Nappy License)",
+    "licenseUrl": "https://nappy.co/license",
+    "imageUrl": "https://images.nappy.co/photo/Cs7Obl-LazN6IUInF0rQ_.jpg?width=1800",
+    "reviewNote": "Matches an older professional at home; retirement status is illustrative, not independently known.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "8dba613fe094123a2a0a7a15fddbe19361c9b8eff825284eccda143435ae81cd"
+  },
+  "2.7": {
+    "src": "/images/landing/term-2-7.jpg",
+    "alt": "A Black family sitting together on the front steps of their house",
+    "source": "https://www.pexels.com/photo/smiling-black-family-on-house-stairs-in-daylight-5727801/",
+    "license": "Pexels License",
+    "licenseUrl": "https://www.pexels.com/license/",
+    "imageUrl": "https://images.pexels.com/photos/5727801/pexels-photo-5727801.jpeg?auto=compress&cs=tinysrgb&w=1800",
+    "reviewNote": "Matches a family home exterior with people.",
+    "width": 1800,
+    "height": 1200,
+    "sha256": "b50c49586b9cca77ae1234198167a49e4c7c46b38e8e80fd5d8fa7a4b0822ffc"
   }
 }

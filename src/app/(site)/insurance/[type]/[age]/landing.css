@@ -68,3 +68,20 @@ body:has(.insurance-landing) .mobile-cta-bar,body:has(.insurance-landing) .whats
  .site-shell .site-main .insurance-landing[data-senior=true] .landing-label { font-size:18px; }
 }
 @media(prefers-reduced-motion:reduce) { .insurance-landing * { scroll-behavior:auto; } }
+
+.landing-extra { margin-top:44px; }
+.landing-table-scroll { overflow-x:auto; }
+.landing-table-scroll table { width:100%; border-collapse:collapse; }
+.landing-table-scroll :is(td,th) { min-width:110px; padding:16px; border-bottom:1px solid #dfe3ec; text-align:left; vertical-align:top; font-weight:400; }
+.landing-table-scroll th { font-weight:600; }
+.landing-table-scroll thead { background:#f8f9fc; }
+.landing-table-scroll a { color:#006740; text-decoration:underline; }
+.term-timeline { max-width:850px; }
+.term-age-axis { display:flex; justify-content:space-between; border-bottom:1px solid #dfe3ec; padding-bottom:10px; margin-bottom:18px; }
+.term-timeline-row { margin-bottom:12px; }
+.term-duration { display:block; box-sizing:border-box; background:#006740; padding:12px; color:#fff; min-width:100px; }
+.term-layered { max-width:850px; }
+.term-layered>div { box-sizing:border-box; background:#006740; padding:14px; margin-bottom:12px; color:#fff; }
+.term-layered>div:nth-child(2) { background:#20242b; }
+@media(max-width:639px) { .landing-table-scroll :is(td,th) { padding:12px; } }
+.site-shell .site-main .insurance-landing .term-duration,.site-shell .site-main .insurance-landing .term-layered>div { color:#fff; }

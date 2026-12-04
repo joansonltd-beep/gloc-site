@@ -1,7 +1,7 @@
 import pages from "./insurance-landing-pages.json";
 export type InsuranceLanding = typeof pages[number];
-// Batch one: only the seven Life Insurance routes are enabled for review.
-export const landingPages = pages.filter(page => page.type === "life-insurance");
+// Batches one and two: Life and Term Insurance routes enabled for review.
+export const landingPages = pages.filter(page => ["life-insurance", "term-insurance"].includes(page.type));
 export const SHOW_GUARDIAN_INDIVIDUAL_HEALTH = false;
 export function landingFor(type: string, age: string) { return landingPages.find(page => page.type === type && page.age === age); }
 export function landingOptions(page: InsuranceLanding) { return page.options.filter(option => SHOW_GUARDIAN_INDIVIDUAL_HEALTH || !option.includes("Guardian Individual Health")); }

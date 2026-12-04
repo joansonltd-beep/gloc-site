@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
 import { landingPages, finderDestination, landingOptions, landingFor } from '../src/lib/insurance-landings';
 import { parseBrochureRequest } from '../src/lib/brochure-request';
-assert.equal(landingPages.length,7);
+assert.equal(landingPages.length,14);
 assert.equal(new Set(landingPages.map(p=>p.age)).size,7);
 for(const page of landingPages){
  assert.equal(page.primaryCTA,'Learn More');
@@ -14,8 +14,8 @@ for(const page of landingPages){
  assert.equal(parseBrochureRequest({...body,pageId:'9.9'}),null);
  assert.equal(parseBrochureRequest({...body,product:'Invalid product'}),null);
  assert.equal(parseBrochureRequest({...body,email:'bad'}),null);
- assert.equal(finderDestination(page.ageLabel,'Life insurance'),`/insurance/life-insurance/${page.age}`);
+ assert.equal(finderDestination(page.ageLabel,page.typeLabel),`/insurance/${page.type}/${page.age}`);
 }
-assert.equal(landingFor('term-insurance','18-to-25'),undefined);
-assert.ok(finderDestination('18 to 25','Term insurance').startsWith('/insurance-enquiry?'));
-console.log('Batch one passed: all seven routes, data, options, consent, valid submissions, rejected tampering, no invented KYC, picker fallback.');
+assert.equal(landingFor('health-insurance','18-to-25'),undefined);
+assert.ok(finderDestination('18 to 25','Health insurance').startsWith('/insurance-enquiry?'));
+console.log('Batches one and two passed: all14 routes, data, options, consent, valid submissions, rejected tampering, no invented KYC, picker fallback.');

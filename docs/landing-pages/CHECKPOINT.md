@@ -2,7 +2,7 @@
 
 Owner request: build63 pages in batches of7. Preview only. Never push this branch to main without explicit approval.
 
-Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1.7.
+Branch: codex/insurance-landing-pages. Batches1–2: Life pages1.1–1.7 and Term pages2.1–2.7.
 
 ## Owner-approved copy exceptions
 - Why plan this with Joanson strip focuses on a patient, educational conversation with a Financial Advisor, goals, suitability and the reason for a recommendation. Carrier names removed from this strip.
@@ -13,14 +13,22 @@ Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1
 - Replace premium quotations with WhatsApp CTAs. Benefit sums are retained.
 
 ## Prepared
-- One JSON content file preserves all63 source entries; only7 Life routes enabled.
+- One JSON content file preserves all63 source entries; 14 Life and Term routes enabled.
 - Reusable template, noindex metadata, cards, product preselection, brochure intake, tracking after confirmed save.
 - Brochure requests go to Brochure Requests tab in existing Joanson™ Leads spreadsheet via existing signed Apps Script connection. Bookings retain Leads tab. No fake DOB or employment answers.
-- Homepage maps enabled Life pages; other choices retain original enquiry route until their batch exists.
+- Homepage maps enabled Life and Term pages; other choices retain original enquiry route until their batch exists.
 - New licensed photographs with sources: src/lib/landing-photos.json.
 - Loading screen unchanged.
 
-## Remaining in this batch
+## Batch2 status
+- All14 routes return200, noindex and exact current data copy.
+- TypeScript, brochure and booking receiver tests pass.
+- Browser checked mobile comparison table.
+- Batch2 photos are new, real and unique; sources and alternatives recorded.
+- JN table missing ages use owner-approved Ask about eligibility.
+- Pending preview deployment and end-to-end Term brochure save.
+
+## Batch1 verification history
 - TypeScript, seven-route crawl, noindex, brochure validation and existing booking/conversion checks passed.
 - Mobile product preselection was checked successfully.
 - First preview build succeeded: https://gloc-site-ejqk3ue7p-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
@@ -34,8 +42,8 @@ Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1
 
 ## Deferred shared work
 - Header/footer rotating Financial Advisor tagline, global WhatsApp destination18762109898, /book Financial Advisor wording, private document relocation are not yet changed in batch1.
-- Subsequent batches2–9 enable the remaining56 routes and each page-specific table/graphic.
-- Related link on1.3 temporarily points to existing term enquiry /tools#term-insurance, until2.3 exists.
+- Subsequent batches3–9 enable the remaining49 routes and each page-specific table/graphic.
+- Related link on1.3 now points to2.3.
 
 ## Source limitations
 - Some supplied cards have fewer than3 benefits, or no individual age line / Why it fits. Preserve original copy rather than inventing facts.
