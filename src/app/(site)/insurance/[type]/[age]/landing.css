@@ -129,3 +129,17 @@ body:has(.insurance-landing) .mobile-cta-bar,body:has(.insurance-landing) .whats
 .health-additional-options dt { font-weight:600; margin-bottom:10px; }.health-additional-options dd { margin:0; }.health-additional-options a { display:block; margin-top:10px; color:#006740; text-decoration:underline; }
 .health-how-title { margin-top:32px!important; }
 @media(max-width:639px) { .health-additional-options { grid-template-columns:1fr; } }
+
+/* Keep banner copy beside the photograph, and below it on phones. */
+.site-shell .site-main .insurance-landing .landing-hero { display:grid; grid-template-columns:42% 58%; min-height:560px; background:#fff; color:#000; }
+.landing-hero-image { position:relative; min-height:560px; grid-column:2; grid-row:1; }
+.site-shell .site-main .insurance-landing .landing-hero-copy { width:auto; margin:0; padding:48px clamp(24px,4vw,64px); grid-column:1; grid-row:1; }
+.site-shell .site-main .insurance-landing .landing-hero :is(h1,p) { color:#000; }
+.site-shell .site-main .insurance-landing .landing-hero h1 { font-size:clamp(30px,3vw,44px); line-height:1.15; }
+.site-shell .site-main .insurance-landing .landing-hero .landing-outline { color:#000; border-color:#000; }
+@media(max-width:800px) {
+ .site-shell .site-main .insurance-landing .landing-hero { grid-template-columns:1fr; min-height:0; }
+ .landing-hero-image { grid-column:1; grid-row:1; min-height:0; aspect-ratio:3/2; }
+ .site-shell .site-main .insurance-landing .landing-hero-copy { grid-column:1; grid-row:2; padding:30px 24px 40px; }
+ .landing-hero-photo { object-position:center; }
+}

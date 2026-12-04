@@ -155,3 +155,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Owner approved guarantee-related review fixes, then clarified no insurance acceptance is guaranteed. Implemented unconditional-outcome replacements, insurer-approval conditions, removed guaranteed-issue/acceptance marketing promises, separated return/rate claims, qualified diagram labels.
 - Reproducible GUARANTEE-COPY-OVERRIDES.json applied after Health overrides by importer. Original source preserved. Details/sources/resolved-review notes in GUARANTEE-CHANGES-APPLIED.md. TypeScript and63route/formvalidation passed. Pending production verification.
 - Production e65ecde verified live: corrected mortgage wording present; all63 rendered page checks passed after guarantee/acceptance corrections. No benefit figures or product names changed.
+
+## Concise review and photo text placement
+- Owner clarified BulwarkemploymentbelongsinAboutbiography, notliteralP.S. Integratedparagraphbeforeexpandedstory; removedP.S.
+- Owner requested textavoidpeopleinphotos. Sharedlandinghero nowplacescopybesidephotoondesktopandbelowonphones; photoandtextseparategridregions, nooverlay. Homepageexistingper-slideleft/rightcopy retained.
+- Createdselectable-text3pagephoneformatreviewPDFandresponsiveHTMLinoutput/pdf/Joanson-Concise-Website-Review.*. Coverscompletedguaranteefixesandremainingproduct/age/tax/wording/photo/workflowdecisions. All3PDFrendersinspected,nooverlap/clipping. NoWordfilecreated.
+- TypeScript,63localrenderedroutes and63route/formtests passed. Browserautomationnotavailablethisturn; noactualbrowserrenderofnewherolayoutclaimed. Publishingcurrentchangesunderexistingauthorisation.

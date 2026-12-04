@@ -46,8 +46,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
   const whatsapp=(label="WhatsApp Joanson",primary=true)=><a className={`landing-button ${primary?"landing-primary":"landing-outline"}`} href={wa()} target="_blank" rel="noopener noreferrer" onClick={()=>track("whatsapp_click",page.id)}>{label === "WhatsApp Joanson" ? <span>Whatsapp him <u>now</u></span> : label}</a>;
   return <article className="insurance-landing" data-senior={page.age==="66-or-older"} data-page-id={page.id}>
     <section className="landing-hero">
-      <Image src={photo.src} alt={photo.alt} fill sizes="100vw" priority className="landing-hero-photo" />
-      <div className="landing-hero-shade" />
+      <div className="landing-hero-image"><Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 800px) 100vw, 58vw" priority className="landing-hero-photo" /></div>
       <div className="landing-wrap landing-hero-copy">
         <p className="landing-label">{page.title}</p><h1>{page.headline}</h1><p>{page.subheadline}</p>
         <div className="landing-actions">{page.type==="help-choosing-insurance" ? <><Link className="landing-button landing-primary" href={book}>Start a conversation</Link>{whatsapp("WhatsApp Joanson",false)}</> : <>{whatsapp(page.primaryCTA)}</>}</div>

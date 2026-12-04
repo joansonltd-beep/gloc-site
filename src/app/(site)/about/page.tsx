@@ -47,6 +47,7 @@ export default async function AboutPage() {
       </div>
 
       <div className="text-slate-700">
+        <p className="mb-4 leading-relaxed">I am employed with Bulwark Insurance Agency, where I help clients understand their insurance options and choose what suits their needs.</p>
         <LearnMore>
           {story ? (
             <div className="space-y-4 leading-relaxed">
@@ -63,7 +64,6 @@ export default async function AboutPage() {
           )}
         </LearnMore>
       </div>
-      <p className="text-sm">P.S. I am employed with Bulwark Insurance Agency.</p>
       <Link href="/book" className="button-primary">Start a conversation</Link>
     </div>
   );
