@@ -1154,3 +1154,17 @@ body { background: #fff; }
 .intro-advisor-cycle .intro-service-cycle { overflow: visible; }
 
 .sabbath-not { font-weight: 900; text-decoration-line: underline; text-decoration-style: double; text-underline-offset: .16em; }
+
+/* Homepage photos advance every800ms, then reuse the booking brand sequence. */
+.welcome-intro[data-page="home"][data-mode="playing"] { animation-delay:10100ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-slide:not(.intro-brand) { animation-name:home-intro-photo; animation-duration:1000ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-image { animation-duration:1000ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-brand { animation:home-intro-brand 200ms ease 4000ms both; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-coastline,
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-logo path { animation-delay:4300ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-logo-colour { animation-delay:8150ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-jamaica>svg { animation-delay:4000ms; }
+.welcome-intro[data-mode="playing"] .intro-advisor-cycle { animation:none; opacity:1; }
+@keyframes home-intro-photo { 0% { opacity:0; } 20%,99.99% { opacity:1; } 100% { opacity:0; } }
+@keyframes home-intro-brand { from { opacity:0; } to { opacity:1; } }

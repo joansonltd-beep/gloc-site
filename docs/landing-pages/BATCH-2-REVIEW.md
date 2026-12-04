@@ -40,3 +40,6 @@ Photos2.2and2.3 use close alternatives.2.5 uses an older Black man reviewing a l
 TypeScript, brochure/booking receiver tests,14-route copy/noindex/photo crawl and mobile comparison-table checks passed. Deployed-preview intake check passed.
 
 Additional copy flag:2.2subheadline ends "so the house stays with your family whatever happens." This is broader than an insurance claim can guarantee. Suggested alternative: "to help your family pay the mortgage after a valid claim." Supplied wording retained for owner review.
+
+
+Latest owner changes: early Get the brochure CTA removed from hero. Homepage intro brand now matches /book; photos advance every0.8seconds. Both changes remain preview-only.

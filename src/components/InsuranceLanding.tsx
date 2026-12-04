@@ -47,7 +47,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       <div className="landing-hero-shade" />
       <div className="landing-wrap landing-hero-copy">
         <p className="landing-label">{page.title}</p><h1>{page.headline}</h1><p>{page.subheadline}</p>
-        <div className="landing-actions">{page.type==="help-choosing-insurance" ? <><Link className="landing-button landing-primary" href={book}>Start a conversation</Link>{whatsapp("WhatsApp Joanson",false)}</> : <>{whatsapp(page.primaryCTA)}<a className="landing-button landing-outline" href="#brochure">Get the brochure</a></>}</div>
+        <div className="landing-actions">{page.type==="help-choosing-insurance" ? <><Link className="landing-button landing-primary" href={book}>Start a conversation</Link>{whatsapp("WhatsApp Joanson",false)}</> : <>{whatsapp(page.primaryCTA)}</>}</div>
       </div>
     </section>
     <section className="landing-problem"><div className="landing-reading"><h2>The problem and the coverage gap</h2>{page.problem.map(p=><p key={p}>{p}</p>)}</div></section>

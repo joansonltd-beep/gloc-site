@@ -5,6 +5,7 @@ Owner request: build63 pages in batches of7. Preview only. Never push this branc
 Branch: codex/insurance-landing-pages. Batches1–2: Life pages1.1–1.7 and Term pages2.1–2.7.
 
 ## Owner-approved copy exceptions
+- Remove Get the brochure beside hero Learn More; retain brochure section and mobile access.
 - Why plan this with Joanson strip focuses on a patient, educational conversation with a Financial Advisor, goals, suitability and the reason for a recommendation. Carrier names removed from this strip.
 - Brochure form uses Phone Number, with optional unticked WhatsApp permission. Permission is saved explicitly in the visible Consent cell and full record.
 - Main hero CTA reads Learn More on all pages; its page-specific WhatsApp destination is retained.
@@ -18,7 +19,7 @@ Branch: codex/insurance-landing-pages. Batches1–2: Life pages1.1–1.7 and Ter
 - Brochure requests go to Brochure Requests tab in existing Joanson™ Leads spreadsheet via existing signed Apps Script connection. Bookings retain Leads tab. No fake DOB or employment answers.
 - Homepage maps enabled Life and Term pages; other choices retain original enquiry route until their batch exists.
 - New licensed photographs with sources: src/lib/landing-photos.json.
-- Loading screen unchanged.
+- Owner now requests homepage brand sequence match /book; five preceding photos advance every800ms. Updated on preview branch only.
 
 ## Batch2 status
 - All14 routes return200, noindex and exact current data copy.
@@ -53,3 +54,9 @@ Branch: codex/insurance-landing-pages. Batches1–2: Life pages1.1–1.7 and Ter
 - No product facts have been independently reverified; provided copy is preserved, not endorsed as carrier-confirmed.
 
 Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside public assets.
+
+## Latest owner steering
+- Remove early Get the brochure button beside Learn More in every landing hero; brochure section and mobile bar remain.
+- Homepage Joanson/Jamaica sequence matches /book, including cycling services and lasting LifeTM. Five photo starts are800ms apart, followed by drawing at4000ms. Book remains6350ms; home ends10350ms.
+- Local preview http://localhost:3264/?introPreview=1; server now launched with INTRO_PREVIEW=1 for manual replay only. Production flag unchanged.
+- TypeScript passed. Browser verified home photo delays0/.8/1.6/2.4/3.2seconds, brand starts4seconds, page reveals after intro; landing hero contains only Learn More.

@@ -15,9 +15,10 @@ const slides = [
 ];
 const words = [...slides.map(slide => slide.word), "Joanson"];
 
-export default function WelcomeIntro({ brandClassName, taglineClassName, lifeClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
+export default function WelcomeIntro({ brandClassName, taglineClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
   const pathname = usePathname();
   const bookingPage = pathname === "/book";
+  const brandStart = bookingPage ? 0 : slides.length * 800;
   const eligiblePage = pathname === "/" || pathname === "/book";
   const [visible, setVisible] = useState(false);
   const [preview, setPreview] = useState(false);
@@ -39,7 +40,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     setReduced(reduce);
     if (previewEnabled && new URLSearchParams(window.location.search).get("introPreview") === "1") {
       setPreview(true);
-      setPlaying(bookingPage);
+      setPlaying(true);
       setVisible(true);
       return;
     }
@@ -63,16 +64,15 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   useEffect(() => {
     if (!visible || !playing) return;
     const timer = window.setTimeout(() => {
-      if (preview && !bookingPage) { setPlaying(false); setActive(slides.length); }
-      else setVisible(false);
-    }, bookingPage ? 6350 : 13900);
+      setVisible(false);
+    }, brandStart + 6350);
     const dismiss = () => { if (!preview) setVisible(false); };
     window.addEventListener("keydown", dismiss, { once: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };
-  }, [visible, playing, preview, run, bookingPage]);
+  }, [visible, playing, preview, run, brandStart]);
 
   useLayoutEffect(() => {
-    if (!visible || !bookingPage) return;
+    if (!visible) return;
     const cycle = cycleRef.current;
     if (!cycle) return;
     const words = Array.from(cycle.querySelectorAll<HTMLElement>(".intro-service-word"));
@@ -82,23 +82,23 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     const timers = words.slice(1).map((_, index) => window.setTimeout(() => {
       current = index + 1;
       measure();
-    }, (index + 1) * 800));
+    }, brandStart + (index + 1) * 800));
     window.addEventListener("resize", measure);
     document.fonts.ready.then(measure);
     return () => {
       timers.forEach(window.clearTimeout);
       window.removeEventListener("resize", measure);
     };
-  }, [visible, bookingPage, run]);
+  }, [visible, brandStart, run]);
 
   if (!eligiblePage || !visible) return null;
 
   return (
     <aside className="welcome-intro" aria-label="Website introduction" data-page={bookingPage ? "book" : "home"} data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
       <div key={run} className="intro-frames" aria-hidden="true">
-        {!bookingPage && slides.map(slide => (
-          <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo}>
-            <div className="intro-image"><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
+        {!bookingPage && slides.map((slide, index) => (
+          <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
+            <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
             <span className={`intro-slide-label ${taglineClassName}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
           </div>
         ))}
@@ -114,7 +114,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
               </g>
               <path className="intro-coastline intro-coastline-north" pathLength="1" d={jamaicaOutline.north} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
               <path className="intro-coastline intro-coastline-south" pathLength="1" d={jamaicaOutline.south} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
-              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${(bookingPage ? 400 : 8400) + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
+              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${brandStart + 400 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
             <div className="intro-name-lockup">
 
@@ -129,14 +129,14 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
             </div>
           </div>
           <div className="intro-brand-signoff">
-            {bookingPage ? <p className={`intro-brand-tagline intro-advisor-cycle ${taglineClassName}`}>
+            {<p className={`intro-brand-tagline intro-advisor-cycle ${taglineClassName}`}>
               <span className="intro-advisor-prefix">Your <span className="intro-agent">Advisor</span> for</span>{" "}
               <span className="intro-service-cycle" ref={cycleRef} style={{ width: serviceWidth }}>
                 {["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life"].map((service, index) => (
-                  <em key={service} className={`intro-service-word intro-service-planning ${service === "Life" ? "intro-service-last" : ""} ${taglineClassName}`} style={{ animationDelay: `${index * 800}ms`, color: ["#ff9f8f", "#7cd8f3", "#d1b3ff", "#2ac880", "#8edbc7", "#edc66c"][index] }}>{service}{service === "Life" && <sup className="intro-service-trademark">™</sup>}</em>
+                  <em key={service} className={`intro-service-word intro-service-planning ${service === "Life" ? "intro-service-last" : ""} ${taglineClassName}`} style={{ animationDelay: `${brandStart + index * 800}ms`, color: ["#ff9f8f", "#7cd8f3", "#d1b3ff", "#2ac880", "#8edbc7", "#edc66c"][index] }}>{service}{service === "Life" && <sup className="intro-service-trademark">™</sup>}</em>
                 ))}
               </span>
-            </p> : <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">agent</span> for <em className={lifeClassName}>life</em></p>}
+            </p>}
           </div>
           </div>
         </div>
