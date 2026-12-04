@@ -82,3 +82,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Advisor on each photo slide now matches that slide's product colour; Your and for remain white. Preview only.
 
 - Owner requested Joanson sequence a touch faster: drawing shortened500ms (coast/logo3200ms, parishes2900ms), flag/colour reveal and page exit500ms earlier. Photo timing unchanged800ms. Home9850ms total, book5850ms. Preview only.
+
+- Owner clarified Advisor alwaysLife gold; set every photo prefixAdvisor tointro-product-life. Health photo replaced with Francisco Venancio2018Angola consultation: Black clinician andBlack patient, UnsplashM4Xloxsg0Gw/photo1536064479547-7ee40b74b807, freeUnsplashLicense. Sourcecreditsupdated. Mobilecontainkeepsbothpeoplevisible. CandidateAsianpatientneverused. Previewonly.

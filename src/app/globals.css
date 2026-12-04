@@ -1200,3 +1200,7 @@ body { background: #fff; }
 .welcome-intro[data-page="book"][data-mode="playing"] .intro-logo-colour { animation-delay:3650ms; }
 .welcome-intro[data-page="home"][data-mode="playing"] .intro-flag,
 .welcome-intro[data-page="home"][data-mode="playing"] .intro-logo-colour { animation-delay:7650ms; }
+
+/* Keep both people visible in the Health consultation on narrow screens. */
+.intro-slide-health-doctor .intro-image img { object-position:55% center; }
+@media(max-width:600px) { .intro-slide-health-doctor .intro-image img { object-fit:contain; } }
