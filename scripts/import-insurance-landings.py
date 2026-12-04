@@ -43,6 +43,12 @@ for i in range(1,len(parts),3):
  ageLabel=title.split(' · ')[1];typeLabel=title.split(' · ')[0]
  pages.append(dict(id=id,type=type,age=age,ageLabel=ageLabel,typeLabel=typeLabel,title=title,headline=field('Hero','Headline'),subheadline=field('Hero','Sub-headline'),primaryCTA="Learn More",problem=[clean(x) for x in sec['The problem and the coverage gap'].strip().split('\n\n') if x.strip()],cards=cards,why='Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.',brochureHeadline=field('Request Brochure','Headline'),brochureValue=field('Request Brochure','Value statement'),options=[clean(o) for o in opts],brochureButton=field('Request Brochure','Button'),discussHeadline=field('Discuss My Options','Headline'),discussBody=field('Discuss My Options','Body'),message=clean(msg),reassurance=field('Discuss My Options','Reassurance'),layout=sec['Layout notes'].strip()))
 assert len(pages)==63
+# Owner-approved Health plan focus supersedes the original carrier mix.
+health_overrides=Path('docs/landing-pages/HEALTH-COPY-OVERRIDES.json')
+if health_overrides.exists():
+ overrides=json.loads(health_overrides.read_text(encoding='utf-8'))
+ for page in pages:
+  if page['id'] in overrides:page.update(overrides[page['id']])
 Path('src/lib/insurance-landing-pages.json').write_text(json.dumps(pages,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 print('Generated',len(pages),'pages,',sum(len(p['cards']) for p in pages),'cards')
 for p in pages:

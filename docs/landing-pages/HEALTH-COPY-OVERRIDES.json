@@ -1,0 +1,443 @@
+{
+  "3.1": {
+    "headline": "Working without a health plan?",
+    "subheadline": "If you are employed and can arrange a salary deduction, ask about health insurance for doctor visits, prescriptions, tests and hospital care.",
+    "problem": [
+      "If your job does not include health insurance, you may still be able to arrange a plan through salary deduction. Let’s check whether this is available where you work.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Find a health plan that fits your budget",
+    "discussBody": "Tell me whether you can arrange salary deduction and which benefits matter to you. We can go through the options together.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  },
+  "3.2": {
+    "headline": "Health insurance for you and your family.",
+    "subheadline": "Compare options for yourself, your spouse or domestic partner, or a parent and one child. Ask about a family option if you need insurance for more dependants.",
+    "problem": [
+      "A doctor visit, a prescription or a hospital stay can add to your household expenses. Let’s look at a health plan for the people you want to include.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Let’s plan for your family",
+    "discussBody": "Tell me who you would like to include and whether salary deduction is available through your employer.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  },
+  "3.3": {
+    "headline": "A health plan for your household.",
+    "subheadline": "If you are employed and can arrange salary deduction, compare four health plan options and ask which membership fits your household.",
+    "problem": [
+      "Having a job does not always mean you have a health plan. If yours does not provide one, let’s check whether you can arrange insurance through salary deduction.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Discuss your health insurance options",
+    "discussBody": "Share who needs insurance and whether you already have a health plan. We can discuss the benefits and how the options fit your budget.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  },
+  "3.4": {
+    "headline": "Health insurance for doctor visits and hospital care.",
+    "subheadline": "Compare the benefits for doctor visits, dental and optical care, prescriptions, tests and major medical expenses.",
+    "problem": [
+      "Routine appointments and unexpected treatment can both bring medical bills. We can go through the plan benefits and the amounts you would still need to pay yourself.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Talk through the plan benefits",
+    "discussBody": "Tell me which medical expenses concern you and whether your employer can arrange salary deduction.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  },
+  "3.5": {
+    "headline": "Review your health insurance before retirement.",
+    "subheadline": "If you are still employed and can arrange salary deduction, ask about joining and what happens to your policy when you leave work.",
+    "problem": [
+      "Before retirement, check which health benefits you have through work and whether you can keep them. We can discuss the entry requirements for this plan and its continuation terms.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Plan for health insurance after work",
+    "discussBody": "Share your planned retirement date and any health insurance you already have. Let’s check eligibility and how payments would work if you leave your employer.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  },
+  "3.6": {
+    "headline": "Let’s check your health insurance options.",
+    "subheadline": "Tell me your age and whether you are employed or already hold a policy. We will check the plan’s entry and continuation requirements before you apply.",
+    "problem": [
+      "New applicants must meet the plan’s entry requirements. If you are retired or cannot arrange salary deduction, message me so we can check what is available for your circumstances.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Ask about eligibility",
+    "discussBody": "Tell me your age, employment situation and whether you already have health insurance. I’ll check the options with you before you apply.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  },
+  "3.7": {
+    "headline": "Compare your health insurance options.",
+    "subheadline": "See the four health plan options and the membership choices for individuals, couples, a parent and one child, and families.",
+    "problem": [
+      "You can start by comparing the benefits without sharing your age here. Before applying, we will need to check your eligibility and whether salary deduction can be arranged.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
+    ],
+    "cards": [
+      {
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
+        "risk": "",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
+        "risk": "",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "options": [
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
+      "Not sure yet, recommend one"
+    ],
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Find the option that suits you",
+    "discussBody": "Tell me who needs insurance and whether salary deduction is available. We can discuss the benefits, eligibility and premium for each option.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply."
+  }
+}

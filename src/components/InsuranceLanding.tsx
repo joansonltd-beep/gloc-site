@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import TermLandingDetails from "./TermLandingDetails";
-import HealthLandingDetails from "./HealthLandingDetails";
+import HealthLandingDetails, { HealthMembershipOptions, HealthBenefitsTable } from "./HealthLandingDetails";
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
 import { landingOptions, SHOW_GUARDIAN_INDIVIDUAL_HEALTH, type InsuranceLanding as Page } from "@/lib/insurance-landings";
@@ -51,13 +51,12 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
         <div className="landing-actions">{page.type==="help-choosing-insurance" ? <><Link className="landing-button landing-primary" href={book}>Start a conversation</Link>{whatsapp("WhatsApp Joanson",false)}</> : <>{whatsapp(page.primaryCTA)}</>}</div>
       </div>
     </section>
-    <section className="landing-problem"><div className="landing-reading"><h2>The problem and the coverage gap</h2>{page.problem.map(p=><p key={p}>{p}</p>)}</div></section>
-    <section className="landing-solutions landing-wrap"><h2>Carrier and product solutions</h2>
+    <section className="landing-problem"><div className="landing-reading"><h2>{page.type==="health-insurance"?"Health Insurance":"The problem and the coverage gap"}</h2>{page.problem.map(p=><p key={p}>{p}</p>)}{page.type==="health-insurance"&&<HealthMembershipOptions onWhatsApp={()=>track("whatsapp_click",page.id)}/>}</div></section>
+    <section className="landing-solutions landing-wrap"><h2>{page.type==="health-insurance"?"Compare plan options":"Carrier and product solutions"}</h2>
       {page.type==="health-insurance"&&page.id!=="3.5"&&<HealthLandingDetails pageId={page.id}/>}
       <div className={`landing-grid ${cards.length===4||cards.length===2?"landing-grid-two":""}`}>
         {cards.map((card,index)=><article className="landing-card" key={card.heading}>
           {card.carrier&&<p className="landing-label">{card.carrier}</p>}
-          {page.id==="3.7"&&<p className="landing-card-note">{card.hidden?"Pays your medical bills":"Pays you"}</p>}
           {page.id==="1.2"&&card.product==="Total Woman"&&<p className="landing-card-note">For mothers</p>}
           {page.id==="1.2"&&card.product==="Guardian Achiever"&&<p className="landing-card-note">For your child</p>}
           {page.id==="1.4"&&card.product==="Term for Life"&&<p className="landing-card-note">Built for estates</p>}
@@ -71,6 +70,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       {page.id==="1.5"&&<div className="landing-table"><h3>Maximum cover by age</h3><table><thead><tr><th>Plan and age</th><th>Maximum cover</th></tr></thead><tbody><tr><td>Purple Shield, 51 to 60</td><td>J$4M</td></tr><tr><td>Purple Shield, 61 to 65</td><td>J$2M</td></tr><tr><td>Instant Coverage Plan, from 65</td><td>J$2M</td></tr></tbody></table></div>}
       {page.type==="term-insurance"&&<TermLandingDetails pageId={page.id} onWhatsApp={()=>track("whatsapp_click",page.id)}/>}
       {page.id==="3.5"&&<HealthLandingDetails pageId={page.id}/>}
+      {page.type==="health-insurance"&&<HealthBenefitsTable/>}
     </section>
     <section className="landing-why landing-wrap">{headshot&&<Image src={headshot} alt="Joanson Baptiste James, Financial Advisor" width={88} height={88}/>}<div><h2>Why plan this with Joanson</h2><p>{page.why}</p></div></section>
     <section className="landing-brochure" id="brochure"><div className="landing-wrap landing-form-grid"><div><p className="landing-label">Request Brochure</p><h2>{page.brochureHeadline}</h2><p>{page.brochureValue}</p></div>

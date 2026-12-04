@@ -934,59 +934,70 @@
     "ageLabel": "18 to 25",
     "typeLabel": "Health insurance",
     "title": "Health insurance · 18 to 25",
-    "headline": "One hospital stay shouldn't wipe out your savings.",
-    "subheadline": "Without health cover, doctor visits, tests and surgery come out of your pocket. An individual plan puts a limit on what an illness or injury can cost you.",
+    "headline": "Working without a health plan?",
+    "subheadline": "If you are employed and can arrange a salary deduction, ask about health insurance for doctor visits, prescriptions, tests and hospital care.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Many people under 25 work on contract or in jobs without group health benefits. Others lose cover when they leave a parent's plan.",
-      "One emergency admission or a fracture can cost more than months of savings. The gap is medical expense cover you hold yourself."
+      "If your job does not include health insurance, you may still be able to arrange a plan through salary deduction. Let’s check whether this is available where you work.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Individual medical expense cover with plan levels starting at \"Essential\". Benefit schedule on request.",
-        "why": "cover that does not depend on an employer.",
-        "hidden": true,
-        "premiumCTA": false
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       },
       {
-        "heading": "JN Life · JN Life AIDE",
-        "carrier": "JN Life",
-        "product": "JN Life AIDE",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "J$1M to J$6M on first diagnosis of 13 critical illnesses, paid again on recurrence. No medical exam. Ages 18 to 60.",
-        "why": "cash if a serious illness stops your income.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Cancer Plus",
-        "carrier": "Sagicor Life",
-        "product": "Cancer Plus",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Pays a lump sum on first diagnosis of cancer, no medical exam, with free screening at the Jamaica Cancer Society and a full premium refund if no claim is made by 75 or the 20th anniversary. Ages 18 to 64.",
-        "why": "cash for costs a medical plan does not cover, such as lost income.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the health plan brochures",
-    "brochureValue": "See what each plan pays at the doctor, the pharmacy and the hospital.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "JN Life AIDE",
-      "Sagicor Cancer Plus",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
+    "brochureButton": "Send me the plan details",
     "discussHeadline": "Find a health plan that fits your budget",
-    "discussBody": "Tell Joanson how often you see a doctor and what you can spend each month. He compares plans on what you would actually pay.",
+    "discussBody": "Tell me whether you can arrange salary deduction and which benefits matter to you. We can go through the options together.",
     "message": "Hi Joanson, I'm between 18 and 25 and I'd like to look at health insurance.",
-    "reassurance": "Joanson explains any waiting periods and exclusions before you apply.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a young freelancer working on a laptop.\n- Three cards. Add a three-item explainer strip above the cards: \"Deductible\", \"Co-pay\", \"Annual limit\", each with one plain sentence."
   },
   {
@@ -996,59 +1007,70 @@
     "ageLabel": "26 to 35",
     "typeLabel": "Health insurance",
     "title": "Health insurance · 26 to 35",
-    "headline": "Cover your growing family's medical costs.",
-    "subheadline": "Pregnancy, a newborn and childhood illnesses bring medical bills. The right mix of health cover and cash benefits keeps those bills from becoming debt.",
+    "headline": "Health insurance for you and your family.",
+    "subheadline": "Compare options for yourself, your spouse or domestic partner, or a parent and one child. Ask about a family option if you need insurance for more dependants.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Group health plans often limit dependant cover, and pregnancy complications can bring costs well beyond a standard delivery.",
-      "The gap is medical cover for each family member plus cash if a serious illness or complication strikes."
+      "A doctor visit, a prescription or a hospital stay can add to your household expenses. Let’s look at a health plan for the people you want to include.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Individual and family medical expense cover. Benefit schedule on request.",
-        "why": "fills dependant gaps in a group plan.",
-        "hidden": true,
-        "premiumCTA": false
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Total Woman",
-        "carrier": "Sagicor Life",
-        "product": "Total Woman",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "Critical illness and life cover for women, with pregnancy complication and newborn benefits for women under 45.",
-        "why": "cash if a pregnancy does not go to plan.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "JN Life · JN Life Family AIDE",
-        "carrier": "JN Life",
-        "product": "JN Life Family AIDE",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Critical illness cover for you and up to five family members, including children from birth. Family members are covered at 50% of your sum insured.",
-        "why": "one plan protects the whole household against a serious diagnosis.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the family health brochures",
-    "brochureValue": "Compare medical cover and cash benefits for every family member.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "Sagicor Total Woman",
-      "JN Life Family AIDE",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
-    "discussHeadline": "Check your group plan with Joanson",
-    "discussBody": "Send Joanson your group plan summary. He will show what it covers for your partner and children and where the gaps are.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Let’s plan for your family",
+    "discussBody": "Tell me who you would like to include and whether salary deduction is available through your employer.",
     "message": "Hi Joanson, I'm between 26 and 35 and I'd like health cover for my family.",
-    "reassurance": "If your group plan already covers you well, Joanson will say so.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a pregnant woman with her partner, or parents with a newborn.\n- Three cards. Add a \"Who is covered\" row of icons: you, partner, child."
   },
   {
@@ -1058,59 +1080,70 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Health insurance",
     "title": "Health insurance · 36 to 45",
-    "headline": "Keep your family covered, whatever happens at work.",
-    "subheadline": "If your health cover comes with your job, it ends with your job. An individual plan stays with you.",
+    "headline": "A health plan for your household.",
+    "subheadline": "If you are employed and can arrange salary deduction, compare four health plan options and ask which membership fits your household.",
     "primaryCTA": "Learn More",
     "problem": [
-      "A redundancy, a career change or starting a business can leave a family without health cover overnight. Getting new cover later can be harder if a condition has developed.",
-      "The gap is portable medical cover, plus cash for a serious illness that also replaces income."
+      "Having a job does not always mean you have a health plan. If yours does not provide one, let’s check whether you can arrange insurance through salary deduction.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Medical expense cover you own. Benefit schedule on request.",
-        "why": "does not end when a job ends.",
-        "hidden": true,
-        "premiumCTA": false
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Cancer Plus",
-        "carrier": "Sagicor Life",
-        "product": "Cancer Plus",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "Lump sum on first cancer diagnosis, up to J$8M to age 50. No medical exam.",
-        "why": "cash beyond what a medical plan pays.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "JN Life · JN Life AIDE",
-        "carrier": "JN Life",
-        "product": "JN Life AIDE",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Pays J$1M to J$6M on first diagnosis of 13 critical illnesses and again on recurrence, without reducing cover. No medical exam. Ages 18 to 60.",
-        "why": "cash for income loss that a medical plan does not pay.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the portable health cover brochures",
-    "brochureValue": "Compare benefits you would keep whatever happens at work.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "Sagicor Cancer Plus",
-      "JN Life AIDE",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
-    "discussHeadline": "Plan your cover with Joanson",
-    "discussBody": "Whether you are changing jobs or self-employed, Joanson builds cover that stays with you.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Discuss your health insurance options",
+    "discussBody": "Share who needs insurance and whether you already have a health plan. We can discuss the benefits and how the options fit your budget.",
     "message": "Hi Joanson, I'm between 36 and 45 and I'd like health insurance I own myself.",
-    "reassurance": "Joanson explains how pre-existing conditions are treated before you apply.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a self-employed professional in their own workspace.\n- Three cards."
   },
   {
@@ -1120,59 +1153,70 @@
     "ageLabel": "46 to 55",
     "typeLabel": "Health insurance",
     "title": "Health insurance · 46 to 55",
-    "headline": "Medical costs rise with age. Your cover should too.",
-    "subheadline": "Medical cover plus a cash benefit for a serious diagnosis means treatment decisions are made on what you need, not what you can afford.",
+    "headline": "Health insurance for doctor visits and hospital care.",
+    "subheadline": "Compare the benefits for doctor visits, dental and optical care, prescriptions, tests and major medical expenses.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Cancer and heart disease become more common after 45. Jamaica has the highest incidence of prostate cancer in the world for men over 50, according to Sagicor's Cancer Plus brochure.",
-      "Medical plans have annual limits. Treatment and time off work can exceed them, which is where a cash benefit helps."
+      "Routine appointments and unexpected treatment can both bring medical bills. We can go through the plan benefits and the amounts you would still need to pay yourself.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Medical expense cover. Benefit schedule on request.",
-        "why": "pays doctors and hospitals.",
-        "hidden": true,
-        "premiumCTA": false
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Cancer Plus",
-        "carrier": "Sagicor Life",
-        "product": "Cancer Plus",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "Lump sum on first cancer diagnosis: up to J$8M to age 50 and J$7M at 51 to 60. Free screening at the Jamaica Cancer Society.",
-        "why": "cash beyond the medical plan's limits.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Ultra Lifeline",
-        "carrier": "Sagicor Life",
-        "product": "Ultra Lifeline",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Pays on death or first diagnosis of 30 listed conditions. Ages 20 to 60.",
-        "why": "a broad list of conditions in one plan.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the brochures for medical and cash cover",
-    "brochureValue": "See how the two kinds of cover work together.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "Sagicor Cancer Plus",
-      "Sagicor Ultra Lifeline",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
-    "discussHeadline": "Review your cover with Joanson",
-    "discussBody": "Joanson looks at your current medical plan and shows where a serious diagnosis would leave you paying.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Talk through the plan benefits",
+    "discussBody": "Tell me which medical expenses concern you and whether your employer can arrange salary deduction.",
     "message": "Hi Joanson, I'm between 46 and 55 and I'd like to review my health cover.",
-    "reassurance": "Cancer Plus is issued without a medical exam, using a short application form.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a man in his 50s with his family.\n- Three cards. Show the Jamaica Cancer Society screening benefit as a highlighted line on the Cancer Plus card."
   },
   {
@@ -1182,59 +1226,70 @@
     "ageLabel": "56 to 65",
     "typeLabel": "Health insurance",
     "title": "Health insurance · 56 to 65",
-    "headline": "Retiring soon? Plan for the health cover you'll lose.",
-    "subheadline": "Group health cover usually stops when employment stops. Arranging your own cover before you retire avoids a gap at the age you need cover most.",
+    "headline": "Review your health insurance before retirement.",
+    "subheadline": "If you are still employed and can arrange salary deduction, ask about joining and what happens to your policy when you leave work.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Many retirees discover their health cover ended with their last payslip. Some group plans offer a conversion option, with a deadline attached.",
-      "The gap is individual medical cover in place before retirement, plus cash benefits while they are still open to you."
+      "Before retirement, check which health benefits you have through work and whether you can keep them. We can discuss the entry requirements for this plan and its continuation terms.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Individual medical expense cover. Entry ages to confirm.",
-        "why": "replaces group cover.",
-        "hidden": true,
-        "premiumCTA": false
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Cancer Plus",
-        "carrier": "Sagicor Life",
-        "product": "Cancer Plus",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "Up to J$7M at 51 to 60 and J$4M at 61 to 64. No medical exam.",
-        "why": "one of the last cash benefits open in this band.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Purple Shield",
-        "carrier": "Sagicor Life",
-        "product": "Purple Shield",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Pays 10% of the sum insured if an accident keeps you in hospital 7 days or more, plus life cover. Ages 18 to 75 (accident benefits to issue age 70).",
-        "why": "cash for an accident hospital stay.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
+      },
+      {
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
+        "risk": "",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the brochures for life after group cover",
-    "brochureValue": "Compare what you can hold yourself once you retire.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "Sagicor Cancer Plus",
-      "Sagicor Purple Shield",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
-    "discussHeadline": "Plan the switch with Joanson",
-    "discussBody": "Tell Joanson your planned retirement date. He will map what ends, what you can convert and what to replace.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Plan for health insurance after work",
+    "discussBody": "Share your planned retirement date and any health insurance you already have. Let’s check eligibility and how payments would work if you leave your employer.",
     "message": "Hi Joanson, I'm between 56 and 65 and I'd like to plan my health cover for retirement.",
-    "reassurance": "Joanson tells you clearly if a plan will not accept you at your age, and what the alternatives are.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a professional on their last day at work, colleagues around them.\n- Three cards. Add a three-step timeline: \"Before you retire\", \"Retirement date\", \"After\"."
   },
   {
@@ -1244,70 +1299,70 @@
     "ageLabel": "66 or older",
     "typeLabel": "Health insurance",
     "title": "Health insurance · 66 or older",
-    "headline": "Protect your retirement savings from medical bills.",
-    "subheadline": "Medical costs tend to rise in retirement while income stays fixed. Joanson will check which health plans accept you and what they cover.",
+    "headline": "Let’s check your health insurance options.",
+    "subheadline": "Tell me your age and whether you are employed or already hold a policy. We will check the plan’s entry and continuation requirements before you apply.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Individual health plans set entry age limits, and few documents in Joanson's library cover new applicants over 65. This page does not promise cover. It offers a clear answer on what is available.",
-      "Where medical cover is not available, a guaranteed acceptance plan can still cover final costs, so savings stay with your family."
+      "New applicants must meet the plan’s entry requirements. If you are retired or cannot arrange salary deduction, message me so we can check what is available for your circumstances.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Entry ages to confirm.",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
         "why": "",
-        "hidden": true,
-        "premiumCTA": false
+        "hidden": false,
+        "premiumCTA": true
       },
       {
-        "heading": "JN Life · JN Life COMFORT",
-        "carrier": "JN Life",
-        "product": "JN Life COMFORT",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "Guaranteed issue to 76, from J$250K to J$5M at 66 to 76.",
-        "why": "final costs covered whatever your health.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Purple Shield",
-        "carrier": "Sagicor Life",
-        "product": "Purple Shield",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Pays 50% of the death benefit early on terminal illness after 2 years in force, with claims paid within 48 hours of complete forms. Open to 75.",
-        "why": "early cash if an illness becomes terminal.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "Guardian Life · Instant Coverage Plan",
-        "carrier": "Guardian Life",
-        "product": "Instant Coverage Plan",
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
         "risk": "",
-        "text": "Accepted regardless of health up to 76, up to J$2M from age 65, no premiums after 20 years.",
-        "why": "certain cover for final costs.",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
+        "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the brochures for plans after 65",
-    "brochureValue": "Joanson sends only plans that accept your age.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "JN Life COMFORT",
-      "Sagicor Purple Shield",
-      "Guardian Instant Coverage Plan",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
-    "discussHeadline": "Get a straight answer from Joanson",
-    "discussBody": "Share your age and current cover. Joanson tells you what is possible and what it would involve.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Ask about eligibility",
+    "discussBody": "Tell me your age, employment situation and whether you already have health insurance. I’ll check the options with you before you apply.",
     "message": "Hi Joanson, I'm 66 or older and I'd like to know what health cover I can get.",
-    "reassurance": "You get a clear answer either way.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a retired couple outdoors.\n- Four cards in a 2 x 2 grid. Do not publish the Guardian Individual Health card until its entry ages are confirmed. Body text at 18px minimum and Call button first on mobile."
   },
   {
@@ -1317,81 +1372,70 @@
     "ageLabel": "Prefer not to say",
     "typeLabel": "Health insurance",
     "title": "Health insurance · Prefer not to say",
-    "headline": "Health cover that limits what illness can cost you.",
-    "subheadline": "Medical expense cover pays the doctor and the hospital. Cash benefits pay you. Most people need some of both.",
+    "headline": "Compare your health insurance options.",
+    "subheadline": "See the four health plan options and the membership choices for individuals, couples, a parent and one child, and families.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Medical plans have limits, co-pays and exclusions. A serious illness also means time off work, which no medical plan replaces.",
-      "The gap is usually one of the two: no medical cover at all, or medical cover with no cash behind it."
+      "You can start by comparing the benefits without sharing your age here. Before applying, we will need to check your eligibility and whether salary deduction can be arranged.",
+      "Did you know that if you are employed and can arrange a salary deduction, you can qualify for our discounted health insurance? Yes! You can take advantage of our health plan below."
     ],
     "cards": [
       {
-        "heading": "Guardian Life · Guardian Individual Health",
-        "carrier": "Guardian Life",
-        "product": "Guardian Individual Health",
+        "heading": "Health Insurance · Option 1",
+        "carrier": "",
+        "product": "Option 1",
         "risk": "",
-        "text": "Individual medical expense cover.",
-        "why": "",
-        "hidden": true,
-        "premiumCTA": false
-      },
-      {
-        "heading": "Sagicor Life · Total Woman",
-        "carrier": "Sagicor Life",
-        "product": "Total Woman",
-        "risk": "",
-        "text": "Critical illness and life cover for women, with pregnancy benefits under 45. Ages 18 to 65.",
+        "text": "Doctor visit benefit: J$1,000. Prescription benefit: J$20,000. Major medical benefit: J$1,500,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
         "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "Sagicor Life · Cancer Plus",
-        "carrier": "Sagicor Life",
-        "product": "Cancer Plus",
+        "heading": "Health Insurance · Option 2",
+        "carrier": "",
+        "product": "Option 2",
         "risk": "",
-        "text": "Lump sum on first cancer diagnosis. Ages 18 to 64.",
+        "text": "Doctor visit benefit: J$1,600. Prescription benefit: J$25,000. Major medical benefit: J$3,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
         "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "JN Life · JN Life AIDE",
-        "carrier": "JN Life",
-        "product": "JN Life AIDE",
+        "heading": "Health Insurance · Option 3",
+        "carrier": "",
+        "product": "Option 3",
         "risk": "",
-        "text": "Lump sum on 13 critical illnesses, paid again on recurrence. Ages 18 to 60.",
+        "text": "Doctor visit benefit: J$2,000. Prescription benefit: J$30,000. Major medical benefit: J$6,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
         "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       },
       {
-        "heading": "JN Life · JN Life Family AIDE",
-        "carrier": "JN Life",
-        "product": "JN Life Family AIDE",
+        "heading": "Health Insurance · Option 4",
+        "carrier": "",
+        "product": "Option 4",
         "risk": "",
-        "text": "Critical illness cover for you and up to five family members.",
+        "text": "Doctor visit benefit: J$3,500. Prescription benefit: J$40,000. Major medical benefit: J$8,000,000. Also includes dental, optical, labs and X-rays, and J$1,000,000 group life insurance.",
         "why": "",
         "hidden": false,
-        "premiumCTA": false
+        "premiumCTA": true
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the health insurance brochures",
-    "brochureValue": "Pick a plan or ask for a recommendation.",
+    "brochureHeadline": "Get the health insurance plan details",
+    "brochureValue": "Ask for the benefits schedule and details of the option you are interested in.",
     "options": [
-      "Guardian Individual Health",
-      "Sagicor Total Woman",
-      "Sagicor Cancer Plus",
-      "JN Life AIDE",
-      "JN Life Family AIDE",
+      "Health Insurance Option 1",
+      "Health Insurance Option 2",
+      "Health Insurance Option 3",
+      "Health Insurance Option 4",
       "Not sure yet, recommend one"
     ],
-    "brochureButton": "Send me the brochures",
-    "discussHeadline": "Get a recommendation from Joanson",
-    "discussBody": "Tell Joanson who needs cover and what you spend on medical costs now.",
+    "brochureButton": "Send me the plan details",
+    "discussHeadline": "Find the option that suits you",
+    "discussBody": "Tell me who needs insurance and whether salary deduction is available. We can discuss the benefits, eligibility and premium for each option.",
     "message": "Hi Joanson, I'd like to compare health insurance options.",
-    "reassurance": "Your details stay private and are used only to answer your request.",
+    "reassurance": "We will go through eligibility, waiting periods, benefit limits and exclusions before you apply.",
     "layout": "- Hero photo: a family at a clinic reception, calm and everyday.\n- Five cards: one medical card first, labelled \"Pays your medical bills\", then four cash cards labelled \"Pays you\"."
   },
   {

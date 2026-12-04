@@ -96,3 +96,10 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Sevennewlicensedrealphotos with documentedscenesubstitutions; duplicatechecks passed. NoPDFlinksvisible. No new crosslinks tolandingroutes, soselector-only discoveryretained.
 - All21localrenderedroutes200/noindex/currentdataCopychecked. TS,21route/formvalidation,brochureSheettestspass. Mobile390pxnooverflow,66+18px/Callfirst; cardselectionafterhiddenfilterworks.
 - Sourcecopyaccuracy/clichéflags inBATCH-3-REVIEW.md. Waitingfinalpreviewdeployment. Productionstillisolatedf255dd5, no landingpagespublished.
+
+- FinalHealthassets/code saved remotely ince4e823c58f27f47d8b8271c5c7cdf098c03c8c6; awaitingVercelpreview. BrowserhomepageHealthselector26to35 navigatedcorrectly. Livef255dd5confirmed separately,landingpagesnotlive.
+
+## Healthfocusrevision
+- Owner nowrequestsBulwarkhealthplanfocususingexistingHealthsectionwording. Overridesoriginal3.1–3.7carriermix. Salarydeductionparagraph/membership/familyand10plusWA/benefits/termscopiedfromgloc-health-ratesGroupHealthRates.tsx. Noagencynamepublic, no premiumamounts; fourmedicaloptionswithMessageaboutpremiums. OriginalcopyretainedSOURCE-CONTENT, newreproducibleHEALTH-COPY-OVERRIDES.jsonappliedbyimporter. Oldcritical/lifeproductcardsremovedfromHealthonly. Age-specificeligibilitycarefulforretirees. Testinginprogress.
+
+- RevisedHealthcheckscomplete:21routedata/formsandTSandrenderedcopypass. BrowserOption4preselectworks;mobilecomparison619pxscrollsinside335pxregion,page375pxvs390viewport. NoPDFlinks/publicratesheetlinks. ExistingSheetconnectioncompatiblewithnewoptionnames. Finalpreviewbuildpending.

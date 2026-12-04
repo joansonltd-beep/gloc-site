@@ -17,6 +17,6 @@ for(const page of landingPages){
  assert.equal(finderDestination(page.ageLabel,page.typeLabel),`/insurance/${page.type}/${page.age}`);
 }
 assert.ok(landingFor('health-insurance','18-to-25'));
-for(const page of landingPages.filter(p=>p.type==='health-insurance')) { assert.ok(page.cards.find(c=>c.product==='Guardian Individual Health')?.hidden); assert.ok(!landingOptions(page).includes('Guardian Individual Health')); }
+for(const page of landingPages.filter(p=>p.type==='health-insurance')) { assert.equal(page.cards.length,4); assert.ok(page.cards.every(c=>c.product.startsWith('Option ')&&c.premiumCTA)); assert.ok(!landingOptions(page).includes('Guardian Individual Health')); assert.ok(!page.cards.some(c=>/AIDE|Cancer Plus|Total Woman/.test(c.product)));  }
 assert.ok(finderDestination('18 to 25','Health insurance').startsWith('/insurance/health-insurance/'));
 console.log('Batches one to three passed: all21 routes, data, options, consent, valid submissions, rejected tampering, no invented KYC, picker fallback.');
