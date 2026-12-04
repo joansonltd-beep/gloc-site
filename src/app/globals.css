@@ -1183,3 +1183,9 @@ body { background: #fff; }
 .welcome-intro .intro-slide .intro-slide-label { display:block; font-size:clamp(36px,6vw,100px); max-width:94vw; text-align:center; }
 .intro-slide-prefix { display:block; margin-bottom:.2em; font:inherit; }
 @media(max-width:600px) { .welcome-intro .intro-slide .intro-slide-label { font-size:clamp(28px,8vw,48px); } }
+
+.intro-product-life { color:#edc66c; }
+.intro-product-health-doctor { color:#7cd8f3; }
+.intro-product-critical-illness-care { color:#ff9f8f; }
+.intro-product-pensions-couple { color:#d1b3ff; }
+.intro-product-group { color:#8edbc7; }

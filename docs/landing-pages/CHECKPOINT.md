@@ -76,3 +76,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Loading photo slides now include Your Advisor for in same font and size as each service. Removed brand-slide bottom signoff and its width-measuring effect. Jamaica/logo/name drawing timing retained for home and/book. TypeScript passed; browser confirmed prefix and absent signoff. Local preview reopened. Production unchanged.
 
 - Photo slide line breaks updated per owner: Your Advisor / for / product, each on its own line. Existing font and sizing preserved.
+
+- Loading photo product names use established intro/header colour families: Life gold, Health blue, Critical Illness coral, Pension/Retirement purple, Group mint. Prefix remains white. Line breaks preserved. Preview only.
