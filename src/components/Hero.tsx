@@ -2,6 +2,8 @@
 
 import { plainInsuranceText } from "@/lib/plain-insurance-text";
 
+import { finderDestination } from "@/lib/insurance-landings";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -17,6 +19,7 @@ const featured = [
 ];
 
 export default function Hero({ headline, description }: { headline: string; description: string }) {
+  const router = useRouter();
   const [active, setActive] = useState(0);
   const slide = featured[active];
   const finder = !slide.href;
@@ -41,7 +44,7 @@ export default function Hero({ headline, description }: { headline: string; desc
           {finder ? (
             <>
               <h2>Find insurance</h2>
-              <form action="/insurance-enquiry" className="hero-finder" aria-label="Find insurance">
+              <form action="/insurance-enquiry" onSubmit={event => { event.preventDefault(); const data=new FormData(event.currentTarget); router.push(finderDestination(String(data.get("age")),String(data.get("goal")))); }} className="hero-finder" aria-label="Find insurance">
                 <label>Your age range
                   <select name="age" defaultValue="" required>
                     <option value="" disabled>Select an age range</option>

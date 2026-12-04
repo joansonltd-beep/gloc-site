@@ -7,6 +7,7 @@
 // honeypot field ("website" ,  hidden from humans) is dropped without
 // forwarding. Bots still get an OK response so they don't retry.
 
+import { parseBrochureRequest } from '@/lib/brochure-request';
 import { sameOrigin } from '@/lib/dashboard/auth';
 import { saveEnquiry } from '@/lib/dashboard/lead-desk/workspace';
 import { saveBookingToSheet } from '@/lib/booking-sheet';
@@ -62,6 +63,14 @@ export async function POST(request: Request): Promise<Response> {
     return Response.json({ ok: true, forwarded: false });
   }
   delete lead.website; // strip the (empty) honeypot before forwarding
+
+  if (lead.source === 'landing-brochure-request') {
+    if (!sameOrigin(request)) return Response.json({ok:false},{status:403});
+    const enquiry=parseBrochureRequest(lead);
+    if (!enquiry) return Response.json({ok:false},{status:400});
+    try { await saveEnquiry(enquiry); return Response.json({ok:true,saved:true},{status:201}); }
+    catch { console.error('[brochure-request] storage unavailable'); return Response.json({ok:false},{status:503}); }
+  }
 
   if (lead.source === 'website-insurance-enquiry') {
     if (!sameOrigin(request)) return Response.json({ ok: false }, { status: 403 });

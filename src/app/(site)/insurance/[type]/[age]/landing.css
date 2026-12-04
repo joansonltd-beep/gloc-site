@@ -1,0 +1,70 @@
+
+.site-shell .site-main .insurance-landing { width:100vw; position:relative; left:50%; margin-left:-50vw; font-family:var(--font-geist-sans),Arial,sans-serif; color:#20242b; font-size:16px; line-height:1.65; padding-bottom:0; }
+.site-shell .site-main .insurance-landing :is(section,article,div,form) { color:inherit; }
+.site-shell .site-main .insurance-landing :is(h1,h2,h3) { font-family:var(--font-public-heading),Arial,sans-serif; font-weight:600; line-height:1.2; letter-spacing:normal; }
+.site-shell .site-main .insurance-landing h1 { font-size:44px; line-height:52px; max-width:790px; margin:14px 0 20px; }
+.site-shell .site-main .insurance-landing h2 { font-size:30px; margin:0 0 24px; }
+.site-shell .site-main .insurance-landing h3 { font-size:22px; margin:0 0 18px; }
+.site-shell .site-main .insurance-landing :is(p,label) { font-size:16px; line-height:1.65; margin:0 0 18px; }
+.landing-wrap { width:min(1200px,calc(100% - 64px)); margin-inline:auto; }
+.site-shell .site-main .insurance-landing .landing-hero { position:relative; min-height:620px; display:flex; align-items:center; background:#20242b; color:#fff; }
+.landing-hero-photo { object-fit:cover; object-position:center 35%; }
+.landing-hero-shade { position:absolute; inset:0; background:rgba(32,36,43,.45); }
+.landing-hero-copy { position:relative; padding-block:88px; z-index:1; }
+.site-shell .site-main .insurance-landing .landing-hero :is(h1,p,a) { color:#fff; }
+.site-shell .site-main .insurance-landing .landing-hero-copy>p:not(.landing-label) { max-width:690px; font-size:18px; line-height:28px; }
+.site-shell .site-main .insurance-landing .landing-label { font-family:"Barlow Semi Condensed",Arial,sans-serif; text-transform:uppercase; font-size:14px; letter-spacing:.07em; color:#596171; }
+.landing-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+.site-shell .site-main .insurance-landing .landing-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 23px; border:1px solid transparent; font-family:inherit; font-size:16px; font-weight:600; line-height:1.35; text-decoration:none; border-radius:0; cursor:pointer; }
+.site-shell .site-main .insurance-landing .landing-primary { background:#006740; color:#fff; border-color:#006740; }
+.site-shell .site-main .insurance-landing .landing-outline { background:transparent; color:#fff; border-color:#fff; }
+.site-shell .site-main .insurance-landing .landing-button:disabled { opacity:.6; cursor:wait; }
+.site-shell .site-main .insurance-landing .landing-problem,.site-shell .site-main .insurance-landing .landing-brochure { background:#f8f9fc; padding:76px 0; }
+.landing-reading { max-width:720px; width:calc(100% - 64px); margin:auto; }
+.landing-solutions { padding-block:76px; }
+.landing-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+.site-shell .site-main .insurance-landing .landing-card { padding:24px; background:#fff; border:1px solid #dfe3ec; border-top:4px solid #006740; display:flex; flex-direction:column; }
+.site-shell .site-main .insurance-landing .landing-card-note { font-size:14px; color:#006740; font-weight:600; }
+.site-shell .site-main .insurance-landing .landing-card a { color:#006740; text-decoration:underline; margin-bottom:16px; min-height:44px; display:flex; align-items:center; }
+.site-shell .site-main .insurance-landing .landing-text-link { color:#006740; text-decoration:underline; text-align:left; font-size:16px; min-height:44px; margin-top:auto; cursor:pointer; }
+.site-shell .site-main .insurance-landing .landing-why { display:flex; align-items:center; justify-content:center; gap:28px; padding-block:16px 72px; text-align:center; background:#fff; }
+.landing-why img { object-fit:cover; width:88px; height:88px; flex:none; }
+.site-shell .site-main .insurance-landing .landing-why h2 { font-size:24px; margin-bottom:12px; }
+.landing-why p { max-width:720px; }
+.landing-form-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; }
+.site-shell .site-main .insurance-landing form label { display:block; margin-bottom:20px; font-weight:500; }
+.site-shell .site-main .insurance-landing :is(input,select) { display:block; width:100%; min-height:48px; margin-top:7px; padding:12px; border:1px solid #aab0bc; border-radius:0; color:#20242b; background:#fff; font:inherit; }
+.site-shell .site-main .insurance-landing .landing-consent { display:flex; gap:12px; font-weight:400; }
+.site-shell .site-main .insurance-landing input[type=checkbox] { width:20px; height:20px; min-height:20px; margin:4px 0 0; flex:none; accent-color:#006740; }
+.landing-consent a { text-decoration:underline; }
+.site-shell .site-main .insurance-landing .landing-discuss { background:#20242b; color:#fff; padding:76px 0; }
+.site-shell .site-main .insurance-landing .landing-discuss :is(h2,p,a) { color:#fff; }
+.site-shell .site-main .insurance-landing .landing-discuss p { max-width:760px; }
+.landing-discuss-actions { margin-bottom:28px; }
+.landing-mobile-actions { display:none; }
+.landing-table { margin-top:40px; max-width:800px; }
+.landing-table table { border-collapse:collapse; width:100%; }
+.landing-table :is(th,td) { padding:14px; border-bottom:1px solid #dfe3ec; text-align:left; }
+.landing-related { display:inline-block; padding:24px 0; color:#006740; text-decoration:underline; }
+#brochure,#discuss { scroll-margin-top:140px; }
+body:has(.insurance-landing) .mobile-cta-bar,body:has(.insurance-landing) .whatsapp-float { display:none; }
+.site-shell .site-main .insurance-landing[data-senior=true] :is(p,label,input,select,.landing-button,.landing-text-link,td,th) { font-size:18px; }
+@media(min-width:1024px) { .landing-grid-two { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(min-width:640px) and (max-width:1023px) { .landing-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:639px) {
+ .landing-wrap,.landing-reading { width:calc(100% - 40px); }
+ .site-shell .site-main .insurance-landing h1 { font-size:32px; line-height:38px; }
+ .site-shell .site-main .insurance-landing h2 { font-size:26px; }
+ .site-shell .site-main .insurance-landing .landing-hero { min-height:640px; }
+ .landing-hero-copy { padding-block:64px; }
+ .landing-grid,.landing-form-grid { grid-template-columns:1fr; gap:24px; }
+ .landing-actions { flex-direction:column; }
+ .landing-actions>* { width:100%; }
+ .landing-mobile-actions { display:flex; position:fixed; bottom:0; left:0; right:0; z-index:50; gap:8px; padding:10px; background:#20242b; }
+ .site-shell .site-main .insurance-landing .landing-mobile-actions .landing-button { flex:1; color:#fff; font-size:14px; padding:12px 8px; }
+ .site-shell .site-main .insurance-landing { padding-bottom:72px; }
+ .landing-why { flex-direction:column; }
+ .insurance-landing[data-senior=true] .landing-call { order:-1; }
+ .site-shell .site-main .insurance-landing[data-senior=true] .landing-label { font-size:18px; }
+}
+@media(prefers-reduced-motion:reduce) { .insurance-landing * { scroll-behavior:auto; } }

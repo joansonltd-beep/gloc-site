@@ -1,0 +1,4148 @@
+[
+  {
+    "id": "1.1",
+    "type": "life-insurance",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · 18 to 25",
+    "headline": "Start your life cover while your age works in your favour.",
+    "subheadline": "If something happened to you, would your family be left with a funeral bill and your debts? A first life plan settles that, and some plans build savings as you go.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Most people under 25 have no life cover beyond a small group benefit at work, if that. A funeral, a co-signed loan or a student loan can fall straight to parents.",
+      "Cover bought young is assessed on younger health. Waiting until a mortgage or a baby arrives often means paying more for the same protection."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "J$250K to J$5M of permanent cover. Premiums stop after 25 years and the cover stays in force. Claims paid within 48 hours of complete forms. Ages 18 to 75.",
+        "why": "a small sum insured suits a first salary, and premiums finish by your late 40s.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "J$1M to J$14M of cover with an investment premium into Guardian's funds. Ages 18 to 75.",
+        "why": "protection and a savings habit in one plan.",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Guaranteed issue cover from J$300K to J$5M, with 50% paid early on terminal illness after 2 years. Ages 18 to 76.",
+        "why": "a path to cover if you have a health history.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "you see Sagicor, Guardian and JN side by side, matched to your budget instead of one company's list.",
+    "brochureHeadline": "Get the brochures for your first life plan",
+    "brochureValue": "Read the full benefits, ages and conditions before you decide anything.",
+    "options": [
+      "Sagicor Purple Shield",
+      "Guardian Lifesaver",
+      "JN Life COMFORT",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochure",
+    "discussHeadline": "Walk through your first plan with Joanson",
+    "discussBody": "Share your budget and who depends on you. Joanson compares the plans that fit and explains each benefit in plain terms.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like to look at life insurance options.",
+    "reassurance": "Asking questions does not commit you to a plan. You decide when you are ready.",
+    "layout": "- Hero photo: a young professional at work or a graduate with family. Avoid hospital or funeral imagery.\n- Three cards in one row, Purple Shield first. On mobile the sticky bar shows \"WhatsApp Joanson\" and \"Get the brochure\"."
+  },
+  {
+    "id": "1.2",
+    "type": "life-insurance",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · 26 to 35",
+    "headline": "Your family's plans shouldn't rest on one paycheque.",
+    "subheadline": "A wedding, a baby, a mortgage. If your income stopped, how long would your household manage? Life cover with living benefits closes that gap.",
+    "primaryCTA": "Look at my family's coverage gaps",
+    "problem": [
+      "This is the age when people take on the most obligations at once: a mortgage, childcare and a partner who plans around two incomes. A group life benefit at work usually covers a year or two of salary and ends when the job ends.",
+      "The gap is income replacement for the years your children depend on you, plus money for school fees that does not depend on you being there."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Life Evolution",
+        "carrier": "Guardian Life",
+        "product": "Guardian Life Evolution",
+        "risk": "",
+        "text": "Equity-linked universal life that combines life cover, living benefits and savings in one plan. The New Life Plus rider adds J$500K to J$6M of critical illness cover (ages 16 to 55).",
+        "why": "one plan that grows with a young family.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "Pays on death or on first diagnosis of any of 30 listed conditions, with optional automatic inflation linking. Ages 20 to 60.",
+        "why": "cover that pays while you are alive if a serious illness hits.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Total Woman",
+        "carrier": "Sagicor Life",
+        "product": "Total Woman",
+        "risk": "",
+        "text": "Critical illness and life cover built for women, up to J$20M, with pregnancy complication and newborn benefits for women under 45. Ages 18 to 65.",
+        "why": "made for mothers and mothers-to-be.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "",
+        "text": "An education plan for a child aged 1 to 15. The sum insured rises five times at 18 and a lump sum is paid at 18.",
+        "why": "school fees funded whether or not you are there.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "couples and new parents are Joanson's focus. He sizes cover to your mortgage, your children's ages and both incomes.",
+    "brochureHeadline": "Get the family protection brochures",
+    "brochureValue": "Compare benefits for you, your partner and your children in one place.",
+    "options": [
+      "Guardian Life Evolution",
+      "Sagicor Ultra Lifeline",
+      "Sagicor Total Woman",
+      "Guardian Achiever",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan your family's cover with Joanson",
+    "discussBody": "Bring your partner. Joanson maps your mortgage, income and children's needs, then shows which plan covers which risk.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like to look at life insurance for my family.",
+    "reassurance": "You get a clear comparison first. Nothing is signed until you both agree.",
+    "layout": "- Hero photo: a young couple with a baby at home.\n- Four cards in a 2 x 2 grid on desktop. Put a small \"For mothers\" tag on Total Woman and \"For your child\" on Achiever."
+  },
+  {
+    "id": "1.3",
+    "type": "life-insurance",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · 36 to 45",
+    "headline": "Make sure the mortgage and school fees outlast any surprise.",
+    "subheadline": "Your family's lifestyle is built on your income. Life cover sized to your mortgage and your children's years at home keeps that lifestyle in place.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Many people at this stage bought a small policy years ago and never updated it. The mortgage balance, school fees and living costs have all grown since then.",
+      "The gap is usually the difference between that old policy and what your family would need to stay in the home and keep the children in school."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "J$1M to J$14M of permanent cover with an investment premium. Ages 18 to 75.",
+        "why": "larger cover plus a fund you can build on.",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "Pays on death or first diagnosis of 30 listed conditions, with inflation linking so cover keeps its value. Ages 20 to 60.",
+        "why": "protects income if illness, not only death, stops you working.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "A non-medical, 20-year pay plan from J$1M to J$14M, with accident disablement, in-hospital and terminal illness benefits. Ages 18 to 70.",
+        "why": "no medical exam and premiums that finish.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson reviews the policy you already have and shows the exact top-up needed, instead of starting from scratch.",
+    "brochureHeadline": "Get the brochures and compare your current cover",
+    "brochureValue": "See how much cover each plan offers next to what you already hold.",
+    "options": [
+      "Guardian Lifesaver",
+      "Sagicor Ultra Lifeline",
+      "Guardian Angel",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Have Joanson review the policy you already own",
+    "discussBody": "Send a photo of your current policy schedule on WhatsApp. Joanson will show you what it covers and what it leaves out.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like a review of my life insurance.",
+    "reassurance": "A review tells you where you stand. Keeping your current plan is a valid outcome.",
+    "layout": "- Hero photo: a parent dropping children at school.\n- Three cards in one row. Add a text link under the cards: \"Need cover for a set number of years? See term insurance for 36 to 45\" to page 2.3."
+  },
+  {
+    "id": "1.4",
+    "type": "life-insurance",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · 46 to 55",
+    "headline": "Protect the estate you've spent decades building.",
+    "subheadline": "Property, a business, children in university. Life cover at this stage is about leaving things in order, so your family inherits assets instead of bills.",
+    "primaryCTA": "Look at my estate's coverage gaps",
+    "problem": [
+      "An estate in Jamaica can take months to settle, and costs and debts still need paying while it does. Without cash, families sometimes sell property quickly to cover them.",
+      "The gap is money that arrives when it is needed: for final costs, outstanding loans and the last years of a child's education."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Built for estate protection and key-person needs. The sum insured is paid at nearest age 100 if the plan is still in force, and it converts to permanent cover without new medical evidence. Ages 35 to 70.",
+        "why": "designed for exactly this purpose.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "J$1M to J$14M of cover with investment premiums. Ages 18 to 75.",
+        "why": "cover plus a fund your family can access.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Up to J$5M (J$4M if you are 51 to 60), claims paid within 48 hours of complete forms. Ages 18 to 75.",
+        "why": "fast cash for final costs while the estate is settled.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson builds the plan around your will, property and business, not a single product.",
+    "brochureHeadline": "Get the estate protection brochures",
+    "brochureValue": "Compare how each plan pays out and when.",
+    "options": [
+      "Sagicor Term for Life",
+      "Guardian Lifesaver",
+      "Sagicor Purple Shield",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Map your estate with Joanson",
+    "discussBody": "List what you own and what you owe. Joanson shows how much cash your family would need and which plan provides it.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like to look at life insurance for estate planning.",
+    "reassurance": "Joanson shows how and when each plan pays out, so your family knows what to expect.",
+    "layout": "- Hero photo: a couple in their 50s at home, or a business owner at their premises.\n- Three cards, Term for Life first and marked \"Built for estates\"."
+  },
+  {
+    "id": "1.5",
+    "type": "life-insurance",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · 56 to 65",
+    "headline": "Leave your family memories, not a bill.",
+    "subheadline": "Funeral costs, unpaid loans and estate fees add up quickly. The right plan at 56 to 65 means your family never has to raise that money.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Group life cover usually ends when employment ends. Many people retire with far less cover than they had while working, or none at all.",
+      "Several plans still accept new applicants in this band, but sums insured are capped by age. Knowing the caps early lets you secure the most cover available to you."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Up to J$4M at 51 to 60 and J$2M at 61 to 65. Premiums stop after 25 years or at 85. Claims paid within 48 hours of complete forms.",
+        "why": "permanent cover that still issues at these ages.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Accepted regardless of health, J$500K up to J$5M (J$2M from 65). Full cover on accidental death from day one, no premiums after 20 years, cover to age 100. Ages 18 to 76.",
+        "why": "certainty of acceptance.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Estate protection with the sum insured paid at nearest age 100 if in force. Ages 35 to 70.",
+        "why": "larger cover for estate needs.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks the caps at your exact age and combines plans if one is not enough.",
+    "brochureHeadline": "Get the brochures for plans open at your age",
+    "brochureValue": "Each brochure shows the maximum cover at your age.",
+    "options": [
+      "Sagicor Purple Shield",
+      "Guardian Instant Coverage Plan",
+      "Sagicor Term for Life",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Find out exactly what you qualify for",
+    "discussBody": "Tell Joanson your age and any health history. He will tell you which plans accept you and how much cover each allows.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like to know which life insurance plans I qualify for.",
+    "reassurance": "Health history does not rule you out. Guaranteed acceptance plans are part of the comparison.",
+    "layout": "- Hero photo: grandparents with grandchildren.\n- Three cards. Under the cards, a small two-column \"Maximum cover by age\" table with the caps listed above."
+  },
+  {
+    "id": "1.6",
+    "type": "life-insurance",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · 66 or older",
+    "headline": "You can still put cover in place at 66 and beyond.",
+    "subheadline": "Plans that accept you regardless of health, with premiums that stop, so your children never carry the cost of your final arrangements.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Many retirees assume they are too old for life insurance. Several plans in Jamaica accept new applicants up to 75 or 76.",
+      "Without cover, children and relatives often split funeral and estate costs at a difficult time."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Accepted regardless of health up to 76. Up to J$2M from age 65. No premiums after 20 years, cover to 100, full cover on accidental death from day one.",
+        "why": "the most certain route to cover at this age.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Guaranteed issue burial plan up to age 76, from J$250K to J$5M at 66 to 76, with 50% paid on terminal illness after 2 years.",
+        "why": "higher maximum cover with guaranteed acceptance.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Up to J$1M at 66 to 75 (J$100K minimum from 71). Claims paid within 48 hours of complete forms.",
+        "why": "fast payment when your family needs it.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson compares the three side by side so you get the most cover for the premium you can manage.",
+    "brochureHeadline": "Get the brochures for plans open after 65",
+    "brochureValue": "Joanson can walk you through any brochure by phone.",
+    "options": [
+      "Guardian Instant Coverage Plan",
+      "JN Life COMFORT",
+      "Sagicor Purple Shield",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Talk it over with Joanson, with family if you like",
+    "discussBody": "You are welcome to bring a son or daughter to the review. Joanson explains each plan so everyone understands what is in place.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like to know which life insurance plans I can get.",
+    "reassurance": "You will not be asked for a medical exam for the guaranteed acceptance plans.",
+    "layout": "- Hero photo: a retired couple at home.\n- Body text at 18px minimum on this page. Buttons full width on mobile. The Call button sits first on mobile for this age band."
+  },
+  {
+    "id": "1.7",
+    "type": "life-insurance",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Life insurance",
+    "title": "Life insurance · Prefer not to say",
+    "headline": "Life insurance that fits where you are in life.",
+    "subheadline": "Whether you are starting out, raising a family or planning your legacy, there is a plan that protects the people who depend on you.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "The right life plan depends on what you need it to do: pay off a mortgage, replace income, fund education or settle final costs. Each plan also has its own age window.",
+      "The gap for most people is cover that was right years ago but no longer matches their life."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Permanent cover from J$250K to J$5M, premiums for 25 years. Ages 18 to 75.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "J$1M to J$14M with investment premiums. Ages 18 to 75.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "Pays on death or first diagnosis of 30 conditions. Ages 20 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Estate protection, sum insured paid at nearest age 100 if in force. Ages 35 to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Accepted regardless of health. Ages 18 to 76.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Guaranteed issue burial plan. Ages 18 to 76.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "you do not need to work out which plan fits your age. Joanson filters the options once he knows your situation.",
+    "brochureHeadline": "Get the life insurance brochures",
+    "brochureValue": "Pick one plan or ask for a recommendation.",
+    "options": [
+      "all six plans above",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochure",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Share as much or as little as you like. Joanson narrows six plans down to the one or two that fit.",
+    "message": "Hi Joanson, I'd like to look at life insurance options.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: three generations of one family.\n- Six cards in a 3 x 2 grid, each with its age range shown as a tag at the top of the card."
+  },
+  {
+    "id": "2.1",
+    "type": "term-insurance",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · 18 to 25",
+    "headline": "Big protection, set for the years you need it.",
+    "subheadline": "Term insurance gives you J$5M or more of cover for 10 to 30 years. Starting young means you can choose the longest terms available.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Permanent plans cost more per dollar of cover. Many young adults end up with a small policy, or none, because they assume large cover is out of reach.",
+      "Term insurance fills that gap: high cover for the years when loans and dependants appear, with the option to convert to permanent cover later."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Super Term",
+        "risk": "",
+        "text": "5 to 30-year terms renewable to age 80, minimum J$5M. Converts to a permanent plan without new medical evidence. Optional Return of Premium rider on 15 to 30-year terms.",
+        "why": "the 30-year term is open until 50, so you can lock in long cover now.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Term Series",
+        "carrier": "JN Life",
+        "product": "JN Life Term Series",
+        "risk": "",
+        "text": "Terms of 10 to 30 years from J$5M, with optional accidental death and disability waiver riders and an optional investment portion. Ages 18 to 65.",
+        "why": "add savings on top of cover in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Flexi-Term Special",
+        "carrier": "Guardian Life",
+        "product": "Flexi-Term Special",
+        "risk": "",
+        "text": "10 to 30-year terms from J$5M. Returns 20% to 40% of premiums at expiry depending on the term, and includes a premium holiday feature.",
+        "why": "part of your premiums come back if you outlive the term.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson compares the three on the same sum insured and term, so the choice is clear.",
+    "brochureHeadline": "Compare the term plan brochures",
+    "brochureValue": "Same cover, three insurers, each brochure side by side.",
+    "options": [
+      "Sagicor Super Term",
+      "JN Life Term Series",
+      "Guardian Flexi-Term Special",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Choose your term with Joanson",
+    "discussBody": "Tell Joanson what you want covered and for how long. He will show which term and sum insured fit your budget.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like to compare term insurance.",
+    "reassurance": "Every term plan here can be reviewed later as your life changes.",
+    "layout": "- Hero photo: a young adult with car keys or in front of a first apartment.\n- Three cards in one row. Add a simple horizontal bar graphic showing 10, 20 and 30-year terms against an age line from 25 to 55."
+  },
+  {
+    "id": "2.2",
+    "type": "term-insurance",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · 26 to 35",
+    "headline": "Match your cover to your mortgage.",
+    "subheadline": "If you're signing for a home, a term plan can run for the same 20, 25 or 30 years, so the house stays with your family whatever happens.",
+    "primaryCTA": "Look at my mortgage cover",
+    "problem": [
+      "Mortgage creditor cover pays the lender, not your family, and it shrinks as the loan reduces. Your partner still needs income for childcare, school and daily living.",
+      "A separate term plan pays your family directly and can be sized for both the mortgage and those living costs."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Flexi-Term Special",
+        "carrier": "Guardian Life",
+        "product": "Flexi-Term Special",
+        "risk": "",
+        "text": "Designed for long-term loans and mortgages. 10 to 30-year terms from J$5M, with 20% to 40% of premiums returned at expiry.",
+        "why": "built for the mortgage years.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Super Term with Return of Premium",
+        "carrier": "Sagicor Life",
+        "product": "Super Term with Return of Premium",
+        "risk": "",
+        "text": "15 to 30-year terms from J$5M. The rider returns up to 100% of premiums at the end of the term. Converts to permanent cover.",
+        "why": "a mortgage-length term with money back.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Term Series",
+        "carrier": "JN Life",
+        "product": "JN Life Term Series",
+        "risk": "",
+        "text": "10 to 30-year terms from J$5M with accidental death and disability waiver riders.",
+        "why": "the disability waiver keeps cover in force if you cannot work.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson lines up the term with your mortgage end date and your children's ages.",
+    "brochureHeadline": "Get the mortgage protection brochures",
+    "brochureValue": "See how each plan handles return of premium and riders.",
+    "options": [
+      "Guardian Flexi-Term Special",
+      "Sagicor Super Term",
+      "JN Life Term Series",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Size your cover with Joanson",
+    "discussBody": "Share your mortgage amount, its end date and your household costs. Joanson works out the sum insured and term that cover them.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like term insurance for my mortgage.",
+    "reassurance": "Joanson explains the difference between creditor cover and your own term plan before you decide.",
+    "layout": "- Hero photo: a couple receiving keys to a home.\n- Three cards. Add a two-column comparison under the cards: \"Mortgage creditor cover\" vs \"Your own term plan\" (who gets paid, does cover reduce, can you move it)."
+  },
+  {
+    "id": "2.3",
+    "type": "term-insurance",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · 36 to 45",
+    "headline": "Replace your income until the children are grown.",
+    "subheadline": "Term insurance from J$5M covers the years your family depends on you most. The longest terms are still open to you.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "If your income stopped, your family would need it replaced for years, not months. Group cover at work rarely comes close.",
+      "The 30-year term closes at 45 with JN Life and Guardian and at 50 with Sagicor. After that, terms get shorter."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Super Term",
+        "risk": "",
+        "text": "30-year term open to 50, 25-year to 55. Minimum J$5M. Banded pricing gives a discount on larger sums insured.",
+        "why": "the widest choice of long terms at your age.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Term Series",
+        "carrier": "JN Life",
+        "product": "JN Life Term Series",
+        "risk": "",
+        "text": "30-year term open to 45. Accidental death and disability waiver riders.",
+        "why": "protects the premium if you become disabled.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Flexi-Term Special",
+        "carrier": "Guardian Life",
+        "product": "Flexi-Term Special",
+        "risk": "",
+        "text": "25-year term open to 50 and 30-year to 45, with up to 40% of premiums returned at expiry.",
+        "why": "money back if you outlive the term.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson calculates income replacement from your actual salary and the years your children need support.",
+    "brochureHeadline": "Get the income protection term brochures",
+    "brochureValue": "Check each plan's maximum term at your age.",
+    "options": [
+      "Sagicor Super Term",
+      "JN Life Term Series",
+      "Guardian Flexi-Term Special",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Work out your number with Joanson",
+    "discussBody": "Joanson multiplies what your family spends by the years they need it, then subtracts what you already have.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like to work out how much term insurance I need.",
+    "reassurance": "You get the calculation in writing to keep, whatever you decide.",
+    "layout": "- Hero photo: a parent helping a child with homework.\n- Three cards. Link the site's Life Insurance Needs calculator under the cards."
+  },
+  {
+    "id": "2.4",
+    "type": "term-insurance",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · 46 to 55",
+    "headline": "Cover the debts you'll clear in the next 10 to 25 years.",
+    "subheadline": "A mortgage balance, a business loan, tuition. Term cover sized to each obligation means none of them passes to your family.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "At this age obligations have end dates. Paying for cover past those dates wastes money, and too little cover leaves debts behind.",
+      "The gap is cover that ends when the debt ends, plus a permanent layer for the estate."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Super Term",
+        "risk": "",
+        "text": "20-year term open to 60, 25-year to 55, renewable to 80. Converts to permanent cover up to five years before expiry.",
+        "why": "long terms remain open.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Flexi-Term Special",
+        "carrier": "Guardian Life",
+        "product": "Flexi-Term Special",
+        "risk": "",
+        "text": "10-year term to 65, 15-year to 60, 20-year to 55. Built for loans and estate planning.",
+        "why": "match each term to each loan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "For estate protection and key-person cover, sum insured paid at nearest age 100 if in force. Ages 35 to 70.",
+        "why": "the permanent layer under the term cover.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson can split cover across two plans so each debt has its own end date.",
+    "brochureHeadline": "Get the term and estate brochures",
+    "brochureValue": "See which terms remain open at your age.",
+    "options": [
+      "Sagicor Super Term",
+      "Guardian Flexi-Term Special",
+      "Sagicor Term for Life",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "List your debts with Joanson",
+    "discussBody": "Joanson lines up each loan's balance and end date, then builds cover around them.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like term cover for my loans and estate.",
+    "reassurance": "Business owners can include key-person cover in the same review.",
+    "layout": "- Hero photo: a business owner at their premises.\n- Three cards. Add a stepped graphic: three bars of different lengths (mortgage, business loan, estate) to show layered cover."
+  },
+  {
+    "id": "2.5",
+    "type": "term-insurance",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · 56 to 65",
+    "headline": "Short-term cover for the obligations you still carry.",
+    "subheadline": "5, 10 and 15-year terms remain open in your age band. Cover the loan or the estate gap without paying for decades you don't need.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Many people reach 60 with a loan still running or an estate that would need cash to settle. Long terms have closed, but shorter terms remain.",
+      "The gap closes faster each year, as each term's maximum entry age passes."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Super Term",
+        "risk": "",
+        "text": "15-year term open to 65, 10-year to 70, 5-year to 75. Minimum J$5M.",
+        "why": "the widest choice of short terms.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Flexi-Term Special",
+        "carrier": "Guardian Life",
+        "product": "Flexi-Term Special",
+        "risk": "",
+        "text": "10-year term open to 65, with 20% of premiums returned at expiry.",
+        "why": "money back on a 10-year term.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Term Series",
+        "carrier": "JN Life",
+        "product": "JN Life Term Series",
+        "risk": "",
+        "text": "10-year term open to 65 and 5-year term to 70.",
+        "why": "a short term with optional riders up to age 60.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Open to 70 for estate protection.",
+        "why": "cover that lasts to nearest age 100.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks which terms you can still enter and how long each window stays open.",
+    "brochureHeadline": "Get the brochures for terms open at your age",
+    "brochureValue": "Each plan's entry age limits are on page one.",
+    "options": [
+      "Sagicor Super Term",
+      "Guardian Flexi-Term Special",
+      "JN Life Term Series",
+      "Sagicor Term for Life",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Find your window with Joanson",
+    "discussBody": "Joanson checks your exact age against each plan's limits so you apply before a window closes.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like to know which term plans I can still get.",
+    "reassurance": "These plans are medically underwritten. Joanson explains what that involves before you apply.",
+    "layout": "- Hero photo: a couple in their early 60s reviewing papers at a table.\n- Four cards in a 2 x 2 grid. Add an \"Open terms by age\" table: 56 to 60, 61 to 65."
+  },
+  {
+    "id": "2.6",
+    "type": "term-insurance",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · 66 or older",
+    "headline": "Term cover is still possible after 65.",
+    "subheadline": "A small number of term plans accept new applicants up to 70 or 75. If you have a loan or an estate to protect, these are worth a look.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Most term plans close between 45 and 65. After that, the choice narrows to two Sagicor plans and JN Life's 5-year term.",
+      "If term cover is not available, guaranteed acceptance plans can still cover final costs. Those are on the 66 or older life insurance page."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Super Term",
+        "risk": "",
+        "text": "5-year term open to 75 and 10-year to 70, cover to 80. Minimum J$5M.",
+        "why": "the longest entry window for term cover.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Term Series (5-year)",
+        "carrier": "JN Life",
+        "product": "JN Life Term Series (5-year)",
+        "risk": "",
+        "text": "5-year term open to 70.",
+        "why": "a second insurer to compare at the same term.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Open to 70, sum insured paid at nearest age 100 if in force.",
+        "why": "estate protection that does not expire at 80.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson tells you quickly whether term cover is realistic or whether a guaranteed acceptance plan suits you better.",
+    "brochureHeadline": "Get the term brochures open after 65",
+    "brochureValue": "Check the age limits and terms before you apply.",
+    "options": [
+      "Sagicor Super Term",
+      "JN Life Term Series",
+      "Sagicor Term for Life",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a straight answer from Joanson",
+    "discussBody": "Share your age and what you want covered. Joanson tells you which plans are open and what each would involve.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like to know if I can get term insurance.",
+    "reassurance": "If term cover is not the right fit, Joanson shows you the alternatives.",
+    "layout": "- Hero photo: a retired professional at home.\n- Three cards. Text link under the cards to page 1.6, \"Plans that accept you regardless of health\". Body text at 18px minimum."
+  },
+  {
+    "id": "2.7",
+    "type": "term-insurance",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Term insurance",
+    "title": "Term insurance · Prefer not to say",
+    "headline": "Large cover for the years that matter most.",
+    "subheadline": "Term insurance pays a fixed sum if you die within the term. Pick the length to match your mortgage, your children's ages or a business loan.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Term insurance is the most cover per dollar, but each plan sets a maximum entry age for each term length. Pick too late and the term you want has closed."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Super Term",
+        "risk": "",
+        "text": "5 to 30-year terms, renewable to 80, convertible. Entry to 75 (5-yr), 70 (10-yr), 65 (15-yr), 60 (20-yr), 55 (25-yr), 50 (30-yr).",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Flexi-Term Special",
+        "carrier": "Guardian Life",
+        "product": "Flexi-Term Special",
+        "risk": "",
+        "text": "10 to 30-year terms with part of premiums returned at expiry. Entry to 65 (10-yr), 60 (15-yr), 55 (20-yr), 50 (25-yr), 45 (30-yr).",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Term Series",
+        "carrier": "JN Life",
+        "product": "JN Life Term Series",
+        "risk": "",
+        "text": "5 to 30-year terms with riders and optional investment. Entry 18 to 65 (5-yr to 70).",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Estate and key-person protection. Entry 35 to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson compares all four on the same cover and term once he knows your situation.",
+    "brochureHeadline": "Get the term insurance brochures",
+    "brochureValue": "Every brochure lists its entry ages by term.",
+    "options": [
+      "Sagicor Super Term",
+      "Guardian Flexi-Term Special",
+      "JN Life Term Series",
+      "Sagicor Term for Life",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson what you want covered. He matches the term and insurer to it.",
+    "message": "Hi Joanson, I'd like to compare term insurance options.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a family home exterior.\n- Four cards in a 2 x 2 grid. Under them, a table of maximum entry age by term length for each insurer."
+  },
+  {
+    "id": "3.1",
+    "type": "health-insurance",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · 18 to 25",
+    "headline": "One hospital stay shouldn't wipe out your savings.",
+    "subheadline": "Without health cover, doctor visits, tests and surgery come out of your pocket. An individual plan puts a limit on what an illness or injury can cost you.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Many people under 25 work on contract or in jobs without group health benefits. Others lose cover when they leave a parent's plan.",
+      "One emergency admission or a fracture can cost more than months of savings. The gap is medical expense cover you hold yourself."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Individual medical expense cover with plan levels starting at \"Essential\". Benefit schedule on request.",
+        "why": "cover that does not depend on an employer.",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "J$1M to J$6M on first diagnosis of 13 critical illnesses, paid again on recurrence. No medical exam. Ages 18 to 60.",
+        "why": "cash if a serious illness stops your income.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Pays a lump sum on first diagnosis of cancer, no medical exam, with free screening at the Jamaica Cancer Society and a full premium refund if no claim is made by 75 or the 20th anniversary. Ages 18 to 64.",
+        "why": "cash for costs a medical plan does not cover, such as lost income.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson explains deductibles, co-pays and limits in plain terms before you choose.",
+    "brochureHeadline": "Get the health plan brochures",
+    "brochureValue": "See what each plan pays at the doctor, the pharmacy and the hospital.",
+    "options": [
+      "Guardian Individual Health",
+      "JN Life AIDE",
+      "Sagicor Cancer Plus",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Find a health plan that fits your budget",
+    "discussBody": "Tell Joanson how often you see a doctor and what you can spend each month. He compares plans on what you would actually pay.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like to look at health insurance.",
+    "reassurance": "Joanson explains any waiting periods and exclusions before you apply.",
+    "layout": "- Hero photo: a young freelancer working on a laptop.\n- Three cards. Add a three-item explainer strip above the cards: \"Deductible\", \"Co-pay\", \"Annual limit\", each with one plain sentence."
+  },
+  {
+    "id": "3.2",
+    "type": "health-insurance",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · 26 to 35",
+    "headline": "Cover your growing family's medical costs.",
+    "subheadline": "Pregnancy, a newborn and childhood illnesses bring medical bills. The right mix of health cover and cash benefits keeps those bills from becoming debt.",
+    "primaryCTA": "Look at my family's coverage gaps",
+    "problem": [
+      "Group health plans often limit dependant cover, and pregnancy complications can bring costs well beyond a standard delivery.",
+      "The gap is medical cover for each family member plus cash if a serious illness or complication strikes."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Individual and family medical expense cover. Benefit schedule on request.",
+        "why": "fills dependant gaps in a group plan.",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Total Woman",
+        "carrier": "Sagicor Life",
+        "product": "Total Woman",
+        "risk": "",
+        "text": "Critical illness and life cover for women, with pregnancy complication and newborn benefits for women under 45.",
+        "why": "cash if a pregnancy does not go to plan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Family AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life Family AIDE",
+        "risk": "",
+        "text": "Critical illness cover for you and up to five family members, including children from birth. Family members are covered at 50% of your sum insured.",
+        "why": "one plan protects the whole household against a serious diagnosis.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "new parents are Joanson's focus. He checks your group plan first so you only pay for what is missing.",
+    "brochureHeadline": "Get the family health brochures",
+    "brochureValue": "Compare medical cover and cash benefits for every family member.",
+    "options": [
+      "Guardian Individual Health",
+      "Sagicor Total Woman",
+      "JN Life Family AIDE",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Check your group plan with Joanson",
+    "discussBody": "Send Joanson your group plan summary. He will show what it covers for your partner and children and where the gaps are.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like health cover for my family.",
+    "reassurance": "If your group plan already covers you well, Joanson will say so.",
+    "layout": "- Hero photo: a pregnant woman with her partner, or parents with a newborn.\n- Three cards. Add a \"Who is covered\" row of icons: you, partner, child."
+  },
+  {
+    "id": "3.3",
+    "type": "health-insurance",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · 36 to 45",
+    "headline": "Keep your family covered, whatever happens at work.",
+    "subheadline": "If your health cover comes with your job, it ends with your job. An individual plan stays with you.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "A redundancy, a career change or starting a business can leave a family without health cover overnight. Getting new cover later can be harder if a condition has developed.",
+      "The gap is portable medical cover, plus cash for a serious illness that also replaces income."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Medical expense cover you own. Benefit schedule on request.",
+        "why": "does not end when a job ends.",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Lump sum on first cancer diagnosis, up to J$8M to age 50. No medical exam.",
+        "why": "cash beyond what a medical plan pays.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "Pays J$1M to J$6M on first diagnosis of 13 critical illnesses and again on recurrence, without reducing cover. No medical exam. Ages 18 to 60.",
+        "why": "cash for income loss that a medical plan does not pay.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson compares individual plans against your current group plan so there is no gap during a job change.",
+    "brochureHeadline": "Get the portable health cover brochures",
+    "brochureValue": "Compare benefits you would keep whatever happens at work.",
+    "options": [
+      "Guardian Individual Health",
+      "Sagicor Cancer Plus",
+      "JN Life AIDE",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan your cover with Joanson",
+    "discussBody": "Whether you are changing jobs or self-employed, Joanson builds cover that stays with you.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like health insurance I own myself.",
+    "reassurance": "Joanson explains how pre-existing conditions are treated before you apply.",
+    "layout": "- Hero photo: a self-employed professional in their own workspace.\n- Three cards."
+  },
+  {
+    "id": "3.4",
+    "type": "health-insurance",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · 46 to 55",
+    "headline": "Medical costs rise with age. Your cover should too.",
+    "subheadline": "Medical cover plus a cash benefit for a serious diagnosis means treatment decisions are made on what you need, not what you can afford.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Cancer and heart disease become more common after 45. Jamaica has the highest incidence of prostate cancer in the world for men over 50, according to Sagicor's Cancer Plus brochure.",
+      "Medical plans have annual limits. Treatment and time off work can exceed them, which is where a cash benefit helps."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Medical expense cover. Benefit schedule on request.",
+        "why": "pays doctors and hospitals.",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Lump sum on first cancer diagnosis: up to J$8M to age 50 and J$7M at 51 to 60. Free screening at the Jamaica Cancer Society.",
+        "why": "cash beyond the medical plan's limits.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "Pays on death or first diagnosis of 30 listed conditions. Ages 20 to 60.",
+        "why": "a broad list of conditions in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson layers medical cover and cash benefits so each covers what the other does not.",
+    "brochureHeadline": "Get the brochures for medical and cash cover",
+    "brochureValue": "See how the two kinds of cover work together.",
+    "options": [
+      "Guardian Individual Health",
+      "Sagicor Cancer Plus",
+      "Sagicor Ultra Lifeline",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your cover with Joanson",
+    "discussBody": "Joanson looks at your current medical plan and shows where a serious diagnosis would leave you paying.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like to review my health cover.",
+    "reassurance": "Cancer Plus is issued without a medical exam, using a short application form.",
+    "layout": "- Hero photo: a man in his 50s with his family.\n- Three cards. Show the Jamaica Cancer Society screening benefit as a highlighted line on the Cancer Plus card."
+  },
+  {
+    "id": "3.5",
+    "type": "health-insurance",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · 56 to 65",
+    "headline": "Retiring soon? Plan for the health cover you'll lose.",
+    "subheadline": "Group health cover usually stops when employment stops. Arranging your own cover before you retire avoids a gap at the age you need cover most.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Many retirees discover their health cover ended with their last payslip. Some group plans offer a conversion option, with a deadline attached.",
+      "The gap is individual medical cover in place before retirement, plus cash benefits while they are still open to you."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Individual medical expense cover. Entry ages to confirm.",
+        "why": "replaces group cover.",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Up to J$7M at 51 to 60 and J$4M at 61 to 64. No medical exam.",
+        "why": "one of the last cash benefits open in this band.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Pays 10% of the sum insured if an accident keeps you in hospital 7 days or more, plus life cover. Ages 18 to 75 (accident benefits to issue age 70).",
+        "why": "cash for an accident hospital stay.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks your group plan's conversion option and its deadline first.",
+    "brochureHeadline": "Get the brochures for life after group cover",
+    "brochureValue": "Compare what you can hold yourself once you retire.",
+    "options": [
+      "Guardian Individual Health",
+      "Sagicor Cancer Plus",
+      "Sagicor Purple Shield",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan the switch with Joanson",
+    "discussBody": "Tell Joanson your planned retirement date. He will map what ends, what you can convert and what to replace.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like to plan my health cover for retirement.",
+    "reassurance": "Joanson tells you clearly if a plan will not accept you at your age, and what the alternatives are.",
+    "layout": "- Hero photo: a professional on their last day at work, colleagues around them.\n- Three cards. Add a three-step timeline: \"Before you retire\", \"Retirement date\", \"After\"."
+  },
+  {
+    "id": "3.6",
+    "type": "health-insurance",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · 66 or older",
+    "headline": "Protect your retirement savings from medical bills.",
+    "subheadline": "Medical costs tend to rise in retirement while income stays fixed. Joanson will check which health plans accept you and what they cover.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Individual health plans set entry age limits, and few documents in Joanson's library cover new applicants over 65. This page does not promise cover. It offers a clear answer on what is available.",
+      "Where medical cover is not available, a guaranteed acceptance plan can still cover final costs, so savings stay with your family."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Entry ages to confirm.",
+        "why": "",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Guaranteed issue to 76, from J$250K to J$5M at 66 to 76.",
+        "why": "final costs covered whatever your health.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Pays 50% of the death benefit early on terminal illness after 2 years in force, with claims paid within 48 hours of complete forms. Open to 75.",
+        "why": "early cash if an illness becomes terminal.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Accepted regardless of health up to 76, up to J$2M from age 65, no premiums after 20 years.",
+        "why": "certain cover for final costs.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks each insurer's age limits for you, so you only apply where you will be considered.",
+    "brochureHeadline": "Get the brochures for plans after 65",
+    "brochureValue": "Joanson sends only plans that accept your age.",
+    "options": [
+      "Guardian Individual Health",
+      "JN Life COMFORT",
+      "Sagicor Purple Shield",
+      "Guardian Instant Coverage Plan",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a straight answer from Joanson",
+    "discussBody": "Share your age and current cover. Joanson tells you what is possible and what it would involve.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like to know what health cover I can get.",
+    "reassurance": "You get a clear answer either way.",
+    "layout": "- Hero photo: a retired couple outdoors.\n- Four cards in a 2 x 2 grid. Do not publish the Guardian Individual Health card until its entry ages are confirmed. Body text at 18px minimum and Call button first on mobile."
+  },
+  {
+    "id": "3.7",
+    "type": "health-insurance",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Health insurance",
+    "title": "Health insurance · Prefer not to say",
+    "headline": "Health cover that limits what illness can cost you.",
+    "subheadline": "Medical expense cover pays the doctor and the hospital. Cash benefits pay you. Most people need some of both.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Medical plans have limits, co-pays and exclusions. A serious illness also means time off work, which no medical plan replaces.",
+      "The gap is usually one of the two: no medical cover at all, or medical cover with no cash behind it."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Individual Health",
+        "carrier": "Guardian Life",
+        "product": "Guardian Individual Health",
+        "risk": "",
+        "text": "Individual medical expense cover.",
+        "why": "",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Total Woman",
+        "carrier": "Sagicor Life",
+        "product": "Total Woman",
+        "risk": "",
+        "text": "Critical illness and life cover for women, with pregnancy benefits under 45. Ages 18 to 65.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Lump sum on first cancer diagnosis. Ages 18 to 64.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "Lump sum on 13 critical illnesses, paid again on recurrence. Ages 18 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Family AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life Family AIDE",
+        "risk": "",
+        "text": "Critical illness cover for you and up to five family members.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson shows which mix of medical and cash cover suits your situation.",
+    "brochureHeadline": "Get the health insurance brochures",
+    "brochureValue": "Pick a plan or ask for a recommendation.",
+    "options": [
+      "Guardian Individual Health",
+      "Sagicor Total Woman",
+      "Sagicor Cancer Plus",
+      "JN Life AIDE",
+      "JN Life Family AIDE",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson who needs cover and what you spend on medical costs now.",
+    "message": "Hi Joanson, I'd like to compare health insurance options.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a family at a clinic reception, calm and everyday.\n- Five cards: one medical card first, labelled \"Pays your medical bills\", then four cash cards labelled \"Pays you\"."
+  },
+  {
+    "id": "4.1",
+    "type": "critical-illness-insurance",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · 18 to 25",
+    "headline": "A serious diagnosis shouldn't become a financial crisis.",
+    "subheadline": "Critical illness cover pays you a lump sum on diagnosis, to spend on treatment, bills or time off. Starting young means the widest choice of plans.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Serious illness is not only a later-life risk. When it strikes young, there is usually no savings cushion and no sick leave long enough to cover recovery.",
+      "The gap is cash in hand the moment a diagnosis is confirmed."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "J$1M, 2M, 4M or 6M on first diagnosis of 13 critical illnesses, and paid again if a covered illness recurs, without reducing your cover. No medical exam. Cover to 80. Ages 18 to 60.",
+        "why": "the claim does not end the plan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Maximum Protector",
+        "carrier": "Sagicor Life",
+        "product": "Maximum Protector",
+        "risk": "",
+        "text": "Non-medical plan combining J$500K to J$4M of critical illness cover with life cover, accident benefits and cash value. Ages 18 to 60.",
+        "why": "several protections in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Lump sum on first cancer diagnosis, up to J$8M to age 50. Full premium refund if no claim by 75 or the 20th anniversary. Ages 18 to 64.",
+        "why": "your premiums come back if you never claim.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "condition lists differ between plans. Joanson shows exactly what each one pays for.",
+    "brochureHeadline": "Get the critical illness brochures",
+    "brochureValue": "Compare covered conditions, waiting periods and payouts.",
+    "options": [
+      "JN Life AIDE",
+      "Sagicor Maximum Protector",
+      "Sagicor Cancer Plus",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Compare the condition lists with Joanson",
+    "discussBody": "Joanson puts the plans side by side so you see which illnesses each one covers.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like to look at critical illness cover.",
+    "reassurance": "All three plans here are issued without a medical exam.",
+    "layout": "- Hero photo: a young worker on the job, active and capable.\n- Three cards. Add a \"Lump sum, paid to you\" explainer icon row: diagnosis, claim, cash."
+  },
+  {
+    "id": "4.2",
+    "type": "critical-illness-insurance",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · 26 to 35",
+    "headline": "Protect your whole family against a serious diagnosis, in one plan.",
+    "subheadline": "Cover for you, your partner and your children, plus benefits built for mothers. If illness strikes anyone in the house, the money is there.",
+    "primaryCTA": "Look at my family's coverage gaps",
+    "problem": [
+      "When a partner or child falls seriously ill, one parent often stops working to care for them. The household loses income just as costs go up.",
+      "The gap is a lump sum for any family member's diagnosis, not only the main earner's."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Life Family AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life Family AIDE",
+        "risk": "",
+        "text": "Critical illness cover for you and up to five family members, including your spouse, children from birth, parents and in-laws. Family members are covered at 50% of your sum insured.",
+        "why": "the whole household in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Total Woman",
+        "carrier": "Sagicor Life",
+        "product": "Total Woman",
+        "risk": "",
+        "text": "Covers 15 critical illnesses, including conditions specific to women, with pregnancy complication and newborn benefits for women under 45. Ages 18 to 65.",
+        "why": "made for mothers and mothers-to-be.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Achiever with Juvenile Critical Illness rider",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever with Juvenile Critical Illness rider",
+        "risk": "",
+        "text": "An education plan for a child aged 1 to 15 with a rider paying a lump sum on illnesses including cancer, cerebral palsy, cystic fibrosis and heart attack.",
+        "why": "education funding and child illness cover together.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "New families are Joanson's focus. He builds one plan around everyone in your household.",
+    "brochureHeadline": "Get the family critical illness brochures",
+    "brochureValue": "See how each family member is covered.",
+    "options": [
+      "JN Life Family AIDE",
+      "Sagicor Total Woman",
+      "Guardian Achiever",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Cover your household with Joanson",
+    "discussBody": "List who lives with you and depends on you. Joanson shows how to cover each person.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like critical illness cover for my family.",
+    "reassurance": "Family AIDE is issued without a medical exam.",
+    "layout": "- Hero photo: parents with a toddler.\n- Three cards. Family AIDE card shows a row of six person icons with \"You + up to 5\"."
+  },
+  {
+    "id": "4.3",
+    "type": "critical-illness-insurance",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · 36 to 45",
+    "headline": "If illness stops your income, your mortgage won't stop.",
+    "subheadline": "A critical illness lump sum keeps the household running while you focus on recovery. Some plans pay again if the illness returns.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Treatment for cancer or a heart condition can mean months away from work. Sick leave runs out and the mortgage, school fees and bills continue.",
+      "The gap is enough cash to replace income for the length of a typical recovery."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "J$1M to J$6M on first diagnosis and again on recurrence, without reducing cover. Includes a 2-month premium waiver if you become unemployed and up to J$15K for ambulance costs. Ages 18 to 60.",
+        "why": "protection that survives a claim.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "Pays on death or first diagnosis of 30 listed conditions, from Alzheimer's to stroke. Ages 20 to 60.",
+        "why": "one of the broadest condition lists.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Life Evolution with New Life Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Life Evolution with New Life Plus",
+        "risk": "",
+        "text": "Life cover and savings, with a critical illness rider of J$500K to J$6M for ages 16 to 55.",
+        "why": "life, illness and savings in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson sizes the lump sum to your monthly costs and the length of treatment.",
+    "brochureHeadline": "Get the income protection brochures",
+    "brochureValue": "Compare recurrence cover, condition lists and extra benefits.",
+    "options": [
+      "JN Life AIDE",
+      "Sagicor Ultra Lifeline",
+      "Guardian Life Evolution",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Work out your lump sum with Joanson",
+    "discussBody": "Share your monthly household costs. Joanson shows how many months each sum insured would cover.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like to look at critical illness cover.",
+    "reassurance": "Joanson explains each plan's waiting period before you apply.",
+    "layout": "- Hero photo: a parent at home with their teenagers.\n- Three cards. Add a small calculator line under the cards: \"Monthly costs x months of recovery = cover needed\"."
+  },
+  {
+    "id": "4.4",
+    "type": "critical-illness-insurance",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · 46 to 55",
+    "headline": "Put critical illness cover in place while the best plans are still open.",
+    "subheadline": "Several plans stop accepting new applicants at 60. Cover arranged now pays a lump sum on diagnosis, and some plans need no medical exam.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Jamaica has the highest incidence of prostate cancer in the world for men over 50, according to Sagicor's Cancer Plus brochure. The same brochure notes breast cancer is being diagnosed in younger women too.",
+      "The gap widens after 50: maximum cover falls and plans start to close."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Up to J$8M to age 50 and J$7M at 51 to 60. No medical exam. Free screening at the Jamaica Cancer Society. Full premium refund if no claim by 75 or the 20th anniversary.",
+        "why": "targeted cover for the most common serious diagnosis.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "J$1M to J$6M, paid on first diagnosis and on recurrence. No medical exam. Open to 60.",
+        "why": "13 conditions with recurrence cover.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "30 listed conditions. Open to 60.",
+        "why": "the broadest list while it remains open.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks the cap at your exact age so you get the most cover available.",
+    "brochureHeadline": "Get the brochures before the age limits apply",
+    "brochureValue": "Each brochure shows the maximum cover at your age.",
+    "options": [
+      "Sagicor Cancer Plus",
+      "JN Life AIDE",
+      "Sagicor Ultra Lifeline",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Check your limits with Joanson",
+    "discussBody": "Joanson tells you which plans accept you and the most each will pay at your age.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like to look at critical illness cover.",
+    "reassurance": "Two of the three plans are issued without a medical exam.",
+    "layout": "- Hero photo: a man in his 50s with his partner.\n- Three cards, Cancer Plus first. A highlighted line with the screening benefit."
+  },
+  {
+    "id": "4.5",
+    "type": "critical-illness-insurance",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · 56 to 65",
+    "headline": "The last window for critical illness cover is open.",
+    "subheadline": "Most critical illness plans close to new applicants between 60 and 65. If you are in this band, the plans below are still available.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "In Joanson's brochure library, no critical illness plan accepts new applicants past 65. After that, cover for serious illness has to come from savings.",
+      "The gap is cover arranged before your birthday moves you out of each plan's limit."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "Open to 60. J$1M to J$6M, no medical exam, cover to 80.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Maximum Protector",
+        "carrier": "Sagicor Life",
+        "product": "Maximum Protector",
+        "risk": "",
+        "text": "Open to 60. J$500K to J$4M of critical illness cover with life and accident benefits, no medical exam.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Open to 64. Up to J$7M at 51 to 60 and J$4M at 61 to 64. No medical exam.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Total Woman",
+        "carrier": "Sagicor Life",
+        "product": "Total Woman",
+        "risk": "",
+        "text": "Open to women up to 65. Critical illness cover expires at 80.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks which of the four you can still enter and helps you apply before a limit passes.",
+    "brochureHeadline": "Get the brochures for plans still open to you",
+    "brochureValue": "Each plan's age limit is shown on its card.",
+    "options": [
+      "JN Life AIDE",
+      "Sagicor Maximum Protector",
+      "Sagicor Cancer Plus",
+      "Sagicor Total Woman",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Find your window with Joanson",
+    "discussBody": "Joanson checks your exact age against each plan's limit.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like to know which critical illness plans I can still get.",
+    "reassurance": "Three of the four plans are issued without a medical exam.",
+    "layout": "- Hero photo: a couple in their early 60s.\n- Four cards in a 2 x 2 grid, each with a prominent \"Open to age X\" tag."
+  },
+  {
+    "id": "4.6",
+    "type": "critical-illness-insurance",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · 66 or older",
+    "headline": "Serious illness cover after 65: here are your real options.",
+    "subheadline": "Standalone critical illness plans close before 66. Some life plans still pay part of the benefit early on a terminal illness, and Joanson can review what you already hold.",
+    "primaryCTA": "Review my options",
+    "problem": [
+      "None of the critical illness brochures in Joanson's library accept new applicants at 66 or older. This page says so plainly rather than sell a plan that does not exist.",
+      "What remains: life plans with terminal illness benefits, and a review of any critical illness cover you bought earlier that may still be in force to 80."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Guaranteed issue to 76. Pays 50% of the benefit on terminal illness once the plan has run 2 years.",
+        "why": "early cash with guaranteed acceptance.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Open to 75. Pays 50% of the death benefit on terminal illness after 2 years in force.",
+        "why": "early cash plus fast claims.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Accepted regardless of health to 76.",
+        "why": "final costs covered whatever your medical history.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson reviews your existing policies first. Plans such as JN Life AIDE and Total Woman keep cover in force to 80 if bought earlier.",
+    "brochureHeadline": "Get the brochures for plans open after 65",
+    "brochureValue": "See how each plan pays on terminal illness.",
+    "options": [
+      "JN Life COMFORT",
+      "Sagicor Purple Shield",
+      "Guardian Instant Coverage Plan",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Have Joanson review what you already have",
+    "discussBody": "Send Joanson your existing policy schedules. He will confirm what is still in force and what is left to arrange.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like to review my illness cover.",
+    "reassurance": "You get a clear answer, including when the answer is that you are already well covered.",
+    "layout": "- Hero photo: a retired couple reading together.\n- Three cards. Body text at 18px minimum and Call button first on mobile. Link to page 1.6."
+  },
+  {
+    "id": "4.7",
+    "type": "critical-illness-insurance",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Critical illness insurance",
+    "title": "Critical illness insurance · Prefer not to say",
+    "headline": "A lump sum on diagnosis, to spend however you need.",
+    "subheadline": "Critical illness cover pays you directly when a covered illness is diagnosed. Each plan has its own conditions and its own age window.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Plans differ on which illnesses they cover, whether they pay again on recurrence, and the age at which they stop accepting applicants. Choosing on price alone can leave the condition you need covered off the list."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "",
+        "text": "13 conditions, pays on recurrence. Ages 18 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Family AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life Family AIDE",
+        "risk": "",
+        "text": "You plus up to 5 family members. Ages 18 to 60, children from birth.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Cancer Plus",
+        "carrier": "Sagicor Life",
+        "product": "Cancer Plus",
+        "risk": "",
+        "text": "Cancer only, premium refund if no claim. Ages 18 to 64.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "30 conditions. Ages 20 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Total Woman",
+        "carrier": "Sagicor Life",
+        "product": "Total Woman",
+        "risk": "",
+        "text": "Built for women, pregnancy benefits under 45. Ages 18 to 65.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Maximum Protector",
+        "carrier": "Sagicor Life",
+        "product": "Maximum Protector",
+        "risk": "",
+        "text": "Critical illness plus life and accident cover. Ages 18 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson filters these six plans down to the ones that match your age and concerns.",
+    "brochureHeadline": "Get the critical illness brochures",
+    "brochureValue": "Pick one or ask for a recommendation.",
+    "options": [
+      "all six plans above",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson what worries you most. He shows which plans cover it.",
+    "message": "Hi Joanson, I'd like to compare critical illness cover.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a family walking together.\n- Six cards in a 3 x 2 grid, each tagged with its age window. Link the site's Critical Illness Costs calculator."
+  },
+  {
+    "id": "5.1",
+    "type": "personal-accident",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · 18 to 25",
+    "headline": "An accident can stop your pay. This keeps it coming.",
+    "subheadline": "Personal accident cover pays weekly income while you recover, plus lump sums for serious injury. It is sold in units, so you choose the level that fits your budget.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Road accidents and workplace injuries are a daily risk for anyone on the road or on site. Young workers often have the least sick leave and the least savings.",
+      "The gap is income while you cannot work, and cash for a permanent injury."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Total Protector",
+        "carrier": "Sagicor Life",
+        "product": "Total Protector",
+        "risk": "",
+        "text": "Accidental death, dismemberment, permanent total disability, accident medical reimbursement, in-hospital surgical expense and accident and sickness disability income. Ages 18 to 50, renewable to 55.",
+        "why": "income cover for sickness as well as accidents.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Accident Protector",
+        "carrier": "Sagicor Life",
+        "product": "Accident Protector",
+        "risk": "",
+        "text": "Accidental death, dismemberment, accident in-hospital income and accident disability income. Ages 18 to 50.",
+        "why": "a leaner accident-only option.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "Non-medical plan from J$1M with accidental disablement benefits, total and permanent disability, 10% of the accident sum assured after 7 days in hospital and 25% extra if injured while wearing a seatbelt, helmet or flying as a paying passenger. Ages 18 to 70.",
+        "why": "a reward for riding and driving safely.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "your job affects your cover and price. Joanson matches your occupation to the right plan class.",
+    "brochureHeadline": "Get the accident cover brochures",
+    "brochureValue": "See the benefit schedule for each injury and the weekly income amounts.",
+    "options": [
+      "Sagicor Total Protector",
+      "Sagicor Accident Protector",
+      "Guardian Angel",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Match cover to your job with Joanson",
+    "discussBody": "Tell Joanson what you do for work and how you get there. He shows which plan and occupation class apply.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like personal accident cover.",
+    "reassurance": "Guardian Angel is issued without a medical exam.",
+    "layout": "- Hero photo: a young motorcyclist in a helmet, or a technician on site.\n- Three cards. Add an icon strip: weekly income, hospital stay, permanent injury."
+  },
+  {
+    "id": "5.2",
+    "type": "personal-accident",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · 26 to 35",
+    "headline": "Cover the whole family against accidents, on one plan.",
+    "subheadline": "You, your partner and your children, covered for accidental injury, hospital costs and lost income. Single parents have a plan built for them too.",
+    "primaryCTA": "Look at my family's coverage gaps",
+    "problem": [
+      "Children get hurt, and parents lose work days caring for them. If the main earner is injured, the household loses income at once.",
+      "The gap is one plan that pays for injuries to any family member and replaces income when the earner cannot work."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Family Protector",
+        "carrier": "Sagicor Life",
+        "product": "Family Protector",
+        "risk": "",
+        "text": "Covers you, your spouse and each dependent child for accidental death, dismemberment, permanent disability, accident medical costs, ambulance and disability income. Ages 20 to 50. Children 1 to 18, or to 23 in full-time study.",
+        "why": "the household on one policy.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Single Parent Protector",
+        "carrier": "Sagicor Life",
+        "product": "Single Parent Protector",
+        "risk": "",
+        "text": "The same benefits for you and each dependent child, without spouse cover. Ages 20 to 50.",
+        "why": "built for single-parent homes.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "Non-medical, J$1M to J$14M, with accidental disablement, in-hospital and terminal illness benefits. Ages 18 to 70.",
+        "why": "larger lump sums for the main earner.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "new parents are Joanson's focus. He combines family accident cover with a larger plan on the main earner.",
+    "brochureHeadline": "Get the family accident brochures",
+    "brochureValue": "See what each family member is covered for.",
+    "options": [
+      "Sagicor Family Protector",
+      "Sagicor Single Parent Protector",
+      "Guardian Angel",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Set up family cover with Joanson",
+    "discussBody": "Tell Joanson who is in your household. He shows the benefits each person would receive.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like accident cover for my family.",
+    "reassurance": "Students stay covered to 23 while in full-time study.",
+    "layout": "- Hero photo: a parent teaching a child to ride a bicycle.\n- Three cards. Family Protector card shows how claims split: spouse 50%, child 10% of most benefits, ambulance 100%."
+  },
+  {
+    "id": "5.3",
+    "type": "personal-accident",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · 36 to 45",
+    "headline": "If an accident keeps you off work, your bills still arrive.",
+    "subheadline": "Weekly income while you recover, lump sums for serious injury and cover for your family. Add it on its own or alongside your life plan.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Most life plans pay on death. An accident that leaves you alive but unable to work can be harder on a family's finances.",
+      "The gap is income and lump sums for injury, not only death."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Family Protector",
+        "carrier": "Sagicor Life",
+        "product": "Family Protector",
+        "risk": "",
+        "text": "You, your spouse and children covered for accident and sickness disability income, medical costs and permanent injury. Ages 20 to 50.",
+        "why": "family-wide accident cover.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "J$1M to J$14M with accidental disablement up to age 65 or the 5th policy anniversary, total and permanent disability and in-hospital benefits. Ages 18 to 70.",
+        "why": "larger cover on the main earner.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Accidental death and dismemberment rider (Sagicor Super Term or JN Life Term Series)",
+        "carrier": "",
+        "product": "Accidental death and dismemberment rider (Sagicor Super Term or JN Life Term Series)",
+        "risk": "",
+        "text": "Adds accident benefits to a term plan. JN Life's rider is available to 60.",
+        "why": "one premium for term and accident cover.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks what your existing plans already cover so you do not pay twice.",
+    "brochureHeadline": "Get the accident protection brochures",
+    "brochureValue": "Compare stand-alone plans with riders on your existing cover.",
+    "options": [
+      "Sagicor Family Protector",
+      "Guardian Angel",
+      "Accident rider on a term plan",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your accident cover with Joanson",
+    "discussBody": "Send your current policy schedules. Joanson shows where an injury would leave you without income.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like to look at personal accident cover.",
+    "reassurance": "Adding a rider can be simpler than a new policy. Joanson explains both.",
+    "layout": "- Hero photo: a parent driving with children in the back seat, seatbelts on.\n- Three cards."
+  },
+  {
+    "id": "5.4",
+    "type": "personal-accident",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · 46 to 55",
+    "headline": "Accident cover with weekly income closes to new applicants at 50.",
+    "subheadline": "Sagicor's protectors accept new applicants to 50 and renew to 55. Plans with accident benefits stay open to 70. Here is what fits your age.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Recovery from an injury takes longer with age, so lost income lasts longer too.",
+      "If you are 46 to 50, you can still enter Sagicor's protectors. From 51, the choice moves to plans with accident benefits attached."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Total, Accident or Family Protector",
+        "carrier": "Sagicor Life",
+        "product": "Total, Accident or Family Protector",
+        "risk": "",
+        "text": "Weekly income and injury benefits. Entry to 50, renewable to 55.",
+        "why": "weekly income while you recover.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "J$1M to J$14M, non-medical, with accidental disablement, in-hospital and total and permanent disability benefits. Entry to 70.",
+        "why": "open past 50.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Life cover with accident benefits: up to 125% of the sum insured on accidental death, dismemberment and permanent disability payments, and 10% after 7 days in hospital from an accident. Entry to 75 (accident benefits to issue age 70).",
+        "why": "accident and life cover in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson tells you which plans you can still enter on your current birthday.",
+    "brochureHeadline": "Get the accident brochures open at your age",
+    "brochureValue": "Each card shows its entry age.",
+    "options": [
+      "Sagicor Protectors",
+      "Guardian Angel",
+      "Sagicor Purple Shield",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Check your options with Joanson",
+    "discussBody": "Share your age and job. Joanson tells you which plans you can still enter.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like personal accident cover.",
+    "reassurance": "Guardian Angel is issued without a medical exam.",
+    "layout": "- Hero photo: a man in his 50s jogging or cycling.\n- Three cards, each with an \"Open to age X\" tag."
+  },
+  {
+    "id": "5.5",
+    "type": "personal-accident",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · 56 to 65",
+    "headline": "Accident cover is still open to you up to 70.",
+    "subheadline": "A fall or a road accident can bring hospital costs and a long recovery. These plans pay cash for injury and hospital stays.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Injuries in this age band often mean longer hospital stays. Many people lose accident cover when they leave an employer plan."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "Non-medical, entry to 70. Accidental disablement benefits, total and permanent disability, 10% in-hospital benefit after 7 days, 25% extra for injuries while belted, helmeted or on a scheduled flight.",
+        "why": "the broadest accident cover open at your age.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Accident benefits for issue ages up to 70: dismemberment, permanent disability, 10% after 7 days in hospital, up to 125% on accidental death.",
+        "why": "life and accident cover together.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Accepted regardless of health up to 76. Full sum assured on accidental death from day one.",
+        "why": "accidental death cover with certain acceptance.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson compares the injury schedules so you know what each plan pays.",
+    "brochureHeadline": "Get the accident brochures for your age",
+    "brochureValue": "Compare the injury schedules side by side.",
+    "options": [
+      "Guardian Angel",
+      "Sagicor Purple Shield",
+      "Guardian Instant Coverage Plan",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Walk through the benefits with Joanson",
+    "discussBody": "Joanson explains what each plan pays for hospital stays and permanent injury.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like personal accident cover.",
+    "reassurance": "Guardian Angel is issued without a medical exam.",
+    "layout": "- Hero photo: a couple walking on the beach.\n- Three cards."
+  },
+  {
+    "id": "5.6",
+    "type": "personal-accident",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · 66 or older",
+    "headline": "Accident cover after 65, while you stay active.",
+    "subheadline": "Guardian Angel accepts new applicants up to 70, with no medical exam. After 70, a guaranteed acceptance plan still pays in full on accidental death from day one.",
+    "primaryCTA": "See what I qualify for",
+    "problem": [
+      "Accident benefits on most plans stop for new applicants at 70. Between 66 and 70 there is still a choice. After 70, cover focuses on accidental death."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "Entry to 70. Non-medical. Accidental disablement, hospital and terminal illness benefits.",
+        "why": "full accident benefits while the window is open.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Entry to 75. Accident benefits apply only where the issue age is 70 or under.",
+        "why": "life cover with accident benefits to 70.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Entry to 76, regardless of health. Full sum assured on accidental death from day one.",
+        "why": "certain cover after 70.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks your exact age, since the right plan changes at 70.",
+    "brochureHeadline": "Get the brochures for plans open after 65",
+    "brochureValue": "Each card shows its age limit.",
+    "options": [
+      "Guardian Angel",
+      "Sagicor Purple Shield",
+      "Guardian Instant Coverage Plan",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a straight answer from Joanson",
+    "discussBody": "Share your age. Joanson tells you which plans you can enter and what each pays.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like accident cover.",
+    "reassurance": "Guardian Angel is non-medical, and the Instant Coverage Plan accepts you regardless of health.",
+    "layout": "- Hero photo: a retiree gardening or walking.\n- Three cards. Body text at 18px minimum and Call button first on mobile."
+  },
+  {
+    "id": "5.7",
+    "type": "personal-accident",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Personal accident",
+    "title": "Personal accident · Prefer not to say",
+    "headline": "Income and lump sums when an accident stops you.",
+    "subheadline": "Personal accident cover pays for injury, hospital stays and time off work. The right plan depends on your job, your family and your age.",
+    "primaryCTA": "Look at my coverage gaps",
+    "problem": [
+      "Life cover pays on death. Health cover pays the hospital. Neither replaces your income while you recover from an injury."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Total Protector / Accident Protector",
+        "carrier": "Sagicor Life",
+        "product": "Total Protector / Accident Protector",
+        "risk": "",
+        "text": "Income and injury benefits. Ages 18 to 50, renewable to 55.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Family Protector / Single Parent Protector",
+        "carrier": "Sagicor Life",
+        "product": "Family Protector / Single Parent Protector",
+        "risk": "",
+        "text": "Cover for your household. Ages 20 to 50.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "Non-medical accident and disability plan. Ages 18 to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Life cover with accident benefits. Ages 18 to 75 (accident benefits to 70).",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson matches cover to your job, your family and your age.",
+    "brochureHeadline": "Get the personal accident brochures",
+    "brochureValue": "Pick one or ask for a recommendation.",
+    "options": [
+      "Sagicor Protectors",
+      "Guardian Angel",
+      "Sagicor Purple Shield",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson what you do and who depends on you.",
+    "message": "Hi Joanson, I'd like to compare personal accident cover.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a commuter on a motorbike in Kingston traffic, helmet on.\n- Four cards in a 2 x 2 grid with age tags."
+  },
+  {
+    "id": "6.1",
+    "type": "retirement-planning",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · 18 to 25",
+    "headline": "Your longest runway for retirement starts with your first salary.",
+    "subheadline": "Small, regular contributions started at 18 to 25 have the most years to grow. Pension contributions can also reduce the tax you pay.",
+    "primaryCTA": "Look at my retirement gap",
+    "problem": [
+      "NIS alone will not replace a working income. Many young Jamaicans work on contract or for small firms with no pension at all.",
+      "The gap is a personal pension started early, plus savings you can reach before retirement."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JN Individual Retirement Scheme (JNRS)",
+        "carrier": "JN Life",
+        "product": "JN Individual Retirement Scheme (JNRS)",
+        "risk": "",
+        "text": "An FSC-approved personal pension for residents 18 to 63 who are not in another approved scheme. Contribute 5% to 20% of gross pay; contributions are tax deductible and growth is tax-deferred. Normal retirement at 65.",
+        "why": "built for people without a workplace pension.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Equity-linked savings with life cover, premiums invested in Sagicor's funds. At the 10th anniversary you can surrender without penalty or continue.",
+        "why": "savings you can reach before retirement.",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "Life cover with an investment premium. Ages 18 to 75.",
+        "why": "the lowest monthly starting point.",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "why": "Joanson shows how a pension and flexible savings work together, so you are not locking away money you may need.",
+    "brochureHeadline": "Get the retirement starter brochures",
+    "brochureValue": "See contribution limits, tax treatment and access rules.",
+    "options": [
+      "JN Individual Retirement Scheme",
+      "Sagicor Sagi-Gold Accumulator",
+      "Guardian Lifesaver",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Map your retirement plan with Joanson",
+    "discussBody": "Tell Joanson what you earn and what you can set aside. He shows how it could build by 65.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like to start planning for retirement.",
+    "reassurance": "Projections are illustrations, not guarantees. Joanson explains the difference.",
+    "layout": "- Hero photo: a young professional at a desk.\n- Three cards. Link the site's Retirement Savings calculator under the cards."
+  },
+  {
+    "id": "6.2",
+    "type": "retirement-planning",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · 26 to 35",
+    "headline": "Build a pension of your own, even without a company plan.",
+    "subheadline": "If your employer offers no pension, or you work for yourself, a personal retirement scheme gives you the same tax advantages.",
+    "primaryCTA": "Look at my retirement gap",
+    "problem": [
+      "At this age, a mortgage and children compete with retirement for every dollar. Retirement often gets pushed back.",
+      "The gap is a pension habit started while compounding still has 30 years or more to work."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Contribute 5% to 20% of gross pay, tax deductible, by salary deduction, online or automatic transfer. Your employer may also contribute.",
+        "why": "tax savings while you build.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagicor Lifestyle",
+        "carrier": "Sagicor Life",
+        "product": "Sagicor Lifestyle",
+        "risk": "",
+        "text": "Sagicor's retirement plan, brochure available on the site.",
+        "why": "a second insurer to compare.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Retirement Scheme",
+        "carrier": "Guardian Life",
+        "product": "Guardian Retirement Scheme",
+        "risk": "",
+        "text": "Guardian's retirement scheme. Plan details on request.",
+        "why": "a third option to compare on fees and funds.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson balances retirement against your mortgage and children's costs so nothing is starved.",
+    "brochureHeadline": "Get the personal pension brochures",
+    "brochureValue": "Compare contribution rules, funds and fees.",
+    "options": [
+      "JN Individual Retirement Scheme",
+      "Sagicor Lifestyle",
+      "Guardian Retirement Scheme",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Balance your goals with Joanson",
+    "discussBody": "Joanson lays out retirement, education and protection in one budget so you can see the trade-offs.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like a personal pension.",
+    "reassurance": "Pension funds cannot be withdrawn before retirement. Joanson explains this before you join.",
+    "layout": "- Hero photo: a self-employed couple in their own business.\n- Three cards."
+  },
+  {
+    "id": "6.3",
+    "type": "retirement-planning",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · 36 to 45",
+    "headline": "It's not too late to catch up on retirement.",
+    "subheadline": "With 20 or more working years left, higher contributions and the right mix of plans can still close the gap.",
+    "primaryCTA": "Look at my retirement gap",
+    "problem": [
+      "Many people reach 40 with little set aside, because children and housing came first. The longer it waits, the larger each contribution has to be.",
+      "The gap is the difference between what you have and what you will need, divided by the years left."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Contributions up to 20% of gross pay, tax deductible. Open to 63.",
+        "why": "the highest tax-advantaged contribution rate.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Equity-linked savings with life cover and optional indexation so contributions keep pace with inflation.",
+        "why": "savings you can reach as well as long-term growth.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue universal life built for goals including retirement. Basic premium J$5,000 a month plus at least J$1,000 invested.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "why": "Joanson works out the monthly amount needed to close your gap by 65.",
+    "brochureHeadline": "Get the catch-up retirement brochures",
+    "brochureValue": "Compare tax treatment and access to your money.",
+    "options": [
+      "JN Individual Retirement Scheme",
+      "Sagicor Sagi-Gold Accumulator",
+      "Guardian Investor Plus",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Find your monthly number with Joanson",
+    "discussBody": "Joanson calculates what you need to set aside each month to retire on your terms.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like to catch up on retirement savings.",
+    "reassurance": "Investment values can rise or fall. Joanson explains the risk in each fund.",
+    "layout": "- Hero photo: a couple in their 40s planning at the kitchen table.\n- Three cards. Link the Retirement Savings calculator."
+  },
+  {
+    "id": "6.4",
+    "type": "retirement-planning",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · 46 to 55",
+    "headline": "Make your peak earning years count for retirement.",
+    "subheadline": "Your income is likely at its highest and your children's costs are ending. This is the stretch where retirement savings can grow fastest.",
+    "primaryCTA": "Look at my retirement gap",
+    "problem": [
+      "Lifestyle often rises with income, and the extra money never reaches savings. Market swings also matter more as retirement gets closer.",
+      "The gap is redirecting freed-up income into retirement, with part of it in guaranteed-rate products."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Up to 20% of gross pay, tax deductible. Open to 63. Lump sum at retirement within legal limits.",
+        "why": "tax relief at your highest income.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagicor Lifestyle",
+        "carrier": "Sagicor Life",
+        "product": "Sagicor Lifestyle",
+        "risk": "",
+        "text": "Sagicor's retirement plan, brochure on the site.",
+        "why": "compare funds and fees.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Lump sum deposit from J$50,000, rate guaranteed for each 3-month period. Tax-exempt up to J$1M a year and J$5M over 5 years when held 5 years.",
+        "why": "a guaranteed-rate portion as retirement gets closer.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson balances growth and guaranteed products to suit your years to retirement.",
+    "brochureHeadline": "Get the pre-retirement brochures",
+    "brochureValue": "Compare growth and guaranteed-rate options.",
+    "options": [
+      "JN Individual Retirement Scheme",
+      "Sagicor Lifestyle",
+      "Sagicor Guaranteed Investor",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan the final stretch with Joanson",
+    "discussBody": "Joanson reviews what you have saved and builds a plan for the years left.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like to review my retirement plan.",
+    "reassurance": "Tax rules change, so current limits are checked before you decide.",
+    "layout": "- Hero photo: a couple in their 50s on a weekend outing.\n- Three cards."
+  },
+  {
+    "id": "6.5",
+    "type": "retirement-planning",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · 56 to 65",
+    "headline": "Turn your savings into an income you can count on.",
+    "subheadline": "As retirement approaches, the questions change: how much lump sum to take, how to buy an income and how to keep the rest earning safely.",
+    "primaryCTA": "Plan my retirement income",
+    "problem": [
+      "At retirement, pension funds are normally used to buy an annuity, with part taken as a tax-free lump sum within legal limits. Decisions made at this point are hard to undo.",
+      "The gap is a plan for the lump sum and the income before the retirement date arrives."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Open to new members up to 63. At retirement the fund buys an annuity, and part can be taken as a tax-free lump sum.",
+        "why": "a few more years of tax-deductible saving.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Lump sum deposit, rate guaranteed for each 3-month period, up to 75% of interest paid out at each review date.",
+        "why": "a place for the lump sum that pays interest.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue up to 75. Can be used to fund final expenses.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson sets out the choices at retirement side by side before you have to make them.",
+    "brochureHeadline": "Get the retirement income brochures",
+    "brochureValue": "Compare how each plan pays income and lump sums.",
+    "options": [
+      "JN Individual Retirement Scheme",
+      "Sagicor Guaranteed Investor",
+      "Guardian Investor Plus",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan your retirement income with Joanson",
+    "discussBody": "Bring your pension statements. Joanson shows your options for lump sum and income.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like to plan my retirement income.",
+    "reassurance": "Joanson explains each option before any decision is final.",
+    "layout": "- Hero photo: a couple in their 60s at home, relaxed.\n- Three cards. Add a two-step graphic: \"Lump sum\" and \"Monthly income\"."
+  },
+  {
+    "id": "6.6",
+    "type": "retirement-planning",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · 66 or older",
+    "headline": "Keep your savings earning through retirement.",
+    "subheadline": "Retirement can last 20 years or more. Guaranteed-rate deposits and flexible plans help your money last as long as you need it.",
+    "primaryCTA": "Review my retirement savings",
+    "problem": [
+      "Money left in a savings account loses value to inflation. Money placed in volatile funds can fall when you need it.",
+      "The gap is a steady return on savings, plus funds set aside for final expenses."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "From J$50,000. Rate guaranteed for each 3-month period, up to 75% of interest paid out at each review date.",
+        "why": "predictable interest.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue up to 75, with funds for retirement income or final expenses.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Insurance protection for ages 61 to 75 with savings in Sagicor's funds.",
+        "why": "life cover with a fund attached.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson reviews your income needs and how long your savings must last.",
+    "brochureHeadline": "Get the brochures for retirees",
+    "brochureValue": "Compare guaranteed and flexible options.",
+    "options": [
+      "Sagicor Guaranteed Investor",
+      "Guardian Investor Plus",
+      "Sagicor Sagi-Gold Accumulator",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your savings with Joanson",
+    "discussBody": "Share what you have and what you spend each month. Joanson shows how to make it last.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like to review my retirement savings.",
+    "reassurance": "Family members are welcome to join the review.",
+    "layout": "- Hero photo: a retired couple on their veranda.\n- Three cards. Body text at 18px minimum and Call button first on mobile."
+  },
+  {
+    "id": "6.7",
+    "type": "retirement-planning",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Retirement planning",
+    "title": "Retirement planning · Prefer not to say",
+    "headline": "A retirement plan built around the life you want.",
+    "subheadline": "Whether you are starting out or nearly there, the right mix of pension, savings and guaranteed-rate products gets you to retirement on your terms.",
+    "primaryCTA": "Look at my retirement gap",
+    "problem": [
+      "NIS and a company pension, if you have one, rarely replace a full working income. The earlier the gap is measured, the smaller each step to close it."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Personal pension, tax deductible contributions. Ages 18 to 63.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagicor Lifestyle",
+        "carrier": "Sagicor Life",
+        "product": "Sagicor Lifestyle",
+        "risk": "",
+        "text": "Sagicor's retirement plan.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Retirement Scheme",
+        "carrier": "Guardian Life",
+        "product": "Guardian Retirement Scheme",
+        "risk": "",
+        "text": "Guardian's retirement scheme.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Equity-linked savings with life cover.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Guaranteed-rate lump sum deposit from J$50,000.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson measures your gap and recommends the mix that fits.",
+    "brochureHeadline": "Get the retirement brochures",
+    "brochureValue": "Pick one or ask for a recommendation.",
+    "options": [
+      "all five plans above",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson when you want to retire and what you have saved.",
+    "message": "Hi Joanson, I'd like to plan for retirement.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a sunrise over the Blue Mountains, or a couple on a porch.\n- Five cards: three pension cards in the first row, two savings cards in the second."
+  },
+  {
+    "id": "7.1",
+    "type": "investments",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Investments",
+    "title": "Investments · 18 to 25",
+    "headline": "Start investing with what you can spare each month.",
+    "subheadline": "Regular contributions into professionally managed funds, with life cover built in. Time is the biggest advantage you have at 18 to 25.",
+    "primaryCTA": "Look at my savings plan",
+    "problem": [
+      "Most young adults keep savings in a bank account that barely keeps up with inflation. Investing feels complicated, so it gets postponed.",
+      "The gap is a simple monthly habit into funds that are built for long-term growth."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Investor",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor",
+        "risk": "",
+        "text": "A 15-year endowment linked to Guardian's Blue Chip Fund, with up to 85% of the basic premium invested from the third year. Ages 0 to 65.",
+        "why": "a set 15-year goal.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Monthly contributions into a choice of Sagicor funds, including balanced, equity, money market and international equity. No surrender penalty from the 10th anniversary.",
+        "why": "choose your own fund mix.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "Life cover plus an investment premium.",
+        "why": "the lowest monthly starting point.",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ],
+    "why": "Joanson explains each fund's risk in plain terms before you choose.",
+    "brochureHeadline": "Get the starter investment brochures",
+    "brochureValue": "See the funds, charges and how to access your money.",
+    "options": [
+      "Guardian Investor",
+      "Sagicor Sagi-Gold Accumulator",
+      "Guardian Lifesaver",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Start your first plan with Joanson",
+    "discussBody": "Tell Joanson what you want to save for. He shows which plan and fund mix suits the goal.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'd like to start investing.",
+    "reassurance": "Joanson explains surrender charges before you start, so there are no surprises.",
+    "layout": "- Hero photo: a young adult checking a phone in a café.\n- Three cards. Link the site's Savings and Investment Growth calculator."
+  },
+  {
+    "id": "7.2",
+    "type": "investments",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Investments",
+    "title": "Investments · 26 to 35",
+    "headline": "Save for the home and the school fees, with a plan for each.",
+    "subheadline": "A deposit on a house and your child's education are two of the biggest costs you will face. Goal-based plans keep each one on track.",
+    "primaryCTA": "Look at my savings goals",
+    "problem": [
+      "When everything sits in one account, the home fund gets spent on emergencies and the education fund never starts.",
+      "The gap is separate plans for separate goals, with protection so each goal survives if you do not."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue universal life designed for goals such as a home deposit or education. No mortality charges taken from the funds and no policy fee.",
+        "why": "built for a named goal.",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "",
+        "text": "An education endowment for a child aged 1 to 15. Pays a lump sum at 18 (twice the sum insured if the child joined at 1 to 10), and the life cover rises five times at 18.",
+        "why": "tertiary fees funded.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Vest",
+        "carrier": "JN Life",
+        "product": "JN Life Vest",
+        "risk": "",
+        "text": "Term life cover of J$5M or more for 10 to 30 years, with an option to add investment. Ages 18 to 65.",
+        "why": "large cover and savings in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "engaged couples and new parents are Joanson's focus. He sets up one plan per goal.",
+    "brochureHeadline": "Get the goal-based savings brochures",
+    "brochureValue": "See how each plan works toward a home or school fees.",
+    "options": [
+      "Guardian Investor Plus",
+      "Guardian Achiever",
+      "JN Life Vest",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan your goals with Joanson",
+    "discussBody": "Tell Joanson the goal and the target year. He works out the monthly amount.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like to save for a home and my child's education.",
+    "reassurance": "You can start with one goal and add the other later.",
+    "layout": "- Hero photo: a young family outside a new home.\n- Three cards. Link the Education Savings calculator."
+  },
+  {
+    "id": "7.3",
+    "type": "investments",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Investments",
+    "title": "Investments · 36 to 45",
+    "headline": "Build wealth beside the mortgage, not after it.",
+    "subheadline": "Combine growth funds with guaranteed-rate deposits, so part of your money grows and part stays steady.",
+    "primaryCTA": "Look at my investment mix",
+    "problem": [
+      "Many people at this stage wait until the mortgage is paid before investing. That can mean losing 15 or 20 years of growth.",
+      "The gap is a balanced mix that grows while keeping some money accessible and steady."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Choice of Sagicor funds with optional indexation so contributions keep pace with inflation.",
+        "why": "long-term growth you can adjust.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor",
+        "risk": "",
+        "text": "A 15-year endowment linked to the Blue Chip Fund. Open to 65.",
+        "why": "a defined horizon.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Lump sum deposit from J$50,000, rate guaranteed for each 3-month period.",
+        "why": "the steady part of the mix.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson sets the balance between growth and guaranteed products to your comfort with risk.",
+    "brochureHeadline": "Get the wealth-building brochures",
+    "brochureValue": "Compare growth funds and guaranteed deposits.",
+    "options": [
+      "Sagicor Sagi-Gold Accumulator",
+      "Guardian Investor",
+      "Sagicor Guaranteed Investor",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Set your mix with Joanson",
+    "discussBody": "Joanson asks how you would feel if values fell for a year, then builds the mix around your answer.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like to start building investments.",
+    "reassurance": "Past fund performance is not a guide to future returns. Joanson shows the record and explains it.",
+    "layout": "- Hero photo: a professional in their 40s at home reviewing finances.\n- Three cards. A simple split bar graphic: \"Growth\" and \"Guaranteed\"."
+  },
+  {
+    "id": "7.4",
+    "type": "investments",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Investments",
+    "title": "Investments · 46 to 55",
+    "headline": "Protect what you've built while it keeps growing.",
+    "subheadline": "As retirement gets closer, shifting part of your savings into guaranteed-rate products reduces the impact of a market fall.",
+    "primaryCTA": "Review my investments",
+    "problem": [
+      "A large fall in fund values close to retirement leaves less time to recover. Tax rules on withdrawals also matter more as balances grow.",
+      "The gap is a plan to reduce risk gradually and use tax-exempt limits well."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Rate guaranteed for each 3-month period. Tax-exempt up to J$1M a year and J$5M over 5 years when the deposit is held for 5 years. Withdrawals before 5 years attract 25% withholding tax.",
+        "why": "steady returns with known tax treatment.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor",
+        "risk": "",
+        "text": "15-year endowment, open to 65.",
+        "why": "maturity lines up with retirement.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Fund switching inside one plan, savings focus up to 60.",
+        "why": "move from growth to money market funds as you get closer.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson maps when you will need each dollar and places it accordingly.",
+    "brochureHeadline": "Get the brochures for protecting your gains",
+    "brochureValue": "Compare guarantees, tax treatment and fund choices.",
+    "options": [
+      "Sagicor Guaranteed Investor",
+      "Guardian Investor",
+      "Sagicor Sagi-Gold Accumulator",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your portfolio with Joanson",
+    "discussBody": "Share your current savings and plans. Joanson shows where risk sits and how to reduce it.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like to review my investments.",
+    "reassurance": "Tax rules change, so current limits are checked before you decide.",
+    "layout": "- Hero photo: a couple in their 50s reviewing documents.\n- Three cards."
+  },
+  {
+    "id": "7.5",
+    "type": "investments",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Investments",
+    "title": "Investments · 56 to 65",
+    "headline": "Keep your capital safe and earning.",
+    "subheadline": "Guaranteed-rate deposits with interest you can draw, plus a guaranteed issue plan that needs no medical.",
+    "primaryCTA": "Review my investments",
+    "problem": [
+      "Large balances left in volatile funds near retirement put your income at risk. Leaving them in a current account loses value to inflation.",
+      "The gap is a guaranteed-rate home for capital, with interest you can draw."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "From J$50,000, rate guaranteed each 3 months, up to 75% of interest available at each review date, the rest added to your principal.",
+        "why": "income without selling units.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue to 75, built for goals including retirement and final expenses.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson works out how much to keep steady and how much to keep growing.",
+    "brochureHeadline": "Get the capital protection brochures",
+    "brochureValue": "See how interest is paid and how to access your money.",
+    "options": [
+      "Sagicor Guaranteed Investor",
+      "Guardian Investor Plus",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan your income with Joanson",
+    "discussBody": "Joanson shows how much interest your capital could pay and how often.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like a safer place for my savings.",
+    "reassurance": "Early encashment of Guaranteed Investor forfeits 50% of interest since the last review date. Joanson explains this first.",
+    "layout": "- Hero photo: a couple in their 60s on a veranda.\n- Two cards side by side, wider than standard."
+  },
+  {
+    "id": "7.6",
+    "type": "investments",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Investments",
+    "title": "Investments · 66 or older",
+    "headline": "Steady income from your savings, and something left for family.",
+    "subheadline": "Guaranteed-rate deposits pay interest you can draw. Plans open to 75 can also fund final expenses.",
+    "primaryCTA": "Review my savings",
+    "problem": [
+      "Retirees need income they can count on and access to cash for emergencies. Many also want to leave something for children or cover their own final costs."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Up to 75% of interest paid at each 3-month review date.",
+        "why": "regular, predictable interest.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue to 75, can fund final expenses.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Insurance protection for ages 61 to 75 with savings in Sagicor's funds.",
+        "why": "a fund that also leaves cover behind.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson balances income now with what you want to leave.",
+    "brochureHeadline": "Get the brochures for retirees",
+    "brochureValue": "Compare income, access and what each plan leaves behind.",
+    "options": [
+      "Sagicor Guaranteed Investor",
+      "Guardian Investor Plus",
+      "Sagicor Sagi-Gold Accumulator",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your savings with Joanson",
+    "discussBody": "Joanson shows how to draw income and keep a reserve.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like to review my savings.",
+    "reassurance": "Family members are welcome to join the review.",
+    "layout": "- Hero photo: grandparents with a grandchild.\n- Three cards. Body text at 18px minimum and Call button first on mobile."
+  },
+  {
+    "id": "7.7",
+    "type": "investments",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Investments",
+    "title": "Investments · Prefer not to say",
+    "headline": "Grow your money with protection built in.",
+    "subheadline": "Investment-linked insurance plans combine managed funds or guaranteed rates with life cover. Pick the one that matches your goal.",
+    "primaryCTA": "Look at my savings plan",
+    "problem": [
+      "Each plan has its own charges, access rules and guarantees. The right one depends on when you need the money and how much risk you accept."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Guaranteed-rate lump sum deposit from J$50,000.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Monthly contributions into a choice of Sagicor funds.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor",
+        "risk": "",
+        "text": "15-year endowment linked to the Blue Chip Fund. Ages 0 to 65.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Guaranteed issue universal life for set goals. Up to 75.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "",
+        "text": "Education endowment for a child aged 1 to 15.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson matches the plan to your goal and timeline.",
+    "brochureHeadline": "Get the investment plan brochures",
+    "brochureValue": "Pick one or ask for a recommendation.",
+    "options": [
+      "all five plans above",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson what you are saving for and when you need it.",
+    "message": "Hi Joanson, I'd like to compare investment plans.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a calm city skyline over Kingston harbour.\n- Five cards: guaranteed products first row, growth products second row, labelled \"Steady\" and \"Growth\"."
+  },
+  {
+    "id": "8.1",
+    "type": "group-insurance",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · 18 to 25",
+    "headline": "Offer benefits that help a young business hire well.",
+    "subheadline": "Group life and health cover is one way a small business can compete with larger employers for good staff.",
+    "primaryCTA": "Look at benefits for my team",
+    "problem": [
+      "Small businesses often lose candidates to employers who offer health and life cover. If a team member dies or falls seriously ill, the owner may also feel obliged to help with costs personally.",
+      "The gap is a basic benefit package that protects staff and the business."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · Employee Benefit Group Life",
+        "carrier": "JN Life",
+        "product": "Employee Benefit Group Life",
+        "risk": "",
+        "text": "Covers death, permanent disability, accidental dismemberment and up to 21 critical illnesses, with cover set as a multiple of salary, for example 3 to 5 times gross annual pay.",
+        "why": "a meaningful benefit with simple administration.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Group benefits",
+        "carrier": "Sagicor Life",
+        "product": "Group benefits",
+        "risk": "",
+        "text": "Sagicor's group range, including employer-sponsored pension plans.",
+        "why": "a third quote to compare.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Group life and group health",
+        "carrier": "Guardian Life",
+        "product": "Group life and group health",
+        "risk": "",
+        "text": "Guardian's employee benefits range.",
+        "why": "a second insurer to compare.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson compares group quotes and explains each plan to your staff.",
+    "brochureHeadline": "Get the small business benefits brochures",
+    "brochureValue": "See what a starter benefits package includes.",
+    "options": [
+      "JN Life Employee Benefit Group Life",
+      "Guardian group benefits",
+      "Sagicor group benefits",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan your first benefits package with Joanson",
+    "discussBody": "Tell Joanson how many people you employ and your budget per person.",
+    "message": "Hi Joanson, I run a small business and I'd like to look at group insurance for my team.",
+    "reassurance": "Minimum group sizes vary by insurer. Joanson checks which ones fit your team.",
+    "layout": "- Hero photo: a young founder with two or three staff in a small studio or shop.\n- Three cards. Add a short \"What you'll need for a quote\" list: number of staff, ages, salaries."
+  },
+  {
+    "id": "8.2",
+    "type": "group-insurance",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · 26 to 35",
+    "headline": "Grow your team with benefits that keep people.",
+    "subheadline": "Life, health and pension benefits in one review, compared across Guardian Life, JN Life and Sagicor Life.",
+    "primaryCTA": "Look at benefits for my team",
+    "problem": [
+      "As a business grows, ad hoc help for staff in a crisis becomes unaffordable. Staff also start to compare your package with competitors'.",
+      "The gap is a structured package with clear benefits for everyone."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · Employee Benefit Group Life",
+        "carrier": "JN Life",
+        "product": "Employee Benefit Group Life",
+        "risk": "",
+        "text": "Death, disability, dismemberment and up to 21 critical illnesses, cover tied to salary.",
+        "why": "broad cover in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Group life, group health and pension administration",
+        "carrier": "Guardian Life",
+        "product": "Group life, group health and pension administration",
+        "risk": "",
+        "text": "Guardian's full employee benefits range.",
+        "why": "life, health and pension from one insurer.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Group benefits and employer-sponsored pension plans",
+        "carrier": "Sagicor Life",
+        "product": "Group benefits and employer-sponsored pension plans",
+        "risk": "",
+        "text": "Sagicor's group range.",
+        "why": "compare on price and service.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson brings quotes from all three insurers side by side.",
+    "brochureHeadline": "Get the group benefits brochures",
+    "brochureValue": "Compare packages from three insurers.",
+    "options": [
+      "JN Life Employee Benefit Group Life",
+      "Guardian employee benefits",
+      "Sagicor group benefits",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Compare packages with Joanson",
+    "discussBody": "Joanson collects quotes from each insurer and shows them on one page.",
+    "message": "Hi Joanson, my business is growing and I'd like to compare group benefits.",
+    "reassurance": "Joanson can present the chosen plan to your staff.",
+    "layout": "- Hero photo: a team meeting in a New Kingston office.\n- Three cards with carrier names in the card header."
+  },
+  {
+    "id": "8.3",
+    "type": "group-insurance",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · 36 to 45",
+    "headline": "Keep your best people with benefits they value.",
+    "subheadline": "Health cover and a pension are among the benefits staff weigh when deciding whether to stay. A review can show what yours is missing.",
+    "primaryCTA": "Review my staff benefits",
+    "problem": [
+      "Replacing an experienced employee costs time, training and lost output. A thin benefits package makes leaving easier.",
+      "The gap is often health cover for dependants and a pension that builds loyalty over time."
+    ],
+    "cards": [
+      {
+        "heading": "Guardian Life · Group health and pension administration",
+        "carrier": "Guardian Life",
+        "product": "Group health and pension administration",
+        "risk": "",
+        "text": "Group health cover plus administration of an employer pension.",
+        "why": "the two benefits most linked to retention.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Group benefits and employer-sponsored pension plans",
+        "carrier": "Sagicor Life",
+        "product": "Group benefits and employer-sponsored pension plans",
+        "risk": "",
+        "text": "",
+        "why": "a second quote on the same package.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JNRS employer contributions",
+        "carrier": "JN Life",
+        "product": "JNRS employer contributions",
+        "risk": "",
+        "text": "Employers can contribute to staff members' personal JNRS accounts. Staff not in an approved scheme can join from 18 to 63.",
+        "why": "a pension option without setting up your own scheme.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson reviews your current package against what staff are asking for.",
+    "brochureHeadline": "Get the retention benefits brochures",
+    "brochureValue": "Compare health and pension options for your staff.",
+    "options": [
+      "Guardian employee benefits",
+      "Sagicor group benefits",
+      "JN Individual Retirement Scheme",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your package with Joanson",
+    "discussBody": "Send your current group plan summary. Joanson shows where it falls short and what improving it would cost.",
+    "message": "Hi Joanson, I'd like to review my company's staff benefits.",
+    "reassurance": "If your current package is competitive, Joanson will tell you.",
+    "layout": "- Hero photo: a business owner with long-serving staff.\n- Three cards."
+  },
+  {
+    "id": "8.4",
+    "type": "group-insurance",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · 46 to 55",
+    "headline": "Protect the business from losing a key person.",
+    "subheadline": "If you or a key manager died or became seriously ill, would the business survive? Key-person cover and a solid staff package protect both.",
+    "primaryCTA": "Look at my business's coverage gaps",
+    "problem": [
+      "Many SMEs depend on one or two people for sales, relationships or technical skill. Their loss can cut revenue and unsettle lenders and staff.",
+      "The gap is key-person cover for the business, alongside group cover for the team."
+    ],
+    "cards": [
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Designed for estate protection and key-person insurance. Entry 35 to 70.",
+        "why": "cash for the business if a key person dies.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · Employee Benefit Group Life",
+        "carrier": "JN Life",
+        "product": "Employee Benefit Group Life",
+        "risk": "",
+        "text": "Cover at 3 to 5 times salary, including critical illness and disability.",
+        "why": "protects the wider team.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Pension administration",
+        "carrier": "Guardian Life",
+        "product": "Pension administration",
+        "risk": "",
+        "text": "Administration of an employer pension.",
+        "why": "part of a package that holds senior staff.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson looks at the business and its people together.",
+    "brochureHeadline": "Get the business protection brochures",
+    "brochureValue": "Key-person, group life and pension options in one pack.",
+    "options": [
+      "Sagicor Term for Life",
+      "JN Life Employee Benefit Group Life",
+      "Guardian pension administration",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Map your business risks with Joanson",
+    "discussBody": "Joanson asks who the business could not run without, then shows how to protect against losing them.",
+    "message": "Hi Joanson, I'd like to look at key-person and group cover for my business.",
+    "reassurance": "Key-person cover is medically underwritten. Joanson explains the process first.",
+    "layout": "- Hero photo: an owner and senior manager in a warehouse or office.\n- Three cards. Term for Life card tagged \"Key-person cover\"."
+  },
+  {
+    "id": "8.5",
+    "type": "group-insurance",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · 56 to 65",
+    "headline": "Get your business ready to hand over or sell.",
+    "subheadline": "A business with structured staff benefits and key-person cover is easier to pass on. Review both before you step back.",
+    "primaryCTA": "Review my business cover",
+    "problem": [
+      "Buyers and successors look at staff stability and hidden obligations. Informal promises to long-serving staff can become liabilities.",
+      "The gap is turning informal arrangements into formal benefits, and protecting the business through the handover."
+    ],
+    "cards": [
+      {
+        "heading": "Group plan review across Guardian Life, JN Life and Sagicor Life",
+        "carrier": "",
+        "product": "Group plan review across Guardian Life, JN Life and Sagicor Life",
+        "risk": "",
+        "text": "Life, health and pension options compared.",
+        "why": "formal benefits a successor can continue.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life or Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life or Super Term",
+        "risk": "",
+        "text": "Key-person cover through the handover. Term for Life entry to 70, Super Term 10-year entry to 70.",
+        "why": "cover that lasts the transition.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Pension administration",
+        "carrier": "Guardian Life",
+        "product": "Pension administration",
+        "risk": "",
+        "text": "",
+        "why": "a pension structure that retains staff after you leave.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson handles the insurance and benefits side of the handover.",
+    "brochureHeadline": "Get the succession planning brochures",
+    "brochureValue": "Group benefits and key-person options for a handover.",
+    "options": [
+      "Group plan review",
+      "Sagicor Term for Life",
+      "Sagicor Super Term",
+      "Guardian pension administration",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan the handover with Joanson",
+    "discussBody": "Joanson reviews current staff arrangements and what a buyer or successor would inherit.",
+    "message": "Hi Joanson, I'm planning to hand over my business and I'd like to review our cover.",
+    "reassurance": "Everything shared in the review stays confidential.",
+    "layout": "- Hero photo: an older owner with a younger successor.\n- Three cards."
+  },
+  {
+    "id": "8.6",
+    "type": "group-insurance",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · 66 or older",
+    "headline": "Keep your business and your team protected.",
+    "subheadline": "If you are still leading the business, your staff depend on its continuity. A benefits review keeps their cover current and plans for what comes next.",
+    "primaryCTA": "Review my business cover",
+    "problem": [
+      "Group plans set up years ago may no longer match salaries or headcount. Continuity planning often has not been written down.",
+      "The gap is an up-to-date group plan and a clear continuity arrangement."
+    ],
+    "cards": [
+      {
+        "heading": "Group plan review across Guardian Life, JN Life and Sagicor Life",
+        "carrier": "",
+        "product": "Group plan review across Guardian Life, JN Life and Sagicor Life",
+        "risk": "",
+        "text": "",
+        "why": "cover that matches today's team.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · Employee Benefit Group Life",
+        "carrier": "JN Life",
+        "product": "Employee Benefit Group Life",
+        "risk": "",
+        "text": "Cover tied to salary so it keeps pace.",
+        "why": "benefits that rise with pay.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Key-person cover, entry to 70.",
+        "why": "protects the business if you or a key person dies.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson updates the plan and documents what should happen if you step away.",
+    "brochureHeadline": "Get the group benefits brochures",
+    "brochureValue": "See current options for your team.",
+    "options": [
+      "Group plan review",
+      "JN Life Employee Benefit Group Life",
+      "Sagicor Term for Life",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Review your plan with Joanson",
+    "discussBody": "Joanson checks your existing group plan against your current team.",
+    "message": "Hi Joanson, I'd like to review my company's group insurance.",
+    "reassurance": "Everything shared in the review stays confidential.",
+    "layout": "- Hero photo: a long-established family business storefront.\n- Three cards."
+  },
+  {
+    "id": "8.7",
+    "type": "group-insurance",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Group insurance",
+    "title": "Group insurance · Prefer not to say",
+    "headline": "Group life, health and pension benefits for your team.",
+    "subheadline": "Compare employee benefits from Guardian Life, JN Life and Sagicor Life in one review.",
+    "primaryCTA": "Look at benefits for my team",
+    "problem": [
+      "Each insurer structures group plans differently. Comparing them on your own takes time most owners do not have."
+    ],
+    "cards": [
+      {
+        "heading": "JN Life · Employee Benefit Group Life",
+        "carrier": "JN Life",
+        "product": "Employee Benefit Group Life",
+        "risk": "",
+        "text": "Death, disability, dismemberment and up to 21 critical illnesses.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Group life, group health and pension administration",
+        "carrier": "Guardian Life",
+        "product": "Group life, group health and pension administration",
+        "risk": "",
+        "text": "",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Group benefits and employer-sponsored pension plans",
+        "carrier": "Sagicor Life",
+        "product": "Group benefits and employer-sponsored pension plans",
+        "risk": "",
+        "text": "",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · Bulk Premium Creditor Life",
+        "carrier": "JN Life",
+        "product": "Bulk Premium Creditor Life",
+        "risk": "",
+        "text": "For lenders such as credit unions: covers borrowers aged 18 to 64, with no maximum limit, until the loan is repaid.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JNRS employer contributions",
+        "carrier": "JN Life",
+        "product": "JNRS employer contributions",
+        "risk": "",
+        "text": "Employers can contribute to staff members' personal pensions.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson gathers the quotes and presents them side by side.",
+    "brochureHeadline": "Get the group insurance brochures",
+    "brochureValue": "Pick one or ask for a recommendation.",
+    "options": [
+      "JN Life Employee Benefit Group Life",
+      "Guardian Life Group life, group health and pension administration",
+      "Sagicor Life Group benefits and employer-sponsored pension plans",
+      "JN Life Bulk Premium Creditor Life",
+      "JN Life JNRS employer contributions",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Get a recommendation from Joanson",
+    "discussBody": "Tell Joanson about your team or members and what you want to offer.",
+    "message": "Hi Joanson, I'd like to compare group insurance options.",
+    "reassurance": "Your details stay private and are used only to answer your request.",
+    "layout": "- Hero photo: a diverse team in a modern office.\n- Five cards: three employer benefit cards in the first row, lender and pension cards in the second."
+  },
+  {
+    "id": "9.1",
+    "type": "help-choosing-insurance",
+    "age": "18-to-25",
+    "ageLabel": "18 to 25",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · 18 to 25",
+    "headline": "Not sure where to start? Start with the risks that would hurt most.",
+    "subheadline": "At 18 to 25, three risks matter most: an accident that stops your income, a serious illness, and leaving debts behind. Joanson shows you a simple first layer of cover.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "Insurance has dozens of products and the brochures assume you know what you need. Many people buy nothing, or buy whatever a friend bought.",
+      "The gap is a short, ordered list of what to cover first."
+    ],
+    "cards": [
+      {
+        "heading": "If you can't work after an accident: Sagicor Life · Total Protector",
+        "carrier": "Sagicor Life",
+        "product": "Total Protector",
+        "risk": "If you can't work after an accident",
+        "text": "Weekly income and injury benefits. Ages 18 to 50.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "If you're diagnosed with a serious illness: JN Life · JN Life AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life AIDE",
+        "risk": "If you're diagnosed with a serious illness",
+        "text": "J$1M to J$6M lump sum, paid again on recurrence. No medical. Ages 18 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "If you die with debts: Sagicor Life · Purple Shield or Sagicor Super Term",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield or Sagicor Super Term",
+        "risk": "If you die with debts",
+        "text": "Permanent cover from J$250K, or term cover from J$5M.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson puts the three in order of priority for your budget.",
+    "brochureHeadline": "Get a starter pack of brochures",
+    "brochureValue": "One brochure for each of the three risks.",
+    "options": [
+      "Sagicor Total Protector",
+      "JN Life AIDE",
+      "Sagicor Purple Shield",
+      "Sagicor Super Term",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the starter pack",
+    "discussHeadline": "Get your first plan mapped out by Joanson",
+    "discussBody": "The assessment asks about your income, debts and family, then shows which risk to cover first.",
+    "message": "Hi Joanson, I'm between 18 and 25 and I'm not sure which insurance I need.",
+    "reassurance": "There are no wrong questions. Joanson explains every term he uses.",
+    "layout": "- Hero photo: a young adult looking at a phone, thoughtful.\n- Three cards, each headed by the risk in large type and the product underneath. The Book button is green; WhatsApp is the outline button on this page."
+  },
+  {
+    "id": "9.2",
+    "type": "help-choosing-insurance",
+    "age": "26-to-35",
+    "ageLabel": "26 to 35",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · 26 to 35",
+    "headline": "Getting married or starting a family? Here's what to protect first.",
+    "subheadline": "A mortgage, a baby and two careers bring new risks. Joanson maps each one to the plan that covers it, so you buy only what you need.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "Couples often hold whatever cover came with their jobs, plus an old policy bought years ago. Few have looked at it as a household.",
+      "The gap is a household plan where each risk has an owner and a sum insured."
+    ],
+    "cards": [
+      {
+        "heading": "If a parent dies: term cover sized to the mortgage",
+        "carrier": "",
+        "product": "term cover sized to the mortgage",
+        "risk": "If a parent dies",
+        "text": "Guardian Flexi-Term Special or Sagicor Super Term, from J$5M.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "If anyone in the family is seriously ill: JN Life · JN Life Family AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life Family AIDE",
+        "risk": "If anyone in the family is seriously ill",
+        "text": "You plus up to five family members.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "For your child's education: Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "For your child's education",
+        "text": "Lump sum at 18.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "For retirement: JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "For retirement",
+        "text": "Tax-deductible personal pension.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "couples and new parents are Joanson's focus. He reviews the household as one plan.",
+    "brochureHeadline": "Get the new family starter pack",
+    "brochureValue": "One brochure for each household risk.",
+    "options": [
+      "Guardian Flexi-Term Special",
+      "Sagicor Super Term",
+      "JN Life Family AIDE",
+      "Guardian Achiever",
+      "JN Individual Retirement Scheme",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the starter pack",
+    "discussHeadline": "Plan as a couple with Joanson",
+    "discussBody": "Book a review for both of you. Joanson maps your household risks and shows what each would cost to cover.",
+    "message": "Hi Joanson, we're a young family and we'd like help choosing insurance.",
+    "reassurance": "You get the plan in writing to discuss at home before deciding.",
+    "layout": "- Hero photo: an engaged couple or newlyweds at home.\n- Four cards in a 2 x 2 grid, each headed by the risk."
+  },
+  {
+    "id": "9.3",
+    "type": "help-choosing-insurance",
+    "age": "36-to-45",
+    "ageLabel": "36 to 45",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · 36 to 45",
+    "headline": "Several policies, one question: are you actually covered?",
+    "subheadline": "By 40 most people hold a mix of group cover, old policies and savings plans. One review shows where they overlap and where they leave gaps.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "Policies bought at different times rarely add up to a plan. Some risks are covered twice while others are not covered at all.",
+      "The gap is a single view of life, illness, health and retirement cover."
+    ],
+    "cards": [
+      {
+        "heading": "Income if you die: Sagicor Super Term or JN Life Term Series",
+        "carrier": "",
+        "product": "Sagicor Super Term or JN Life Term Series",
+        "risk": "Income if you die",
+        "text": "30-year terms still open at 45 to 50.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Income if you're ill: JN Life AIDE or Sagicor Ultra Lifeline",
+        "carrier": "",
+        "product": "JN Life AIDE or Sagicor Ultra Lifeline",
+        "risk": "Income if you're ill",
+        "text": "Lump sums on diagnosis.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Medical bills: Guardian Individual Health",
+        "carrier": "",
+        "product": "Guardian Individual Health",
+        "risk": "Medical bills",
+        "text": "Cover you own.",
+        "why": "",
+        "hidden": true,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Retirement: JNRS or Sagi-Gold Accumulator",
+        "carrier": "",
+        "product": "JNRS or Sagi-Gold Accumulator",
+        "risk": "Retirement",
+        "text": "Pension and savings.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson reviews everything you hold before suggesting anything new.",
+    "brochureHeadline": "Get the brochures for a full review",
+    "brochureValue": "One brochure for each area of cover.",
+    "options": [
+      "Sagicor Super Term",
+      "JN Life AIDE",
+      "Guardian Individual Health",
+      "JN Individual Retirement Scheme",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Bring your policies to Joanson",
+    "discussBody": "Send photos of your policy schedules on WhatsApp before the assessment. Joanson maps them before you meet.",
+    "message": "Hi Joanson, I'm between 36 and 45 and I'd like a review of all my insurance.",
+    "reassurance": "If something you hold is good value, Joanson will tell you to keep it.",
+    "layout": "- Hero photo: a professional with papers spread on a table.\n- Four cards in a 2 x 2 grid."
+  },
+  {
+    "id": "9.4",
+    "type": "help-choosing-insurance",
+    "age": "46-to-55",
+    "ageLabel": "46 to 55",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · 46 to 55",
+    "headline": "Close your gaps while the best plans are still open.",
+    "subheadline": "Several important plans stop accepting applicants between 50 and 60. A review now shows which ones you still need.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "Critical illness and long-term plans close to new applicants as you approach 60. Retirement is close enough that every contribution counts.",
+      "The gap is cover and savings arranged before the age limits apply."
+    ],
+    "cards": [
+      {
+        "heading": "Estate and final costs: Sagicor Term for Life",
+        "carrier": "",
+        "product": "Sagicor Term for Life",
+        "risk": "Estate and final costs",
+        "text": "Entry 35 to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Cancer: Sagicor Cancer Plus",
+        "carrier": "",
+        "product": "Sagicor Cancer Plus",
+        "risk": "Cancer",
+        "text": "Up to J$7M at 51 to 60. No medical.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Retirement: JNRS",
+        "carrier": "",
+        "product": "JNRS",
+        "risk": "Retirement",
+        "text": "Up to 20% of pay, tax deductible, open to 63.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Steady savings: Sagicor Guaranteed Investor",
+        "carrier": "",
+        "product": "Sagicor Guaranteed Investor",
+        "risk": "Steady savings",
+        "text": "Rate guaranteed for each 3-month period.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson checks each plan's limit against your exact age.",
+    "brochureHeadline": "Get the brochures for your next decade",
+    "brochureValue": "Each card notes its age limit.",
+    "options": [
+      "Sagicor Term for Life",
+      "Sagicor Cancer Plus",
+      "JN Individual Retirement Scheme",
+      "Sagicor Guaranteed Investor",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Plan the next decade with Joanson",
+    "discussBody": "Joanson reviews your cover, savings and retirement plans together.",
+    "message": "Hi Joanson, I'm between 46 and 55 and I'd like help choosing the right insurance.",
+    "reassurance": "Joanson explains which windows close first, so you can decide in order.",
+    "layout": "- Hero photo: a couple in their 50s at home.\n- Four cards in a 2 x 2 grid with \"Open to age X\" tags."
+  },
+  {
+    "id": "9.5",
+    "type": "help-choosing-insurance",
+    "age": "56-to-65",
+    "ageLabel": "56 to 65",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · 56 to 65",
+    "headline": "Get everything in order before you retire.",
+    "subheadline": "Group cover ending, plans closing to new applicants, and decisions about your pension. Joanson helps you put each in the right order.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "Retirement ends group life and health cover, and several plans close in this age band. Pension decisions made at retirement are hard to reverse.",
+      "The gap is a checklist completed before your retirement date."
+    ],
+    "cards": [
+      {
+        "heading": "Final costs: Sagicor Purple Shield or Guardian Instant Coverage Plan",
+        "carrier": "",
+        "product": "Sagicor Purple Shield or Guardian Instant Coverage Plan",
+        "risk": "Final costs",
+        "text": "Purple Shield up to J$2M at 61 to 65. Instant Coverage accepts any health.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Serious illness: Sagicor Cancer Plus or Total Woman",
+        "carrier": "",
+        "product": "Sagicor Cancer Plus or Total Woman",
+        "risk": "Serious illness",
+        "text": "Open to 64 and 65.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Retirement income: Sagicor Guaranteed Investor",
+        "carrier": "",
+        "product": "Sagicor Guaranteed Investor",
+        "risk": "Retirement income",
+        "text": "Interest available at each review date.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Medical bills: Guardian Individual Health",
+        "carrier": "",
+        "product": "Guardian Individual Health",
+        "risk": "Medical bills",
+        "text": "Entry ages to confirm.",
+        "why": "",
+        "hidden": true,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson builds the checklist around your retirement date.",
+    "brochureHeadline": "Get the pre-retirement brochure pack",
+    "brochureValue": "Final costs, illness, income and medical cover.",
+    "options": [
+      "Sagicor Purple Shield",
+      "Guardian Instant Coverage Plan",
+      "Sagicor Cancer Plus",
+      "Sagicor Guaranteed Investor",
+      "Guardian Individual Health",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Build your checklist with Joanson",
+    "discussBody": "Tell Joanson your retirement date. He will list what to arrange and in what order.",
+    "message": "Hi Joanson, I'm between 56 and 65 and I'd like help getting my insurance in order before I retire.",
+    "reassurance": "Joanson tells you plainly where a plan will not accept you, and what to do instead.",
+    "layout": "- Hero photo: a couple in their 60s with a calendar or planner.\n- Four cards in a 2 x 2 grid, plus a checklist graphic: \"Before\", \"At\", \"After\" retirement."
+  },
+  {
+    "id": "9.6",
+    "type": "help-choosing-insurance",
+    "age": "66-or-older",
+    "ageLabel": "66 or older",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · 66 or older",
+    "headline": "Clear answers on what cover is still available to you.",
+    "subheadline": "Several plans accept new applicants into your 70s, some regardless of health. Joanson tells you exactly which ones apply.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "Retirees are often told they are too old for insurance. That is not true for every plan.",
+      "The gap is final cost cover, accident cover while still active, and a steady return on savings."
+    ],
+    "cards": [
+      {
+        "heading": "Final costs: Guardian Instant Coverage Plan or JN Life COMFORT",
+        "carrier": "",
+        "product": "Guardian Instant Coverage Plan or JN Life COMFORT",
+        "risk": "Final costs",
+        "text": "Guaranteed acceptance to 76.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Accidents: Guardian Angel",
+        "carrier": "",
+        "product": "Guardian Angel",
+        "risk": "Accidents",
+        "text": "Non-medical, entry to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Savings: Sagicor Guaranteed Investor",
+        "carrier": "",
+        "product": "Sagicor Guaranteed Investor",
+        "risk": "Savings",
+        "text": "Interest available at each 3-month review.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "Joanson explains each plan to you and your family together.",
+    "brochureHeadline": "Get the brochures for plans after 65",
+    "brochureValue": "Only plans that accept your age.",
+    "options": [
+      "Guardian Instant Coverage Plan",
+      "JN Life COMFORT",
+      "Guardian Angel",
+      "Sagicor Guaranteed Investor",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Talk it over with Joanson, with family if you like",
+    "discussBody": "You are welcome to bring a son, daughter or trusted friend to the review.",
+    "message": "Hi Joanson, I'm 66 or older and I'd like help choosing insurance.",
+    "reassurance": "No medical exam for the guaranteed acceptance plans.",
+    "layout": "- Hero photo: a retiree with an adult child at home.\n- Three cards. Body text at 18px minimum. On mobile, Call sits first, then Book, then WhatsApp."
+  },
+  {
+    "id": "9.7",
+    "type": "help-choosing-insurance",
+    "age": "all-ages",
+    "ageLabel": "Prefer not to say",
+    "typeLabel": "Help choosing insurance",
+    "title": "Help choosing insurance · Prefer not to say",
+    "headline": "Tell Joanson what matters. He'll show you what fits.",
+    "subheadline": "The conversation asks about your family, income and plans, then matches you with cover from Guardian Life, JN Life and Sagicor Life.",
+    "primaryCTA": "Start a conversation",
+    "problem": [
+      "The right cover depends on who depends on you, what you owe and what you are planning. Without those answers, any recommendation is a guess."
+    ],
+    "cards": [
+      {
+        "heading": "If you die: life and term cover",
+        "carrier": "",
+        "product": "life and term cover",
+        "risk": "If you die",
+        "text": "Sagicor, Guardian and JN Life plans for every life stage.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "If you're seriously ill: critical illness cover",
+        "carrier": "",
+        "product": "critical illness cover",
+        "risk": "If you're seriously ill",
+        "text": "Lump sums on diagnosis.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "If you're injured: personal accident cover",
+        "carrier": "",
+        "product": "personal accident cover",
+        "risk": "If you're injured",
+        "text": "Income and injury benefits.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "For the future: retirement and investment plans",
+        "carrier": "",
+        "product": "retirement and investment plans",
+        "risk": "For the future",
+        "text": "Pensions, savings and guaranteed-rate deposits.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "why": "one Financial Advisor, three insurers compared, one plan.",
+    "brochureHeadline": "Get a brochure pack",
+    "brochureValue": "Tell us which area interests you, or let Joanson recommend.",
+    "options": [
+      "Life or term cover",
+      "Critical illness",
+      "Personal accident",
+      "Retirement and investments",
+      "Not sure yet, recommend one"
+    ],
+    "brochureButton": "Send me the brochures",
+    "discussHeadline": "Start with a conversation",
+    "discussBody": "Joanson asks a few questions about your life and plans, then explains your options in plain terms.",
+    "message": "Hi Joanson, I'd like help choosing the right insurance.",
+    "reassurance": "Consider what you have learned. Decide when you are ready.",
+    "layout": "- Hero photo: Joanson's own headshot, the only page where he leads the hero.\n- Four cards headed by risk. The \"Preferred Carrier/Product\" dropdown on this page lists areas of cover instead of products."
+  }
+]
