@@ -43,3 +43,7 @@ Additional copy flag:2.2subheadline ends "so the house stays with your family wh
 
 
 Latest owner changes: early Get the brochure CTA removed from hero. Homepage intro brand now matches /book; photos advance every0.8seconds. Both changes remain preview-only.
+
+Latest preview: https://gloc-site-neh4i1r9k-gloc-s-projects1.vercel.app/insurance/term-insurance/26-to-35
+Homepage intro preview: https://gloc-site-neh4i1r9k-gloc-s-projects1.vercel.app/?introPreview=1
+Deployment succeeded for022c176. Early Get the brochure hero button removed; homepage brand matches /book with800ms photo starts. Production unchanged.

@@ -60,3 +60,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Homepage Joanson/Jamaica sequence matches /book, including cycling services and lasting LifeTM. Five photo starts are800ms apart, followed by drawing at4000ms. Book remains6350ms; home ends10350ms.
 - Local preview http://localhost:3264/?introPreview=1; server now launched with INTRO_PREVIEW=1 for manual replay only. Production flag unchanged.
 - TypeScript passed. Browser verified home photo delays0/.8/1.6/2.4/3.2seconds, brand starts4seconds, page reveals after intro; landing hero contains only Learn More.
+
+- Final code preview deployment succeeded for022c176: https://gloc-site-neh4i1r9k-gloc-s-projects1.vercel.app . Includes width fix, removed early brochure button and faster matching homepage intro. Production unchanged.

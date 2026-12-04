@@ -1,3 +1,4 @@
+A	docs/landing-pages/BATCH-2-FILES.txt
 A	docs/landing-pages/BATCH-2-REVIEW.md
 M	docs/landing-pages/CHECKPOINT.md
 A	public/images/landing/term-2-1.jpg
@@ -8,8 +9,10 @@ A	public/images/landing/term-2-5.jpg
 A	public/images/landing/term-2-6.jpg
 A	public/images/landing/term-2-7.jpg
 M	src/app/(site)/insurance/[type]/[age]/landing.css
+M	src/app/globals.css
 M	src/components/InsuranceLanding.tsx
 A	src/components/TermLandingDetails.tsx
+M	src/components/WelcomeIntro.tsx
 M	src/lib/insurance-landings.ts
 M	src/lib/landing-photos.json
 M	tests/insurance-landings.ts
