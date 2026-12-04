@@ -22,7 +22,7 @@ export default async function BookPage() {
         <p className="mt-3">Share a little about yourself and tap <strong>Start conversation</strong>. Just like that, you’ve taken the first step on that journey. If you would like to contact me right away, you can <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a> me.</p>
         <p className="mt-3"><strong>NB:</strong> I’m unavailable during Sabbath hours.</p>
       </header>
-      <InsuranceEnquiry entry="Financial assessment request" conversionSendTo="AW-18282133568/QM1DCMyU7sccEMDwzI1E" />
+      <InsuranceEnquiry entry="Financial assessment request" conversionSendTo={process.env.VERCEL_ENV === "production" ? "AW-18282133568/QM1DCMyU7sccEMDwzI1E" : undefined} />
       <div className="mt-8">
         <p className="mb-3">Prefer to message now?</p>
         <WhatsAppCTA message="Hi Joanson, I would like to arrange a free financial assessment." label="Message on WhatsApp" lead={{ source: "book-page" }} />
