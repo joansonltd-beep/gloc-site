@@ -12,5 +12,11 @@ TypeScript, all seven local routes, noindex, product preselection, brochure vali
 
 Shared header/footer rotation, global WhatsApp changes, /book Financial Advisor wording and private PDF relocation remain pending. Production is unchanged.
 
+Preview: https://gloc-site-ixzx9pjb0-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
+
+Local: http://localhost:3264/insurance/life-insurance/26-to-35
+
 ## Changed files
+
+See CHANGED-FILES.txt for the complete list.
 

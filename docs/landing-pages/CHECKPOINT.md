@@ -22,7 +22,9 @@ Branch: codex/insurance-landing-pages. Batch1: seven Life Insurance pages1.1–1
 - TypeScript, seven-route crawl, noindex, brochure validation and existing booking/conversion checks passed.
 - Mobile product preselection was checked successfully.
 - First preview build succeeded: https://gloc-site-ejqk3ue7p-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
-- Latest Learn More revision needs its own deployment link recorded after it finishes.
+- Learn More revision built successfully: https://gloc-site-ixzx9pjb0-gloc-s-projects1.vercel.app/insurance/life-insurance/26-to-35
+- Code commit: f736b95cd1b03c64119db3d57b9bda2676a93c46. Production remains1428733.
+- New writing directive applies to assistant responses: append Human Review: Cliché Check. Preserve owner-supplied website copy.
 - Preview requires Vercel sign-in. End-to-end private-storage delivery is not yet verified. Existing enquiry storage has historical failures; the new form uses that same requested destination and does not show success without saved:true.
 
 ## Deferred shared work
