@@ -72,3 +72,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - TypeScript passed. Local browser saw Pensions thenLifeTM, width unchanged179.53px and no page overflow. Preview branch only.
 
 - Owner requested slightly larger headerTM; increased from.65em to.85em. Opening local homepage intro replay.
+
+- Loading photo slides now include Your Advisor for in same font and size as each service. Removed brand-slide bottom signoff and its width-measuring effect. Jamaica/logo/name drawing timing retained for home and/book. TypeScript passed; browser confirmed prefix and absent signoff. Local preview reopened. Production unchanged.

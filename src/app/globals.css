@@ -1179,3 +1179,7 @@ body { background: #fff; }
 .header-service-0 { color:#a74435; }.header-service-1 { color:#176a89; }.header-service-2 { color:#75509b; }.header-service-3 { color:#007242; }.header-service-4 { color:#267467; }
 @media(prefers-reduced-motion:reduce) { .header-service-word { transition:none; transform:none; } }
 
+
+.welcome-intro .intro-slide .intro-slide-label { display:block; font-size:clamp(36px,6vw,100px); max-width:94vw; text-align:center; }
+.intro-slide-prefix { display:block; margin-bottom:.2em; font:inherit; }
+@media(max-width:600px) { .welcome-intro .intro-slide .intro-slide-label { font-size:clamp(28px,8vw,48px); } }

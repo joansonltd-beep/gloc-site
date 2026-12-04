@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { logoOutline } from "@/lib/logo-outline";
 import { jamaicaOutline } from "@/lib/jamaica-outline";
 
@@ -26,8 +26,6 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
   const [active, setActive] = useState(0);
   const [run, setRun] = useState(0);
   const [reduced, setReduced] = useState(false);
-  const cycleRef = useRef<HTMLSpanElement>(null);
-  const [serviceWidth, setServiceWidth] = useState<number>();
 
   useLayoutEffect(() => {
     setVisible(false);
@@ -71,26 +69,6 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };
   }, [visible, playing, preview, run, brandStart]);
 
-  useLayoutEffect(() => {
-    if (!visible) return;
-    const cycle = cycleRef.current;
-    if (!cycle) return;
-    const words = Array.from(cycle.querySelectorAll<HTMLElement>(".intro-service-word"));
-    let current = 0;
-    const measure = () => setServiceWidth(words[current]?.offsetWidth);
-    measure();
-    const timers = words.slice(1).map((_, index) => window.setTimeout(() => {
-      current = index + 1;
-      measure();
-    }, brandStart + (index + 1) * 800));
-    window.addEventListener("resize", measure);
-    document.fonts.ready.then(measure);
-    return () => {
-      timers.forEach(window.clearTimeout);
-      window.removeEventListener("resize", measure);
-    };
-  }, [visible, brandStart, run]);
-
   if (!eligiblePage || !visible) return null;
 
   return (
@@ -99,7 +77,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
         {!bookingPage && slides.map((slide, index) => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
             <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
-            <span className={`intro-slide-label ${taglineClassName}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
+            <span className={`intro-slide-label ${taglineClassName}`}><span className="intro-slide-prefix">Your Advisor for</span>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
           </div>
         ))}
         <div className="intro-slide intro-brand">
@@ -128,16 +106,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
               </span>son</span>
             </div>
           </div>
-          <div className="intro-brand-signoff">
-            {<p className={`intro-brand-tagline intro-advisor-cycle ${taglineClassName}`}>
-              <span className="intro-advisor-prefix">Your <span className="intro-agent">Advisor</span> for</span>{" "}
-              <span className="intro-service-cycle" ref={cycleRef} style={{ width: serviceWidth }}>
-                {["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life"].map((service, index) => (
-                  <em key={service} className={`intro-service-word intro-service-planning ${service === "Life" ? "intro-service-last" : ""} ${taglineClassName}`} style={{ animationDelay: `${brandStart + index * 800}ms`, color: ["#ff9f8f", "#7cd8f3", "#d1b3ff", "#2ac880", "#8edbc7", "#edc66c"][index] }}>{service}{service === "Life" && <sup className="intro-service-trademark">™</sup>}</em>
-                ))}
-              </span>
-            </p>}
-          </div>
+
           </div>
         </div>
       </div>
