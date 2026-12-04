@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import GuardIncomeProtector from "./GuardIncomeProtector";
 import TermLandingDetails from "./TermLandingDetails";
 import HealthLandingDetails, { HealthMembershipOptions, HealthBenefitsTable, HealthAdditionalOptions } from "./HealthLandingDetails";
 import CriticalLandingDetails, { CriticalFamilyRow, criticalAgeTag } from "./CriticalLandingDetails";
@@ -79,6 +80,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       {page.type==="health-insurance"&&<HealthBenefitsTable/>}
       {page.type==="health-insurance"&&<HealthAdditionalOptions onWhatsApp={()=>track("whatsapp_click",page.id)}/>}
       {page.type==="critical-illness-insurance"&&<CriticalLandingDetails pageId={page.id}/>}
+      {["health-insurance","critical-illness-insurance"].includes(page.type)&&<GuardIncomeProtector/>}
       <RemainingLandingDetails pageId={page.id}/>
       {["retirement-planning","investments"].includes(page.type)&&<p className="landing-guarantee-note">Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed. A guaranteed interest rate applies only for the stated period and may change at renewal. Investment fund values can rise or fall. Withdrawals and surrender may involve charges or tax; ask about the terms before deciding.</p>}
     </section>

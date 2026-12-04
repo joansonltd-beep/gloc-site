@@ -161,3 +161,8 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Owner requested textavoidpeopleinphotos. Sharedlandinghero nowplacescopybesidephotoondesktopandbelowonphones; photoandtextseparategridregions, nooverlay. Homepageexistingper-slideleft/rightcopy retained.
 - Createdselectable-text3pagephoneformatreviewPDFandresponsiveHTMLinoutput/pdf/Joanson-Concise-Website-Review.*. Coverscompletedguaranteefixesandremainingproduct/age/tax/wording/photo/workflowdecisions. All3PDFrendersinspected,nooverlap/clipping. NoWordfilecreated.
 - TypeScript,63localrenderedroutes and63route/formtests passed. Browserautomationnotavailablethisturn; noactualbrowserrenderofnewherolayoutclaimed. Publishingcurrentchangesunderexistingauthorisation.
+
+## Security guard option
+- Owner suppliedBulwarkGuardIncomeProtectorURLandrequestedHealth/CriticalIllnessplacement. Readprimarysourcehttps://www.bulwarkja.com/guard-income-protector/.
+- AddedsharedGuardIncomeProtectorsectiontopublic/protect/healthand/protect/critical-illnessplusall14Health/CriticalIllnesslandingpages. Clearlysecurity-guard-specific, incomereplacement/accidentmedical/criticalillness/deathbenefits; additionalhealthseparated. Approval/eligibility/limits/claimconditionsqualified; nopremiumsorneweligibilityagesquoted. CTAinternal/book?interest=guard-income-protector, noexternalinsurerlink.
+- TypeScript and63route/formtests passed. Newwebsitecopyclichécheck: noflags. Productionverificationpending.

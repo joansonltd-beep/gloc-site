@@ -1,4 +1,5 @@
 import Link from "next/link";
+import GuardIncomeProtector from "./GuardIncomeProtector";
 import { notFound } from "next/navigation";
 import { LINE_DETAILS, CLUSTERS, type ClusterKey } from "@/lib/content";
 import guides from "@/lib/insurance-guides.json";
@@ -16,6 +17,7 @@ export default function LineDetail({clusterKey,slug}:{clusterKey:ClusterKey;slug
   <nav aria-label="Page location" className="text-sm text-slate-600"><Link href={`/${cluster.key}`} className="underline">{cluster.title}</Link><span aria-hidden> / </span>{detail.title}</nav>
   <header className="max-w-3xl"><h1 className="text-4xl font-semibold text-brand">{detail.title} in Jamaica</h1><p className="mt-4 text-lg leading-relaxed text-slate-600">{guide.intro}</p></header>
   <article className="insurance-guide">{guide.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>)}</article>
+  {["health","critical-illness"].includes(slug)&&<GuardIncomeProtector/>}
   <section className="insurance-guide"><h2>Before choosing a plan</h2><ul className="list-disc space-y-3 pl-5">{guide.checks.map(point=><li key={point}>{point}</li>)}</ul></section>
   <div className="flex flex-wrap gap-x-8 gap-y-4">
   {tool&&<Link className="button-text" href={`/tools#${tool[0]}`}>{tool[1]} <span aria-hidden>→</span></Link>}
