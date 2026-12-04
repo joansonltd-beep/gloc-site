@@ -74,3 +74,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Owner requested slightly larger headerTM; increased from.65em to.85em. Opening local homepage intro replay.
 
 - Loading photo slides now include Your Advisor for in same font and size as each service. Removed brand-slide bottom signoff and its width-measuring effect. Jamaica/logo/name drawing timing retained for home and/book. TypeScript passed; browser confirmed prefix and absent signoff. Local preview reopened. Production unchanged.
+
+- Photo slide line breaks updated per owner: Your Advisor / for / product, each on its own line. Existing font and sizing preserved.
