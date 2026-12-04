@@ -1174,7 +1174,8 @@ body { background: #fff; }
 .header-service-slot { display:inline-grid; text-align:left; margin-left:.25em; }
 .header-service-word { grid-area:1/1; opacity:0; visibility:hidden; transform:translateY(.35em); transition:opacity 300ms ease,transform 300ms ease,visibility 300ms; }
 .header-service-word[data-active="true"] { opacity:1; visibility:visible; transform:translateY(0); }
-.header-service-word sup { font-size:.65em; vertical-align:super; line-height:0; }
+.header-service-word sup { font-size:.85em; vertical-align:super; line-height:0; }
 .header-advisor-accent,.header-service-5 { color:#986e14; }
 .header-service-0 { color:#a74435; }.header-service-1 { color:#176a89; }.header-service-2 { color:#75509b; }.header-service-3 { color:#007242; }.header-service-4 { color:#267467; }
 @media(prefers-reduced-motion:reduce) { .header-service-word { transition:none; transform:none; } }
+

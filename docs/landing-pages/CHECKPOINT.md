@@ -70,3 +70,5 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 ## Header tagline loop
 - Owner requests header Your Advisor for with same six services as intro. Header-only cycle prop; footer/About unchanged. Critical Illness, Health, Pensions, Financial Planning, Group Cover1600ms each; LifeTM4000ms, repeat. Muted readable service colors; Advisor matches goldLife. Soft300ms upward fade. Longest phrase reserves width; reduced motion staticLifeTM; screen reader gets static tagline.
 - TypeScript passed. Local browser saw Pensions thenLifeTM, width unchanged179.53px and no page overflow. Preview branch only.
+
+- Owner requested slightly larger headerTM; increased from.65em to.85em. Opening local homepage intro replay.
