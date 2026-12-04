@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 const services = ["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life"];
 
-export default function BrandTagline({ cycle = false }: { cycle?: boolean }) {
+export default function BrandTagline({ cycle = false, intro = false }: { cycle?: boolean; intro?: boolean }) {
   const [active, setActive] = useState(5);
   useEffect(() => {
     if (!cycle) return;
@@ -12,7 +12,7 @@ export default function BrandTagline({ cycle = false }: { cycle?: boolean }) {
     let index = 0;
     function advance() {
       setActive(index);
-      timer = setTimeout(() => { index = (index + 1) % services.length; advance(); }, index === 5 ? 4000 : 1600);
+      timer = setTimeout(() => { index = (index + 1) % services.length; advance(); }, index === 5 ? (intro ? 1800 : 4000) : (intro ? 800 : 1600));
     }
     function restart() {
       clearTimeout(timer);
@@ -22,7 +22,7 @@ export default function BrandTagline({ cycle = false }: { cycle?: boolean }) {
     restart();
     media.addEventListener("change", restart);
     return () => { clearTimeout(timer); media.removeEventListener("change", restart); };
-  }, [cycle]);
+  }, [cycle, intro]);
   if (!cycle) return <>Your Agent for <em className="brand-tagline-life">Life</em></>;
   return <span className="header-advisor-tagline">
     <span className="sr-only">Your Advisor for Life™</span>
