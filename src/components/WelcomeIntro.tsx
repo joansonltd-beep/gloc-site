@@ -2,22 +2,23 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { logoOutline } from "@/lib/logo-outline";
 import { jamaicaOutline } from "@/lib/jamaica-outline";
 
 const slides = [
   { word: "Life", photo: "life", alt: "A family spending time together at home" },
-  { word: "Health", photo: "health-doctor", alt: "A Black female doctor wearing a white coat and stethoscope" },
+  { word: "Health", photo: "health-doctor", alt: "A Black healthcare professional in a white coat consulting with a Black patient" },
   { word: "Critical Illness", photo: "critical-illness-care", alt: "A healthcare professional caring for a patient in a hospital bed" },
   { word: "Pension and Retirement Plans", photo: "pensions-couple", alt: "An older Black couple smiling together outdoors" },
   { word: "Group Coverage", photo: "group", alt: "Three colleagues wearing matching red and grey work uniforms" },
 ];
 const words = [...slides.map(slide => slide.word), "Joanson"];
 
-export default function WelcomeIntro({ brandClassName, taglineClassName, lifeClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
+export default function WelcomeIntro({ brandClassName, taglineClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
   const pathname = usePathname();
   const bookingPage = pathname === "/book";
+  const brandStart = bookingPage ? 0 : slides.length * 800;
   const eligiblePage = pathname === "/" || pathname === "/book";
   const [visible, setVisible] = useState(false);
   const [preview, setPreview] = useState(false);
@@ -25,8 +26,6 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   const [active, setActive] = useState(0);
   const [run, setRun] = useState(0);
   const [reduced, setReduced] = useState(false);
-  const cycleRef = useRef<HTMLSpanElement>(null);
-  const [serviceWidth, setServiceWidth] = useState<number>();
 
   useLayoutEffect(() => {
     setVisible(false);
@@ -39,7 +38,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
     setReduced(reduce);
     if (previewEnabled && new URLSearchParams(window.location.search).get("introPreview") === "1") {
       setPreview(true);
-      setPlaying(bookingPage);
+      setPlaying(true);
       setVisible(true);
       return;
     }
@@ -63,43 +62,22 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
   useEffect(() => {
     if (!visible || !playing) return;
     const timer = window.setTimeout(() => {
-      if (preview && !bookingPage) { setPlaying(false); setActive(slides.length); }
-      else setVisible(false);
-    }, bookingPage ? 6350 : 13900);
+      setVisible(false);
+    }, brandStart + 5850);
     const dismiss = () => { if (!preview) setVisible(false); };
     window.addEventListener("keydown", dismiss, { once: true });
     return () => { window.clearTimeout(timer); window.removeEventListener("keydown", dismiss); };
-  }, [visible, playing, preview, run, bookingPage]);
-
-  useLayoutEffect(() => {
-    if (!visible || !bookingPage) return;
-    const cycle = cycleRef.current;
-    if (!cycle) return;
-    const words = Array.from(cycle.querySelectorAll<HTMLElement>(".intro-service-word"));
-    let current = 0;
-    const measure = () => setServiceWidth(words[current]?.offsetWidth);
-    measure();
-    const timers = words.slice(1).map((_, index) => window.setTimeout(() => {
-      current = index + 1;
-      measure();
-    }, (index + 1) * 800));
-    window.addEventListener("resize", measure);
-    document.fonts.ready.then(measure);
-    return () => {
-      timers.forEach(window.clearTimeout);
-      window.removeEventListener("resize", measure);
-    };
-  }, [visible, bookingPage, run]);
+  }, [visible, playing, preview, run, brandStart]);
 
   if (!eligiblePage || !visible) return null;
 
   return (
     <aside className="welcome-intro" aria-label="Website introduction" data-page={bookingPage ? "book" : "home"} data-mode={playing ? "playing" : "inspect"} data-preview={preview ? "true" : undefined} data-frame={active} data-transition="dissolve">
       <div key={run} className="intro-frames" aria-hidden="true">
-        {!bookingPage && slides.map(slide => (
-          <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo}>
-            <div className="intro-image"><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
-            <span className={`intro-slide-label ${taglineClassName}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span>
+        {!bookingPage && slides.map((slide, index) => (
+          <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
+            <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
+            <span className={`intro-slide-label ${taglineClassName}`}><span className="intro-slide-prefix">Your <span className="intro-product-life">Advisor</span><br />for</span><span className={`intro-product intro-product-${slide.photo}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span></span>
           </div>
         ))}
         <div className="intro-slide intro-brand">
@@ -114,7 +92,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
               </g>
               <path className="intro-coastline intro-coastline-north" pathLength="1" d={jamaicaOutline.north} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
               <path className="intro-coastline intro-coastline-south" pathLength="1" d={jamaicaOutline.south} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
-              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${(bookingPage ? 400 : 8400) + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
+              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${brandStart + 400 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
             <div className="intro-name-lockup">
 
@@ -128,16 +106,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, lifeCla
               </span>son</span>
             </div>
           </div>
-          <div className="intro-brand-signoff">
-            {bookingPage ? <p className={`intro-brand-tagline intro-advisor-cycle ${taglineClassName}`}>
-              <span className="intro-advisor-prefix">Your <span className="intro-agent">Advisor</span> for</span>{" "}
-              <span className="intro-service-cycle" ref={cycleRef} style={{ width: serviceWidth }}>
-                {["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life"].map((service, index) => (
-                  <em key={service} className={`intro-service-word intro-service-planning ${service === "Life" ? "intro-service-last" : ""} ${taglineClassName}`} style={{ animationDelay: `${index * 800}ms`, color: ["#ff9f8f", "#7cd8f3", "#d1b3ff", "#2ac880", "#8edbc7", "#edc66c"][index] }}>{service}{service === "Life" && <sup className="intro-service-trademark">™</sup>}</em>
-                ))}
-              </span>
-            </p> : <p className={`intro-brand-tagline ${taglineClassName}`}>Your <span className="intro-agent">agent</span> for <em className={lifeClassName}>life</em></p>}
-          </div>
+
           </div>
         </div>
       </div>

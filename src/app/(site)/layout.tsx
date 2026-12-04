@@ -94,7 +94,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
               <div className="header-brand-copy">
                 <span className={`brand-name ${wordmarkFont.className}`}>Joanson</span>
                 <span className={`header-brand-tagline ${taglineFont.className}`}>
-                  <BrandTagline />
+                  <BrandTagline cycle />
                 </span>
               </div>
             </Link>

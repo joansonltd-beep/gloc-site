@@ -1154,3 +1154,59 @@ body { background: #fff; }
 .intro-advisor-cycle .intro-service-cycle { overflow: visible; }
 
 .sabbath-not { font-weight: 900; text-decoration-line: underline; text-decoration-style: double; text-underline-offset: .16em; }
+
+/* Homepage photos advance every800ms, then reuse the booking brand sequence. */
+.welcome-intro[data-page="home"][data-mode="playing"] { animation-delay:10100ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-slide:not(.intro-brand) { animation-name:home-intro-photo; animation-duration:1000ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-image { animation-duration:1000ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-brand { animation:home-intro-brand 200ms ease 4000ms both; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-coastline,
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-logo path { animation-delay:4300ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-logo-colour { animation-delay:8150ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-jamaica>svg { animation-delay:4000ms; }
+.welcome-intro[data-mode="playing"] .intro-advisor-cycle { animation:none; opacity:1; }
+@keyframes home-intro-photo { 0% { opacity:0; } 20%,99.99% { opacity:1; } 100% { opacity:0; } }
+@keyframes home-intro-brand { from { opacity:0; } to { opacity:1; } }
+
+/* Header service loop: reserve the longest phrase so navigation stays still. */
+.header-advisor-tagline { display:inline-flex; align-items:baseline; white-space:nowrap; }
+.header-service-slot { display:inline-grid; text-align:left; margin-left:.25em; }
+.header-service-word { grid-area:1/1; opacity:0; visibility:hidden; transform:translateY(.35em); transition:opacity 300ms ease,transform 300ms ease,visibility 300ms; }
+.header-service-word[data-active="true"] { opacity:1; visibility:visible; transform:translateY(0); }
+.header-service-word sup { font-size:.85em; vertical-align:super; line-height:0; }
+.header-advisor-accent,.header-service-5 { color:#986e14; }
+.header-service-0 { color:#a74435; }.header-service-1 { color:#176a89; }.header-service-2 { color:#75509b; }.header-service-3 { color:#007242; }.header-service-4 { color:#267467; }
+@media(prefers-reduced-motion:reduce) { .header-service-word { transition:none; transform:none; } }
+
+
+.welcome-intro .intro-slide .intro-slide-label { display:block; font-size:clamp(36px,6vw,100px); max-width:94vw; text-align:center; }
+.intro-slide-prefix { display:block; margin-bottom:.2em; font:inherit; }
+@media(max-width:600px) { .welcome-intro .intro-slide .intro-slide-label { font-size:clamp(28px,8vw,48px); } }
+
+.intro-product-life { color:#edc66c; }
+.intro-product-health-doctor { color:#7cd8f3; }
+.intro-product-critical-illness-care { color:#ff9f8f; }
+.intro-product-pensions-couple { color:#d1b3ff; }
+.intro-product-group { color:#8edbc7; }
+
+/* Slightly quicker drawing, with the same post-draw flag reveal. */
+.welcome-intro[data-mode="playing"] .intro-coastline,
+.welcome-intro[data-mode="playing"] .intro-logo path { animation-duration:3200ms; }
+.welcome-intro[data-mode="playing"] .intro-parish { animation-duration:2900ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] { animation-delay:5600ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] { animation-delay:9600ms; }
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="book"][data-mode="playing"] .intro-logo-colour { animation-delay:3650ms; }
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-flag,
+.welcome-intro[data-page="home"][data-mode="playing"] .intro-logo-colour { animation-delay:7650ms; }
+
+/* Keep both people visible in the Health consultation on narrow screens. */
+.intro-slide-health-doctor .intro-image img { object-position:55% center; }
+@media(max-width:600px) { .intro-slide-health-doctor .intro-image img { object-fit:contain; } }
+
+/* Centre the visible tagline beneath Joanson, rather than its hidden options. */
+.header-brand-copy { justify-items:center; }
+.header-service-slot { position:relative; display:inline-block; }
+.header-service-word { position:absolute; left:0; top:0; }
+.header-service-word[data-active="true"] { position:relative; }
