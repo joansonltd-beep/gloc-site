@@ -1,0 +1,596 @@
+{
+  "2.2": {
+    "subheadline": "A term plan can match a 20, 25 or 30-year mortgage and help your family pay it after a valid claim. Applications are subject to the insurer’s approval."
+  },
+  "4.1": {
+    "problem": [
+      "Serious illness is not only a later-life risk. When it strikes young, there is usually no savings cushion and no sick leave long enough to cover recovery.",
+      "The gap is money to help with expenses after a qualifying diagnosis and an accepted claim."
+    ]
+  },
+  "4.6": {
+    "cards": [
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Entry to age 76. Pays 50% of the benefit on terminal illness once the plan has run 2 years. Applications are subject to the insurer’s acceptance and eligibility rules.",
+        "why": "early cash with the insurer’s approval.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Open to 75. Pays 50% of the death benefit on terminal illness after 2 years in force.",
+        "why": "early cash plus fast claims.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Applications considered subject to the insurer’s approval to 76.",
+        "why": "insurance for final expenses, subject to the plan’s benefits and conditions.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "5.1": {
+    "headline": "Ask about accident insurance with income benefits."
+  },
+  "6.3": {
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Contributions up to 20% of gross pay, tax deductible. Open to 63.",
+        "why": "the highest tax-advantaged contribution rate.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Equity-linked savings with life cover and optional indexation so contributions keep pace with inflation.",
+        "why": "savings you can reach as well as long-term growth.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Universal life built for goals including retirement. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": true
+      }
+    ]
+  },
+  "6.5": {
+    "cards": [
+      {
+        "heading": "JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "",
+        "text": "Open to new members up to 63. At retirement the fund buys an annuity, and part can be taken as a tax-free lump sum.",
+        "why": "a few more years of tax-deductible saving.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Lump sum deposit, rate guaranteed for each 3-month period, up to 75% of interest paid out at each review date.",
+        "why": "a place for the lump sum that pays interest.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Entry to age 75. Can be used to fund final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "6.6": {
+    "subheadline": "Retirement can last 20 years or more. Deposits with rates fixed for a stated period and flexible plans can form part of your retirement income plan.",
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "From J$50,000. Rate guaranteed for each 3-month period, up to 75% of interest paid out at each review date.",
+        "why": "predictable interest.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Entry to age 75, with funds for retirement income or final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Insurance protection for ages 61 to 75 with savings in Sagicor's funds.",
+        "why": "life cover with a fund attached.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "brochureValue": "Compare fixed-period interest rates and flexible investment options."
+  },
+  "7.2": {
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Universal life designed for goals such as a home deposit or education. No mortality charges taken from the funds and no policy fee. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "built for a named goal.",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "",
+        "text": "An education endowment for a child aged 1 to 15. Pays a lump sum at 18 (twice the sum insured if the child joined at 1 to 10), and the life cover rises five times at 18.",
+        "why": "tertiary fees funded.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life Vest",
+        "carrier": "JN Life",
+        "product": "JN Life Vest",
+        "risk": "",
+        "text": "Term life cover of J$5M or more for 10 to 30 years, with an option to add investment. Ages 18 to 65.",
+        "why": "large cover and savings in one plan.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "7.3": {
+    "brochureValue": "Compare investment funds and deposits with interest rates fixed for a stated period."
+  },
+  "7.5": {
+    "subheadline": "Compare deposits with interest rates fixed for a stated period and insurance with an investment element. Applications require the insurer’s approval; investment returns are not guaranteed.",
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "From J$50,000, rate guaranteed each 3 months, up to 75% of interest available at each review date, the rest added to your principal.",
+        "why": "income without selling units.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Entry to age 75, built for goals including retirement and final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "headline": "Review interest and access to your retirement savings."
+  },
+  "7.6": {
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Up to 75% of interest paid at each 3-month review date.",
+        "why": "regular, predictable interest.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Entry to age 75, can fund final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "no medical underwriting.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Insurance protection for ages 61 to 75 with savings in Sagicor's funds.",
+        "why": "a fund that also leaves cover behind.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "7.7": {
+    "cards": [
+      {
+        "heading": "Sagicor Life · Guaranteed Investor",
+        "carrier": "Sagicor Life",
+        "product": "Guaranteed Investor",
+        "risk": "",
+        "text": "Guaranteed-rate lump sum deposit from J$50,000.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Sagi-Gold Accumulator",
+        "carrier": "Sagicor Life",
+        "product": "Sagi-Gold Accumulator",
+        "risk": "",
+        "text": "Monthly contributions into a choice of Sagicor funds.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor",
+        "risk": "",
+        "text": "15-year endowment linked to the Blue Chip Fund. Ages 0 to 65.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Investor Plus",
+        "carrier": "Guardian Life",
+        "product": "Guardian Investor Plus",
+        "risk": "",
+        "text": "Universal life for set goals. Up to 75. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "",
+        "text": "Education endowment for a child aged 1 to 15.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "1.1": {
+    "cards": [
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "J$250K to J$5M of permanent cover. Premiums stop after 25 years and the cover stays in force. Claims paid within 48 hours of complete forms. Ages 18 to 75.",
+        "why": "a small sum insured suits a first salary, and premiums finish by your late 40s.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "J$1M to J$14M of cover with an investment premium into Guardian's funds. Ages 18 to 75.",
+        "why": "protection and a savings habit in one plan.",
+        "hidden": false,
+        "premiumCTA": true
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Cover from J$300K to J$5M, with 50% paid early on terminal illness after 2 years. Ages 18 to 76. Applications are subject to the insurer’s acceptance and eligibility rules.",
+        "why": "a path to cover if you have a health history.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "1.5": {
+    "cards": [
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Up to J$4M at 51 to 60 and J$2M at 61 to 65. Premiums stop after 25 years or at 85. Claims paid within 48 hours of complete forms.",
+        "why": "permanent cover that still issues at these ages.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Applications considered subject to the insurer’s approval, J$500K up to J$5M (J$2M from 65). Full cover on accidental death from day one, no premiums after 20 years, cover to age 100. Ages 18 to 76.",
+        "why": "simplified application requirements, subject to approval.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Estate protection with the sum insured paid at nearest age 100 if in force. Ages 35 to 70.",
+        "why": "larger cover for estate needs.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "reassurance": "A health history may still leave options to discuss; acceptance depends on the insurer. Plans with simplified application requirements are part of the comparison."
+  },
+  "1.6": {
+    "cards": [
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Applications considered subject to the insurer’s approval up to 76. Up to J$2M from age 65. No premiums after 20 years, cover to 100, full cover on accidental death from day one.",
+        "why": "an option to discuss at this age, subject to approval.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Burial plan up to age 76, from J$250K to J$5M at 66 to 76, with 50% paid on terminal illness after 2 years. Applications are subject to the insurer’s acceptance and eligibility rules.",
+        "why": "higher maximum cover with the insurer’s approval.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Up to J$1M at 66 to 75 (J$100K minimum from 71). Claims paid within 48 hours of complete forms.",
+        "why": "fast payment when your family needs it.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ],
+    "reassurance": "Ask about medical requirements, eligibility and policy conditions before applying.",
+    "subheadline": "Explore insurance for final expenses and the available payment terms. Applications are subject to the insurer’s approval and policy conditions."
+  },
+  "1.7": {
+    "cards": [
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Permanent cover from J$250K to J$5M, premiums for 25 years. Ages 18 to 75.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Guardian Lifesaver",
+        "carrier": "Guardian Life",
+        "product": "Guardian Lifesaver",
+        "risk": "",
+        "text": "J$1M to J$14M with investment premiums. Ages 18 to 75.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Ultra Lifeline",
+        "carrier": "Sagicor Life",
+        "product": "Ultra Lifeline",
+        "risk": "",
+        "text": "Pays on death or first diagnosis of 30 conditions. Ages 20 to 60.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Term for Life",
+        "carrier": "Sagicor Life",
+        "product": "Term for Life",
+        "risk": "",
+        "text": "Estate protection, sum insured paid at nearest age 100 if in force. Ages 35 to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Applications considered subject to the insurer’s approval. Ages 18 to 76.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "JN Life · JN Life COMFORT",
+        "carrier": "JN Life",
+        "product": "JN Life COMFORT",
+        "risk": "",
+        "text": "Burial plan. Ages 18 to 76. Applications are subject to the insurer’s acceptance and eligibility rules.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "2.6": {
+    "problem": [
+      "Most term plans close between 45 and 65. After that, the choice narrows to two Sagicor plans and JN Life's 5-year term.",
+      "If term cover is not available, plans with simplified application requirements can still cover final costs. Those are on the 66 or older life insurance page."
+    ]
+  },
+  "5.5": {
+    "cards": [
+      {
+        "heading": "Guardian Life · Guardian Angel",
+        "carrier": "Guardian Life",
+        "product": "Guardian Angel",
+        "risk": "",
+        "text": "Non-medical, entry to 70. Accidental disablement benefits, total and permanent disability, 10% in-hospital benefit after 7 days, 25% extra for injuries while belted, helmeted or on a scheduled flight.",
+        "why": "the broadest accident cover open at your age.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Sagicor Life · Purple Shield",
+        "carrier": "Sagicor Life",
+        "product": "Purple Shield",
+        "risk": "",
+        "text": "Accident benefits for issue ages up to 70: dismemberment, permanent disability, 10% after 7 days in hospital, up to 125% on accidental death.",
+        "why": "life and accident cover together.",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Guardian Life · Instant Coverage Plan",
+        "carrier": "Guardian Life",
+        "product": "Instant Coverage Plan",
+        "risk": "",
+        "text": "Applications considered subject to the insurer’s approval up to 76. Full sum assured on accidental death from day one.",
+        "why": "accidental death insurance, subject to approval and policy conditions.",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "5.6": {
+    "subheadline": "Ask about accident insurance options available at your age, including entry requirements and when benefits begin. Applications and claims are subject to the insurer’s approval.",
+    "reassurance": "A plan without a medical exam still has eligibility rules and requires the insurer’s approval."
+  },
+  "9.6": {
+    "reassurance": "Ask which medical requirements and eligibility rules apply before submitting an application.",
+    "subheadline": "Ask about plans with entry ages into the 70s and the health requirements that apply. Applications are subject to the insurer’s approval.",
+    "cards": [
+      {
+        "heading": "Final costs: Guardian Instant Coverage Plan or JN Life COMFORT",
+        "carrier": "",
+        "product": "Guardian Instant Coverage Plan or JN Life COMFORT",
+        "risk": "Final costs",
+        "text": "Entry to age 76, subject to the insurer’s approval and eligibility rules.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Accidents: Guardian Angel",
+        "carrier": "",
+        "product": "Guardian Angel",
+        "risk": "Accidents",
+        "text": "Non-medical, entry to 70.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Savings: Sagicor Guaranteed Investor",
+        "carrier": "",
+        "product": "Sagicor Guaranteed Investor",
+        "risk": "Savings",
+        "text": "Interest available at each 3-month review.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "9.5": {
+    "cards": [
+      {
+        "heading": "Final costs: Sagicor Purple Shield or Guardian Instant Coverage Plan",
+        "carrier": "",
+        "product": "Sagicor Purple Shield or Guardian Instant Coverage Plan",
+        "risk": "Final costs",
+        "text": "Purple Shield up to J$2M at 61 to 65. Instant Coverage applications are subject to the insurer’s approval and eligibility rules.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Serious illness: Sagicor Cancer Plus or Total Woman",
+        "carrier": "",
+        "product": "Sagicor Cancer Plus or Total Woman",
+        "risk": "Serious illness",
+        "text": "Open to 64 and 65.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Retirement income: Sagicor Guaranteed Investor",
+        "carrier": "",
+        "product": "Sagicor Guaranteed Investor",
+        "risk": "Retirement income",
+        "text": "Interest available at each review date.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "Medical bills: Guardian Individual Health",
+        "carrier": "",
+        "product": "Guardian Individual Health",
+        "risk": "Medical bills",
+        "text": "Entry ages to confirm.",
+        "why": "",
+        "hidden": true,
+        "premiumCTA": false
+      }
+    ]
+  }
+}

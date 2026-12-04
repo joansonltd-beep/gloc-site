@@ -150,3 +150,7 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Owner requested Advisor orange across branding and discreet About employment note. Sampled suppliedlogo dominantorangeRGB233,118,52/#e97634.
 - Sharedstatic/cyclingtaglines, loadingcaption andbookingbrandwordupdated; Lifecoloursretained. Fixedmain/footerblacktextoverrides; browserconfirmedallthreeAboutpageAdvisorinstancesorange.
 - About nowincludes P.S. I am employed with Bulwark Insurance Agency. outsidecollapsedbiography. TypeScriptpassed. Publishingrequestedsiteupdateunderexistingliveworkflow.
+
+## Guarantee wording approved and corrected
+- Owner approved guarantee-related review fixes, then clarified no insurance acceptance is guaranteed. Implemented unconditional-outcome replacements, insurer-approval conditions, removed guaranteed-issue/acceptance marketing promises, separated return/rate claims, qualified diagram labels.
+- Reproducible GUARANTEE-COPY-OVERRIDES.json applied after Health overrides by importer. Original source preserved. Details/sources/resolved-review notes in GUARANTEE-CHANGES-APPLIED.md. TypeScript and63route/formvalidation passed. Pending production verification.

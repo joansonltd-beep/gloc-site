@@ -13,7 +13,7 @@ export default function RemainingLandingDetails({pageId}:{pageId:string}) {
   if(tool[pageId])return <Link className="landing-related" href={`/tools#${tool[pageId][0]}`}>{tool[pageId][1]}</Link>;
   if(pageId==="5.1")return <ul className="landing-feature-strip">{["Weekly income","Hospital stay","Permanent injury"].map(label=><li key={label}><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg><span>{label}</span></li>)}</ul>;
   if(pageId==="6.5")return <ol className="landing-feature-strip"><li>Lump sum</li><li>Monthly income</li></ol>;
-  if(pageId==="7.3")return <div className="landing-split-bar" role="img" aria-label="Growth and Guaranteed"><span>Growth</span><span>Guaranteed</span></div>;
+  if(pageId==="7.3")return <div className="landing-split-bar" role="img" aria-label="Illustrative comparison of investment funds and fixed-period interest rates"><span>Investment funds</span><span>Fixed-period interest rate</span></div>;
   if(pageId==="8.1")return <section className="landing-extra"><h3>What you’ll need for a quote</h3><ul className="landing-quote-list"><li>Number of staff</li><li>Ages</li><li>Salaries</li></ul></section>;
   if(pageId==="9.5")return <section className="landing-extra"><h3>Retirement checklist</h3><ol className="health-retirement-timeline"><li>Before retirement</li><li>At retirement</li><li>After retirement</li></ol></section>;
   return null;

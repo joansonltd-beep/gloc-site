@@ -54,7 +54,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       </div>
     </section>
     <section className="landing-problem"><div className="landing-reading"><h2>{page.type==="health-insurance"?"Health Insurance":"The problem and the coverage gap"}</h2>{page.problem.map(p=><p key={p}>{p}</p>)}{page.type==="health-insurance"&&<HealthMembershipOptions onWhatsApp={()=>track("whatsapp_click",page.id)}/>}</div></section>
-    <section className="landing-solutions landing-wrap"><h2>{page.type==="health-insurance"?"Compare plan options":"Carrier and product options"}</h2>
+    <section className="landing-solutions landing-wrap"><p>Applications are subject to the insurer’s approval and eligibility rules. Benefits are payable only when the policy’s claim conditions are met.</p><h2>{page.type==="health-insurance"?"Compare plan options":"Carrier and product options"}</h2>
       {page.type==="health-insurance"&&page.id!=="3.5"&&<HealthLandingDetails pageId={page.id}/>}
       <div className={`landing-grid ${cards.length===4||cards.length===2?"landing-grid-two":""}`}>
         {cards.map((card,index)=><article className="landing-card" key={card.heading}>
@@ -81,6 +81,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       {page.type==="health-insurance"&&<HealthAdditionalOptions onWhatsApp={()=>track("whatsapp_click",page.id)}/>}
       {page.type==="critical-illness-insurance"&&<CriticalLandingDetails pageId={page.id}/>}
       <RemainingLandingDetails pageId={page.id}/>
+      {["retirement-planning","investments"].includes(page.type)&&<p className="landing-guarantee-note">Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed. A guaranteed interest rate applies only for the stated period and may change at renewal. Investment fund values can rise or fall. Withdrawals and surrender may involve charges or tax; ask about the terms before deciding.</p>}
     </section>
     <section className="landing-why landing-wrap">{headshot&&page.id!=="9.7"&&<Image src={headshot} alt="Joanson Baptiste James, Financial Advisor" width={88} height={88}/>}<div><h2>Why plan this with Joanson</h2><p>{page.why}</p></div></section>
     <section className="landing-brochure" id="brochure"><div className="landing-wrap landing-form-grid"><div><p className="landing-label">Request Brochure</p><h2>{page.brochureHeadline}</h2><p>{page.brochureValue}</p></div>

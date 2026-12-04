@@ -39,7 +39,7 @@
         "carrier": "JN Life",
         "product": "JN Life COMFORT",
         "risk": "",
-        "text": "Guaranteed issue cover from J$300K to J$5M, with 50% paid early on terminal illness after 2 years. Ages 18 to 76.",
+        "text": "Cover from J$300K to J$5M, with 50% paid early on terminal illness after 2 years. Ages 18 to 76. Applications are subject to the insurer’s acceptance and eligibility rules.",
         "why": "a path to cover if you have a health history.",
         "hidden": false,
         "premiumCTA": false
@@ -288,8 +288,8 @@
         "carrier": "Guardian Life",
         "product": "Instant Coverage Plan",
         "risk": "",
-        "text": "Accepted regardless of health, J$500K up to J$5M (J$2M from 65). Full cover on accidental death from day one, no premiums after 20 years, cover to age 100. Ages 18 to 76.",
-        "why": "certainty of acceptance.",
+        "text": "Applications considered subject to the insurer’s approval, J$500K up to J$5M (J$2M from 65). Full cover on accidental death from day one, no premiums after 20 years, cover to age 100. Ages 18 to 76.",
+        "why": "simplified application requirements, subject to approval.",
         "hidden": false,
         "premiumCTA": false
       },
@@ -317,7 +317,7 @@
     "discussHeadline": "Find out exactly what you qualify for",
     "discussBody": "Tell Joanson your age and any health history. He will tell you which plans accept you and how much cover each allows.",
     "message": "Hi Joanson, I'm between 56 and 65 and I'd like to know which life insurance plans I qualify for.",
-    "reassurance": "Health history does not rule you out. Guaranteed acceptance plans are part of the comparison.",
+    "reassurance": "A health history may still leave options to discuss; acceptance depends on the insurer. Plans with simplified application requirements are part of the comparison.",
     "layout": "- Hero photo: grandparents with grandchildren.\n- Three cards. Under the cards, a small two-column \"Maximum cover by age\" table with the caps listed above."
   },
   {
@@ -328,7 +328,7 @@
     "typeLabel": "Life insurance",
     "title": "Life insurance · 66 or older",
     "headline": "You can still put cover in place at 66 and beyond.",
-    "subheadline": "Plans that accept you regardless of health, with premiums that stop, so your children never carry the cost of your final arrangements.",
+    "subheadline": "Explore insurance for final expenses and the available payment terms. Applications are subject to the insurer’s approval and policy conditions.",
     "primaryCTA": "Learn More",
     "problem": [
       "Many retirees assume they are too old for life insurance. Several plans in Jamaica accept new applicants up to 75 or 76.",
@@ -340,8 +340,8 @@
         "carrier": "Guardian Life",
         "product": "Instant Coverage Plan",
         "risk": "",
-        "text": "Accepted regardless of health up to 76. Up to J$2M from age 65. No premiums after 20 years, cover to 100, full cover on accidental death from day one.",
-        "why": "the most certain route to cover at this age.",
+        "text": "Applications considered subject to the insurer’s approval up to 76. Up to J$2M from age 65. No premiums after 20 years, cover to 100, full cover on accidental death from day one.",
+        "why": "an option to discuss at this age, subject to approval.",
         "hidden": false,
         "premiumCTA": false
       },
@@ -350,8 +350,8 @@
         "carrier": "JN Life",
         "product": "JN Life COMFORT",
         "risk": "",
-        "text": "Guaranteed issue burial plan up to age 76, from J$250K to J$5M at 66 to 76, with 50% paid on terminal illness after 2 years.",
-        "why": "higher maximum cover with guaranteed acceptance.",
+        "text": "Burial plan up to age 76, from J$250K to J$5M at 66 to 76, with 50% paid on terminal illness after 2 years. Applications are subject to the insurer’s acceptance and eligibility rules.",
+        "why": "higher maximum cover with the insurer’s approval.",
         "hidden": false,
         "premiumCTA": false
       },
@@ -379,7 +379,7 @@
     "discussHeadline": "Talk it over with Joanson, with family if you like",
     "discussBody": "You are welcome to bring a son or daughter to the review. Joanson explains each plan so everyone understands what is in place.",
     "message": "Hi Joanson, I'm 66 or older and I'd like to know which life insurance plans I can get.",
-    "reassurance": "You will not be asked for a medical exam for the guaranteed acceptance plans.",
+    "reassurance": "Ask about medical requirements, eligibility and policy conditions before applying.",
     "layout": "- Hero photo: a retired couple at home.\n- Body text at 18px minimum on this page. Buttons full width on mobile. The Call button sits first on mobile for this age band."
   },
   {
@@ -442,7 +442,7 @@
         "carrier": "Guardian Life",
         "product": "Instant Coverage Plan",
         "risk": "",
-        "text": "Accepted regardless of health. Ages 18 to 76.",
+        "text": "Applications considered subject to the insurer’s approval. Ages 18 to 76.",
         "why": "",
         "hidden": false,
         "premiumCTA": false
@@ -452,7 +452,7 @@
         "carrier": "JN Life",
         "product": "JN Life COMFORT",
         "risk": "",
-        "text": "Guaranteed issue burial plan. Ages 18 to 76.",
+        "text": "Burial plan. Ages 18 to 76. Applications are subject to the insurer’s acceptance and eligibility rules.",
         "why": "",
         "hidden": false,
         "premiumCTA": false
@@ -547,7 +547,7 @@
     "typeLabel": "Term insurance",
     "title": "Term insurance · 26 to 35",
     "headline": "Match your cover to your mortgage.",
-    "subheadline": "If you're signing for a home, a term plan can run for the same 20, 25 or 30 years, so the house stays with your family whatever happens.",
+    "subheadline": "A term plan can match a 20, 25 or 30-year mortgage and help your family pay it after a valid claim. Applications are subject to the insurer’s approval.",
     "primaryCTA": "Learn More",
     "problem": [
       "Mortgage creditor cover pays the lender, not your family, and it shrinks as the loan reduces. Your partner still needs income for childcare, school and daily living.",
@@ -810,7 +810,7 @@
     "primaryCTA": "Learn More",
     "problem": [
       "Most term plans close between 45 and 65. After that, the choice narrows to two Sagicor plans and JN Life's 5-year term.",
-      "If term cover is not available, guaranteed acceptance plans can still cover final costs. Those are on the 66 or older life insurance page."
+      "If term cover is not available, plans with simplified application requirements can still cover final costs. Those are on the 66 or older life insurance page."
     ],
     "cards": [
       {
@@ -1455,7 +1455,7 @@
     "primaryCTA": "Learn More",
     "problem": [
       "Serious illness is not only a later-life risk. When it strikes young, there is usually no savings cushion and no sick leave long enough to cover recovery.",
-      "The gap is cash in hand the moment a diagnosis is confirmed."
+      "The gap is money to help with expenses after a qualifying diagnosis and an accepted claim."
     ],
     "cards": [
       {
@@ -1784,8 +1784,8 @@
         "carrier": "JN Life",
         "product": "JN Life COMFORT",
         "risk": "",
-        "text": "Guaranteed issue to 76. Pays 50% of the benefit on terminal illness once the plan has run 2 years.",
-        "why": "early cash with guaranteed acceptance.",
+        "text": "Entry to age 76. Pays 50% of the benefit on terminal illness once the plan has run 2 years. Applications are subject to the insurer’s acceptance and eligibility rules.",
+        "why": "early cash with the insurer’s approval.",
         "hidden": false,
         "premiumCTA": false
       },
@@ -1804,8 +1804,8 @@
         "carrier": "Guardian Life",
         "product": "Instant Coverage Plan",
         "risk": "",
-        "text": "Accepted regardless of health to 76.",
-        "why": "final costs covered whatever your medical history.",
+        "text": "Applications considered subject to the insurer’s approval to 76.",
+        "why": "insurance for final expenses, subject to the plan’s benefits and conditions.",
         "hidden": false,
         "premiumCTA": false
       }
@@ -1927,7 +1927,7 @@
     "ageLabel": "18 to 25",
     "typeLabel": "Personal accident",
     "title": "Personal accident · 18 to 25",
-    "headline": "An accident can stop your pay. This keeps it coming.",
+    "headline": "Ask about accident insurance with income benefits.",
     "subheadline": "Personal accident cover pays weekly income while you recover, plus lump sums for serious injury. It is sold in units, so you choose the level that fits your budget.",
     "primaryCTA": "Learn More",
     "problem": [
@@ -2207,8 +2207,8 @@
         "carrier": "Guardian Life",
         "product": "Instant Coverage Plan",
         "risk": "",
-        "text": "Accepted regardless of health up to 76. Full sum assured on accidental death from day one.",
-        "why": "accidental death cover with certain acceptance.",
+        "text": "Applications considered subject to the insurer’s approval up to 76. Full sum assured on accidental death from day one.",
+        "why": "accidental death insurance, subject to approval and policy conditions.",
         "hidden": false,
         "premiumCTA": false
       }
@@ -2237,7 +2237,7 @@
     "typeLabel": "Personal accident",
     "title": "Personal accident · 66 or older",
     "headline": "Accident cover after 65, while you stay active.",
-    "subheadline": "Guardian Angel accepts new applicants up to 70, with no medical exam. After 70, a guaranteed acceptance plan still pays in full on accidental death from day one.",
+    "subheadline": "Ask about accident insurance options available at your age, including entry requirements and when benefits begin. Applications and claims are subject to the insurer’s approval.",
     "primaryCTA": "Learn More",
     "problem": [
       "Accident benefits on most plans stop for new applicants at 70. Between 66 and 70 there is still a choice. After 70, cover focuses on accidental death."
@@ -2287,7 +2287,7 @@
     "discussHeadline": "Get a straight answer from Joanson",
     "discussBody": "Share your age. Joanson tells you which plans you can enter and what each pays.",
     "message": "Hi Joanson, I'm 66 or older and I'd like accident cover.",
-    "reassurance": "Guardian Angel is non-medical, and the Instant Coverage Plan accepts you regardless of health.",
+    "reassurance": "A plan without a medical exam still has eligibility rules and requires the insurer’s approval.",
     "layout": "- Hero photo: a retiree gardening or walking.\n- Three cards. Body text at 18px minimum and Call button first on mobile."
   },
   {
@@ -2525,7 +2525,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue universal life built for goals including retirement. ",
+        "text": "Universal life built for goals including retirement. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "no medical underwriting.",
         "hidden": false,
         "premiumCTA": true
@@ -2649,7 +2649,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue up to 75. Can be used to fund final expenses.",
+        "text": "Entry to age 75. Can be used to fund final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "no medical underwriting.",
         "hidden": false,
         "premiumCTA": false
@@ -2679,7 +2679,7 @@
     "typeLabel": "Retirement planning",
     "title": "Retirement planning · 66 or older",
     "headline": "Keep your savings earning through retirement.",
-    "subheadline": "Retirement can last 20 years or more. Guaranteed-rate deposits and flexible plans help your money last as long as you need it.",
+    "subheadline": "Retirement can last 20 years or more. Deposits with rates fixed for a stated period and flexible plans can form part of your retirement income plan.",
     "primaryCTA": "Learn More",
     "problem": [
       "Money left in a savings account loses value to inflation. Money placed in volatile funds can fall when you need it.",
@@ -2701,7 +2701,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue up to 75, with funds for retirement income or final expenses.",
+        "text": "Entry to age 75, with funds for retirement income or final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "no medical underwriting.",
         "hidden": false,
         "premiumCTA": false
@@ -2719,7 +2719,7 @@
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
     "brochureHeadline": "Get the brochures for retirees",
-    "brochureValue": "Compare guaranteed and flexible options.",
+    "brochureValue": "Compare fixed-period interest rates and flexible investment options.",
     "options": [
       "Sagicor Guaranteed Investor",
       "Guardian Investor Plus",
@@ -2898,7 +2898,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue universal life designed for goals such as a home deposit or education. No mortality charges taken from the funds and no policy fee.",
+        "text": "Universal life designed for goals such as a home deposit or education. No mortality charges taken from the funds and no policy fee. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "built for a named goal.",
         "hidden": false,
         "premiumCTA": true
@@ -2988,7 +2988,7 @@
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
     "brochureHeadline": "Get the wealth-building brochures",
-    "brochureValue": "Compare growth funds and guaranteed deposits.",
+    "brochureValue": "Compare investment funds and deposits with interest rates fixed for a stated period.",
     "options": [
       "Sagicor Sagi-Gold Accumulator",
       "Guardian Investor",
@@ -3071,8 +3071,8 @@
     "ageLabel": "56 to 65",
     "typeLabel": "Investments",
     "title": "Investments · 56 to 65",
-    "headline": "Keep your capital safe and earning.",
-    "subheadline": "Guaranteed-rate deposits with interest you can draw, plus a guaranteed issue plan that needs no medical.",
+    "headline": "Review interest and access to your retirement savings.",
+    "subheadline": "Compare deposits with interest rates fixed for a stated period and insurance with an investment element. Applications require the insurer’s approval; investment returns are not guaranteed.",
     "primaryCTA": "Learn More",
     "problem": [
       "Large balances left in volatile funds near retirement put your income at risk. Leaving them in a current account loses value to inflation.",
@@ -3094,7 +3094,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue to 75, built for goals including retirement and final expenses.",
+        "text": "Entry to age 75, built for goals including retirement and final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "no medical underwriting.",
         "hidden": false,
         "premiumCTA": false
@@ -3144,7 +3144,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue to 75, can fund final expenses.",
+        "text": "Entry to age 75, can fund final expenses. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "no medical underwriting.",
         "hidden": false,
         "premiumCTA": false
@@ -3225,7 +3225,7 @@
         "carrier": "Guardian Life",
         "product": "Guardian Investor Plus",
         "risk": "",
-        "text": "Guaranteed issue universal life for set goals. Up to 75.",
+        "text": "Universal life for set goals. Up to 75. Applications are subject to the insurer’s acceptance and eligibility rules. Investment returns are not guaranteed.",
         "why": "",
         "hidden": false,
         "premiumCTA": false
@@ -4018,7 +4018,7 @@
         "carrier": "",
         "product": "Sagicor Purple Shield or Guardian Instant Coverage Plan",
         "risk": "Final costs",
-        "text": "Purple Shield up to J$2M at 61 to 65. Instant Coverage accepts any health.",
+        "text": "Purple Shield up to J$2M at 61 to 65. Instant Coverage applications are subject to the insurer’s approval and eligibility rules.",
         "why": "",
         "hidden": false,
         "premiumCTA": false
@@ -4080,7 +4080,7 @@
     "typeLabel": "Help choosing insurance",
     "title": "Help choosing insurance · 66 or older",
     "headline": "Clear answers on what cover is still available to you.",
-    "subheadline": "Several plans accept new applicants into your 70s, some regardless of health. Joanson tells you exactly which ones apply.",
+    "subheadline": "Ask about plans with entry ages into the 70s and the health requirements that apply. Applications are subject to the insurer’s approval.",
     "primaryCTA": "Learn More",
     "problem": [
       "Retirees are often told they are too old for insurance. That is not true for every plan.",
@@ -4092,7 +4092,7 @@
         "carrier": "",
         "product": "Guardian Instant Coverage Plan or JN Life COMFORT",
         "risk": "Final costs",
-        "text": "Guaranteed acceptance to 76.",
+        "text": "Entry to age 76, subject to the insurer’s approval and eligibility rules.",
         "why": "",
         "hidden": false,
         "premiumCTA": false
@@ -4132,7 +4132,7 @@
     "discussHeadline": "Talk it over with Joanson, with family if you like",
     "discussBody": "You are welcome to bring a son, daughter or trusted friend to the review.",
     "message": "Hi Joanson, I'm 66 or older and I'd like help choosing insurance.",
-    "reassurance": "No medical exam for the guaranteed acceptance plans.",
+    "reassurance": "Ask which medical requirements and eligibility rules apply before submitting an application.",
     "layout": "- Hero photo: a retiree with an adult child at home.\n- Three cards. Body text at 18px minimum. On mobile, Call sits first, then Book, then WhatsApp."
   },
   {

@@ -12,7 +12,7 @@ export function criticalAgeTag(pageId:string, text:string) {
   return null;
 }
 export default function CriticalLandingDetails({pageId}:{pageId:string}) {
-  if(pageId==="4.1") return <section className="critical-payment-steps"><h3>Lump sum, paid to you</h3><ol>{["Diagnosis","Claim","Cash"].map((label,index)=><li key={label}><svg viewBox="0 0 36 40" width="36" height="40" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">{index===0?<><path d="M10 4v14a8 8 0 0 0 16 0V4M7 4h6M23 4h6M18 26v4a6 6 0 0 0 12 0"/><circle cx="30" cy="25" r="3"/></>:index===1?<><path d="M8 6h20v30H8zM14 3h8v6h-8zM12 17h12M12 23h12M12 29h8"/></>:<><rect x="3" y="10" width="30" height="20"/><circle cx="18" cy="20" r="6"/><path d="M7 15h3M26 25h3"/></>}</svg><span>{label}</span></li>)}</ol></section>;
+  if(pageId==="4.1") return <section className="critical-payment-steps"><h3>Lump sum, paid to you</h3><ol>{["Qualifying diagnosis","Claim assessment","Payment if approved"].map((label,index)=><li key={label}><svg viewBox="0 0 36 40" width="36" height="40" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">{index===0?<><path d="M10 4v14a8 8 0 0 0 16 0V4M7 4h6M23 4h6M18 26v4a6 6 0 0 0 12 0"/><circle cx="30" cy="25" r="3"/></>:index===1?<><path d="M8 6h20v30H8zM14 3h8v6h-8zM12 17h12M12 23h12M12 29h8"/></>:<><rect x="3" y="10" width="30" height="20"/><circle cx="18" cy="20" r="6"/><path d="M7 15h3M26 25h3"/></>}</svg><span>{label}</span></li>)}</ol></section>;
   if(pageId==="4.3") return <p className="critical-income-formula">Monthly costs × months of recovery = cover needed</p>;
   if(pageId==="4.7") return <Link className="landing-related" href="/tools#critical-illness">Critical Illness Costs calculator</Link>;
   return null;
