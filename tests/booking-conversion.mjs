@@ -40,6 +40,11 @@ try {
 }
 const page = fs.readFileSync('src/app/(site)/book/page.tsx','utf8');
 assert.ok(!page.includes('AdsConversion'));
-assert.ok(page.includes(`conversionSendTo="${destination}"`));
+const destinationExpression = page.match(/conversionSendTo=\{([^}]+)\}/)?.[1];
+assert.ok(destinationExpression);
+const configuredDestination = new Function('process', 'return '+destinationExpression);
+assert.equal(configuredDestination({env:{VERCEL_ENV:'production'}}),destination);
+assert.equal(configuredDestination({env:{VERCEL_ENV:'preview'}}),undefined);
+assert.equal(configuredDestination({env:{}}),undefined);
 assert.ok(!fs.existsSync('src/components/AdsConversion.tsx'));
 console.log('Passed booking conversion checks: transaction ID, duplicate suppression across remounts, delayed tag initialization, blocked storage and analytics failure isolation.');
