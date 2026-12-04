@@ -62,3 +62,7 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - TypeScript passed. Browser verified home photo delays0/.8/1.6/2.4/3.2seconds, brand starts4seconds, page reveals after intro; landing hero contains only Learn More.
 
 - Final code preview deployment succeeded for022c176: https://gloc-site-neh4i1r9k-gloc-s-projects1.vercel.app . Includes width fix, removed early brochure button and faster matching homepage intro. Production unchanged.
+
+## Selector-only navigation
+- Owner requests new landing pages only through homepage selector. Removed cross-links from Life1.3 toTerm2.3 andTerm2.6 toLife1.6. No header/footer/catalogue links or sitemap entries exist for these landing routes. Existing noindex retained. URLs remain directly accessible if known/shared; this is navigation visibility, not authentication.
+- TypeScript and14-route landing validation passed.
