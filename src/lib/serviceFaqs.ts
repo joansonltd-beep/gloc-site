@@ -3,7 +3,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     { question: "What does ‘cover’ mean?", answer: "‘Cover’ means the protection an insurance policy provides. It describes the events or expenses the policy can pay for, how much it may pay and the conditions that apply. When a policy states an amount of cover, that is an insured amount or benefit limit, not a promise to pay for every situation. For example, life insurance can pay a benefit when the insured person dies, while health insurance can help pay eligible medical bills. You may see the word in an insurer’s brochure or policy document." },
     {
       "question": "How much life insurance do I need?",
-      "answer": "Add up what your family would need if your income stopped: debts such as a mortgage or car loan, school fees, funeral costs and enough to pay for household bills for the years they would depend on you. Take away savings and any insurance you already have, excluding group insurance from work. What is left is the gap to fill. The life insurance calculator gives you a first figure. Then start a conversation so we can go through it together and you know exactly where you stand.",
+      "answer": "Add up what your family would need if your income stopped: debts such as a car loan, school fees, funeral costs and enough to pay for utilities and other household bills for the years they would depend on you. Take away savings and any insurance you already have, excluding group insurance from work. What is left is the gap to fill. The life insurance calculator gives you a first figure. Then start a conversation so we can go through it together and you know exactly where you stand.",
       "links": [
         {
           "label": "Life insurance needs calculator",
@@ -117,7 +117,7 @@ export const SERVICE_FAQS: Record<string, { question: string; answer: string; li
     },
     {
       "question": "How is the benefit paid?",
-      "answer": "As a single cash payment once the claim is approved. It is paid to you, and you decide how to use it. People use it for treatment costs, overseas care, the mortgage or rent, or to replace income while they recover."
+      "answer": "As a single cash payment once the claim is approved. It is paid to you, and you decide how to use it. People use it for treatment costs, overseas care, rent, car loan payments, utilities or other bills while they recover."
     },
     {
       "question": "What are waiting and survival periods?",

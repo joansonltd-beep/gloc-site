@@ -165,7 +165,7 @@
     "options": [
       "A parent or relative handled these arrangements",
       "I may have had coverage through a previous employer",
-      "I may have had coverage connected to a loan or mortgage",
+      "I may have had coverage connected to a car loan or another loan",
       "I remember payments but do not know what they covered",
       "I cannot remember whether a policy was ever started",
       "Other",
@@ -204,7 +204,7 @@
     "options": [
       "I may have coverage through my employer",
       "I may be covered under a family member’s policy",
-      "I may have insurance connected to a loan, mortgage or credit card",
+      "I may have insurance connected to a car loan, another loan or a credit card",
       "I have policy documents but do not know whether the coverage is active",
       "I remember arranging insurance but do not know its current status",
       "Other",

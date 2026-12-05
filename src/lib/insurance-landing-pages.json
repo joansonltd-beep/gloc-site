@@ -11,7 +11,7 @@
     "primaryCTA": "Learn More",
     "problem": [
       "Most people under 25 have no life cover beyond a small group benefit at work, if that. A funeral, a co-signed loan or a student loan can fall straight to parents.",
-      "Cover bought young is assessed on younger health. Waiting until a mortgage or a baby arrives often means paying more for the same protection."
+      "Cover bought young is assessed on younger health. Waiting until you have more bills or a growing family can mean paying more for the same protection."
     ],
     "cards": [
       {
@@ -69,10 +69,10 @@
     "typeLabel": "Life insurance",
     "title": "Life insurance · 26 to 35",
     "headline": "Your family's plans shouldn't rest on one paycheque.",
-    "subheadline": "A wedding, a baby, a mortgage. If your income stopped, how long would your household manage? Life cover with living benefits closes that gap.",
+    "subheadline": "Car loan payments, utilities and a growing family. If your income stopped, how long would your household manage? Life cover with living benefits closes that gap.",
     "primaryCTA": "Learn More",
     "problem": [
-      "This is the age when people take on the most obligations at once: a mortgage, childcare and a partner who plans around two incomes. A group life benefit at work usually covers a year or two of salary and ends when the job ends.",
+      "This is the age when people take on the most obligations at once: car loan payments, childcare, utilities and a partner who plans around two incomes. A group life benefit at work usually covers a year or two of salary and ends when the job ends.",
       "The gap is income replacement for the years your children depend on you, plus money for school fees that does not depend on you being there."
     ],
     "cards": [
@@ -129,7 +129,7 @@
     ],
     "brochureButton": "Send me the brochures",
     "discussHeadline": "Plan your family's cover with Joanson",
-    "discussBody": "Bring your partner. Joanson maps your mortgage, income and children's needs, then shows which plan covers which risk.",
+    "discussBody": "Bring your partner. Joanson reviews your bills, income and children's needs, then shows which plan covers which risk.",
     "message": "Hi Joanson, I'm between 26 and 35 and I'd like to look at life insurance for my family.",
     "reassurance": "You get a clear comparison first. Nothing is signed until you both agree.",
     "layout": "- Hero photo: a young couple with a baby at home.\n- Four cards in a 2 x 2 grid on desktop. Put a small \"For mothers\" tag on Total Woman and \"For your child\" on Achiever."
@@ -141,11 +141,11 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Life insurance",
     "title": "Life insurance · 36 to 45",
-    "headline": "Make sure the mortgage and school fees outlast any surprise.",
-    "subheadline": "Your family's lifestyle is built on your income. Life cover sized to your mortgage and your children's years at home keeps that lifestyle in place.",
+    "headline": "Help your family keep up with bills and school fees.",
+    "subheadline": "Your family relies on your income. Life insurance can help them with car loan payments, utilities, school fees and other bills when you die, subject to the policy’s conditions.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Many people at this stage bought a small policy years ago and never updated it. The mortgage balance, school fees and living costs have all grown since then.",
+      "Many people at this stage bought a small policy years ago and never updated it. Car loan payments, school fees, utilities and other living costs may have changed since then.",
       "The gap is usually the difference between that old policy and what your family would need to stay in the home and keep the children in school."
     ],
     "cards": [
@@ -393,7 +393,7 @@
     "subheadline": "Whether you are starting out, raising a family or planning your legacy, there is a plan that protects the people who depend on you.",
     "primaryCTA": "Learn More",
     "problem": [
-      "The right life plan depends on what you need it to do: pay off a mortgage, replace income, fund education or settle final costs. Each plan also has its own age window.",
+      "The right life plan depends on what you need it to do: help with bills and debts, replace income, fund education or settle final costs. Each plan also has its own age window.",
       "The gap for most people is cover that was right years ago but no longer matches their life."
     ],
     "cards": [
@@ -1574,11 +1574,11 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Critical illness insurance",
     "title": "Critical illness insurance · 36 to 45",
-    "headline": "If illness stops your income, your mortgage won't stop.",
+    "headline": "If illness stops your income, your bills won't stop.",
     "subheadline": "A critical illness lump sum keeps the household running while you focus on recovery. Some plans pay again if the illness returns.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Treatment for cancer or a heart condition can mean months away from work. Sick leave runs out and the mortgage, school fees and bills continue.",
+      "Treatment for cancer or a heart condition can mean months away from work. Sick leave can run out while car loan payments, utilities and school fees continue.",
       "The gap is enough cash to replace income for the length of a typical recovery."
     ],
     "cards": [
@@ -2434,7 +2434,7 @@
     "subheadline": "If your employer offers no pension, or you work for yourself, a personal retirement scheme gives you the same tax advantages.",
     "primaryCTA": "Learn More",
     "problem": [
-      "At this age, a mortgage and children compete with retirement for every dollar. Retirement often gets pushed back.",
+      "At this age, bills and the cost of raising children can leave less money for retirement. Retirement often gets pushed back.",
       "The gap is a pension habit started while compounding still has 30 years or more to work."
     ],
     "cards": [
@@ -2947,11 +2947,11 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Investments",
     "title": "Investments · 36 to 45",
-    "headline": "Build wealth beside the mortgage, not after it.",
+    "headline": "Build savings while keeping up with your bills.",
     "subheadline": "Combine growth funds with guaranteed-rate deposits, so part of your money grows and part stays steady.",
     "primaryCTA": "Learn More",
     "problem": [
-      "Many people at this stage wait until the mortgage is paid before investing. That can mean losing 15 or 20 years of growth.",
+      "Car loan payments, utilities and other bills can make it hard to start saving or investing. A plan needs to account for those costs and what you can afford to set aside.",
       "The gap is a balanced mix that grows while keeping some money accessible and steady."
     ],
     "cards": [
@@ -3786,7 +3786,7 @@
     "typeLabel": "Help choosing insurance",
     "title": "Help choosing insurance · 26 to 35",
     "headline": "Getting married or starting a family? Here's what to protect first.",
-    "subheadline": "A mortgage, a baby and two careers bring new risks. Joanson maps each one to the plan that covers it, so you buy only what you need.",
+    "subheadline": "Bills, a growing family and two careers bring new financial responsibilities. Joanson maps each one to the plan that covers it, so you buy only what you need.",
     "primaryCTA": "Learn More",
     "problem": [
       "Couples often hold whatever cover came with their jobs, plus an old policy bought years ago. Few have looked at it as a household.",

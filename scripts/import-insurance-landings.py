@@ -56,6 +56,12 @@ if guarantee_overrides.exists():
  overrides=json.loads(guarantee_overrides.read_text(encoding='utf-8'))
  for page in pages:
   if page['id'] in overrides:page.update(overrides[page['id']])
+# General household wording uses bills; mortgage-specific term descriptions remain.
+audience_overrides=Path('docs/landing-pages/AUDIENCE-COPY-OVERRIDES.json')
+if audience_overrides.exists():
+ overrides=json.loads(audience_overrides.read_text(encoding='utf-8'))
+ for page in pages:
+  if page['id'] in overrides:page.update(overrides[page['id']])
 Path('src/lib/insurance-landing-pages.json').write_text(json.dumps(pages,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
 print('Generated',len(pages),'pages,',sum(len(p['cards']) for p in pages),'cards')
 for p in pages:
