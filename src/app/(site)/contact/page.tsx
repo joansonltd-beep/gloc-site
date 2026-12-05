@@ -5,9 +5,9 @@ import { buildWhatsAppLink } from "@/config/site";
 import { getSiteSettings } from "@/lib/siteData";
 import { Chat, Mobile } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Joanson | Financial Advisor Jamaica",
+  title: "Contact Me in Jamaica",
   description:
-    "Contact Joanson “Joey” Baptiste James for independent insurance guidance across Jamaica. Call me, message me on WhatsApp or start a conversation.",
+    "Contact Joanson “Joey” Baptiste James for insurance guidance across Jamaica. Call me, message me on WhatsApp or start a conversation.",
   alternates: { canonical: "/contact" },
 });
 export default async function ContactPage() {

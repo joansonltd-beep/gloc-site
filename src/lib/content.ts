@@ -281,7 +281,7 @@ export const LINE_DETAILS: LineDetail[] = [
     slug: "life-insurance",
     clusterKey: "protect",
     title: "Life Insurance",
-    tagline: "Help your family meet everyday commitments, education costs and debts when you die. Compare life insurance options in Jamaica with independent guidance along the way.",
+    tagline: "Help your family meet everyday commitments, education costs and debts when you die. Compare life insurance options in Jamaica with clear guidance along the way.",
     what: ["Life insurance can provide a payment to your chosen beneficiaries if the policy conditions are met. We can compare insurance amounts, policy duration, exclusions and premiums across insurer options."],
     why: [
       "Review who depends on your income.",

@@ -23,10 +23,10 @@ export default function BrandTagline({ cycle = false, intro = false }: { cycle?:
     media.addEventListener("change", restart);
     return () => { clearTimeout(timer); media.removeEventListener("change", restart); };
   }, [cycle, intro]);
-  if (!cycle) return <>Your <span className="header-advisor-accent">Advisor</span> for <em className="brand-tagline-life">Life<sup>™</sup></em></>;
+  if (!cycle) return <>Your <span className="header-advisor-accent">Financial Advisor</span> for <em className="brand-tagline-life">Life<sup>™</sup></em></>;
   return <span className="header-advisor-tagline">
-    <span className="sr-only">Your Advisor for Life™</span>
-    <span aria-hidden="true">Your <span className="header-advisor-accent">Advisor</span> for{" "}</span>
+    <span className="sr-only">Your Financial Advisor for Life™</span>
+    <span aria-hidden="true">Your <span className="header-advisor-accent">Financial Advisor</span> for{" "}</span>
     <span className="header-service-slot" aria-hidden="true">
       {services.map((service, index) => <span key={service} className={`header-service-word header-service-${index}`} data-active={index === active}>{service}{index === 5 && <sup>™</sup>}</span>)}
     </span>

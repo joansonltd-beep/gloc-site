@@ -13,7 +13,8 @@ for(const product of catalogue.products){
    assert(document.kind && document.title);
    assert(!/brochure/i.test(document.kind) || /brochure|leaflet/i.test(document.title));
    if(document.file.startsWith('/')){
-     const file='public'+document.file;assert(existsSync(file),file);
+     // Brochures live under private/ (served on request), not in public/.
+     const file='private'+document.file;assert(existsSync(file),file);
      assert.equal(readFileSync(file).subarray(0,5).toString(),'%PDF-');
    }
  }

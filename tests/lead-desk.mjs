@@ -9,6 +9,7 @@ let signed=false, saved, etag, signedOut=false;
 class Conflict extends Error {}
 const authenticated=async()=>signed;
 const sameOrigin=r=>r.headers.get('origin')===new URL(r.url).origin;
+const withinRateLimit=async()=>true;
 const logout=async()=>{signed=false;signedOut=true;return new Response()};
 const readDocument=async(path,initial)=>{if(path!=='dashboard/lead-desk-v1.json')throw Error('Unexpected storage path');return {value:saved??initial,etag}};
 const writeDocument=async(path,value,expected)=>{if(path!=='dashboard/lead-desk-v1.json'||expected!==etag)throw new Conflict();saved=value;etag=String(Number(etag??0)+1)};

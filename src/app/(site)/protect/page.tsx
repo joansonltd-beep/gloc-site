@@ -6,7 +6,7 @@ import ClusterHub from "@/components/ClusterHub";
 import { getCluster, getLines } from "@/lib/siteData";
 export const metadata: Metadata = pageMetadata({
   title: "Life and Health Insurance Jamaica",
-  description: "Compare life, health, critical illness and personal accident insurance with independent guidance from Joanson “Joey” Baptiste James in Jamaica.",
+  description: "Compare life, health, critical illness and personal accident insurance with clear guidance from Joanson “Joey” Baptiste James in Jamaica.",
   alternates: { canonical: "/protect" },
 });
 export default async function ProtectPage() {

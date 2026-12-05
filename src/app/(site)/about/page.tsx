@@ -8,7 +8,7 @@ import LearnMore from "@/components/LearnMore";
 import { getAbout, getSiteSettings } from "@/lib/siteData";
 
 export const metadata: Metadata = pageMetadata({
-  title: "About Joanson | Financial Advisor Jamaica",
+  title: "Meet Your Financial Advisor",
   description:
     "Meet Joanson “Joey” Baptiste James, a financial advisor serving Jamaica. Compare your insurance options with clear, practical guidance.",
   alternates: { canonical: "/about" },

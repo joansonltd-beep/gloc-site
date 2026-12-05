@@ -166,3 +166,9 @@ Source documents are preserved in REQUEST.md and SOURCE-CONTENT.md, outside publ
 - Owner suppliedBulwarkGuardIncomeProtectorURLandrequestedHealth/CriticalIllnessplacement. Readprimarysourcehttps://www.bulwarkja.com/guard-income-protector/.
 - AddedsharedGuardIncomeProtectorsectiontopublic/protect/healthand/protect/critical-illnessplusall14Health/CriticalIllnesslandingpages. Clearlysecurity-guard-specific, incomereplacement/accidentmedical/criticalillness/deathbenefits; additionalhealthseparated. Approval/eligibility/limits/claimconditionsqualified; nopremiumsorneweligibilityagesquoted. CTAinternal/book?interest=guard-income-protector, noexternalinsurerlink.
 - TypeScript and63route/formtests passed. Newwebsitecopyclichécheck: noflags. Productionverificationpending.
+
+## Supplied patch applied, 5 December 2026
+- UserrequestedRunDownloads/joansonbjames-updates.patch. Inspectedall17101bytes/diffsandgitapplycheckpassed. Appliedsecurityheaders,perIPpublicformlimits,FinancialAdvisortaglineandmetadata/independentcopyedits,testupdates.
+- AskedaboutconflictingoldQRrequirement;ownerexplicitlyconfirmedRemove them as the patch specifies. Movedbothpublic/ratesPNGstophysicallyprivate/rates; oldQRURLswill404.
+- ExistingBulwarkorangecolour/biography,GuardIncomeProtectorand63landingroutesretained. Addedfocusedtests/public-rate-limit.mjs(cap/reset/bucketandIPseparation/hashedkeys/conflictretry/failopen). TypeScript,targetedESLint,anonymousfeedback,leaddesk,publicinsurance,bookingconversion,bookingSheet,brochureSheetandrate-limitcheckspassed.
+- Localmobileheader390pxcheckednohorizontaloverflow; introreplaynotobservedinthattestso nointrovisualclaim. Publishingthenverifyheaders/metadata/rateURLs.

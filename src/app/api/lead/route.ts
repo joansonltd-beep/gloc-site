@@ -10,6 +10,7 @@
 import { saveBrochureToSheet } from '@/lib/brochure-sheet';
 import { parseBrochureRequest } from '@/lib/brochure-request';
 import { sameOrigin } from '@/lib/dashboard/auth';
+import { withinRateLimit } from '@/lib/dashboard/rate-limit';
 import { saveEnquiry } from '@/lib/dashboard/lead-desk/workspace';
 import { saveBookingToSheet } from '@/lib/booking-sheet';
 import { parseEnquiry } from '@/lib/insurance-enquiry';
@@ -64,6 +65,13 @@ export async function POST(request: Request): Promise<Response> {
     return Response.json({ ok: true, forwarded: false });
   }
   delete lead.website; // strip the (empty) honeypot before forwarding
+
+  // Flood protection: cap genuine (non-honeypot) submissions per IP so neither
+  // the saved stores nor the webhook can be filled with junk. Generous enough
+  // that a real caller never trips it; fails open on storage trouble.
+  if (!(await withinRateLimit('lead', request, 20, 10 * 60 * 1000))) {
+    return Response.json({ ok: false }, { status: 429 });
+  }
 
   if (lead.source === 'landing-brochure-request') {
     if (!sameOrigin(request)) return Response.json({ok:false},{status:403});

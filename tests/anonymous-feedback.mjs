@@ -7,6 +7,7 @@ const shim=`
 class Conflict extends Error {}
 let saved, version=0, conflicts=0, unavailable=false;
 const sameOrigin=r=>r.headers.get('origin')===new URL(r.url).origin;
+const withinRateLimit=async()=>true;
 const readDocument=async(path,initial)=>{assertPath(path);if(unavailable)throw Error('Unavailable');return {value:structuredClone(saved??initial),etag:version}};
 const assertPath=path=>{if(path!=='dashboard/anonymous-feedback-v1.json')throw Error('Unexpected path')};
 const writeDocument=async(path,value,etag)=>{assertPath(path);if(conflicts){conflicts--;version++;throw new Conflict()};if(etag!==version)throw new Conflict();saved=structuredClone(value);version++};
