@@ -18,11 +18,12 @@ type Question = {
   attributes?: InputHTMLAttributes<HTMLInputElement>;
 };
 
-export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverage finder", name = "", survey, conversionSendTo }: {
-  age?: string; goal?: string; entry?: EnquiryEntry; name?: string; survey?: Answers; conversionSendTo?: string;
+export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverage finder", name = "", survey, conversionSendTo, metaLeadTracking = false }: {
+  age?: string; goal?: string; entry?: EnquiryEntry; name?: string; survey?: Answers; conversionSendTo?: string; metaLeadTracking?: boolean;
 }) {
   const [values, setValues] = useState<Record<string, string>>({ name, goal });
   const [schedule, setSchedule] = useState<Record<string, string[]>>({ contactDays: [], contactWindows: [] });
+  const [allowMetaMeasurement, setAllowMetaMeasurement] = useState(false);
   const [step, setStep] = useState(0);
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const requestId = useRef("");
@@ -140,6 +141,11 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
 
   if (status === "sent") return (
     <section ref={prompt} tabIndex={-1} role="status" className="mt-6 border border-slate-200 bg-white p-6">
+      {metaLeadTracking && allowMetaMeasurement && (
+        // A direct event pixel avoids loading scripts that could inspect the form.
+        <img alt="" width="1" height="1" aria-hidden="true" referrerPolicy="no-referrer"
+          src="https://www.facebook.com/tr/?id=1946626303166222&ev=Lead&dl=https%3A%2F%2Fwww.joansonbjames.com%2Fbook&noscript=1" />
+      )}
       <h2 className="text-xl font-semibold text-brand">{consultation ? "Your conversation request was received" : "Your enquiry was received"}</h2>
       <p className="mt-2 text-slate-600">{consultation ? "I will contact you within 48 hours to arrange a suitable time. Your appointment is not confirmed yet." : "Let’s continue the conversation using the contact method you selected."}</p>
       <Link href="/" className="button-text">Return to the website</Link>
@@ -211,6 +217,13 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
         </fieldset>
       </section>;
       })}
+      {metaLeadTracking && (
+        <label className="flex items-start gap-3 text-sm">
+          <input type="checkbox" className="mt-1" checked={allowMetaMeasurement} disabled={status === "sending"}
+            onChange={event => setAllowMetaMeasurement(event.target.checked)} />
+          <span>Optional: Allow Meta (Facebook and Instagram) to measure this enquiry. After it is saved, Meta receives a submission signal and browser connection information. Your form answers stay private from Meta.</span>
+        </label>
+      )}
       <div className="mt-6 flex flex-wrap items-center gap-4">
         {!consultation && step > 0 && <button type="button" className="button-text" disabled={status === "sending"} onClick={() => go(step - 1)}>Back</button>}
         {!consultation && optional && <button type="button" className="button-text" onClick={() => { update(key, ""); go(step + 1); }}>Skip</button>}
