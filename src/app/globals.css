@@ -1235,12 +1235,18 @@ html:has(.welcome-intro) { overflow:hidden; }
 .site-header .header-service-word:not([data-active="true"]) { display:none; }
 
 /* Quote requests share the site's restrained white form style. */
-.quote-request { max-width:1000px; margin:48px auto; padding:32px; border:1px solid #d5d9df; background:#fff; color:#000; }
+.quote-request { max-width:640px; margin:48px auto; padding:32px; border:1px solid #d5d9df; background:#fff; color:#000; }
 .quote-request :is(h1,h2) { font-size:30px; line-height:1.2; margin-bottom:16px; }
 .quote-request p { margin:0 0 18px; line-height:1.65; }
 .quote-request form { margin-top:24px; }
 .quote-request fieldset { border:0; min-width:0; padding:0; }
-.quote-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; margin-bottom:24px; }
+.quote-grid { display:grid; grid-template-columns:minmax(0,1fr); gap:18px; margin-bottom:24px; }
+.quote-name-row { display:grid; grid-template-columns:110px minmax(0,1fr); gap:12px; }
+.quote-request .quote-date { border:0; padding:0; margin:0; min-width:0; }
+.quote-date legend { padding:0; font-size:15px; line-height:1.5; }
+.quote-date-parts { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.2fr); gap:12px; }
+.quote-options { margin:8px 0 22px; padding:4px 18px; border:1px solid #e1e4e8; background:#fafbfb; }
+.quote-options .quote-check { margin:14px 0; }
 .quote-request label { display:block; font-size:15px; line-height:1.5; }
 .quote-request :is(input:not([type=checkbox]),select,textarea) { display:block; width:100%; max-width:100%; margin-top:7px; padding:12px; min-height:48px; border:1px solid #9299a5; background:#fff; color:#000; border-radius:0; font:inherit; font-size:16px; }
 .quote-request .quote-check { display:flex; align-items:flex-start; gap:12px; margin:18px 0; }
@@ -1249,6 +1255,6 @@ html:has(.welcome-intro) { overflow:hidden; }
 .quote-request a { text-decoration:underline; text-underline-offset:3px; }
 .quote-request button { min-height:48px; margin-top:10px; }
 .quote-request [role=alert] { margin-top:20px; }
-@media(max-width:640px){.quote-request{padding:24px 18px;margin-block:30px}.quote-grid{grid-template-columns:1fr;gap:18px}.quote-request :is(h1,h2){font-size:27px}}
+@media(max-width:640px){.quote-request{padding:24px 18px;margin-block:30px}.quote-grid{gap:16px}.quote-name-row{grid-template-columns:92px minmax(0,1fr)}.quote-date-parts{gap:8px}.quote-request :is(h1,h2){font-size:27px}}
 
 @media(max-width:640px){.site-header .header-brand-tagline{font-size:clamp(9px,2.5vw,12px)}}
