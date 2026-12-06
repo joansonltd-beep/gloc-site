@@ -35,6 +35,8 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
   useLayoutEffect(() => {
     const priorPath=previousPath.current;
     previousPath.current=pathname;
+    // Settle the route intro before paint to avoid revealing the form beneath it.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setVisible(false);
     setPreview(false);
     if (!eligiblePage) return;
