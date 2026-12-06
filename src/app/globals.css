@@ -1245,6 +1245,9 @@ html:has(.welcome-intro) { overflow:hidden; }
 .quote-request .quote-date { border:0; padding:0; margin:0; min-width:0; }
 .quote-date legend { padding:0; font-size:15px; line-height:1.5; }
 .quote-date-parts { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1.2fr); gap:12px; }
+.quote-request .quote-payer { margin:4px 0 24px; padding:20px 18px 4px; border:1px solid #c9d6cf; border-left:4px solid #006740; background:#f7faf8; }
+.quote-payer > legend { padding:0 6px; font-size:17px; font-weight:600; }
+.quote-payer > p { font-size:14px; color:#3d4a45; }
 .quote-options { margin:8px 0 22px; padding:4px 18px; border:1px solid #e1e4e8; background:#fafbfb; }
 .quote-options .quote-check { margin:14px 0; }
 .quote-request label { display:block; font-size:15px; line-height:1.5; }

@@ -1,7 +1,26 @@
 "use client";
 import {useRef,useState,type FormEvent} from 'react';
 import Link from 'next/link';
-import {quoteInterests,quoteEmployment,quoteMarital,quoteSmoking,quoteGenders,quoteCountries,quotePayout,quoteConsent} from '@/lib/quote-request';
+import {quoteInterests,quoteEmployment,quotePayerEmployment,quoteMarital,quoteSmoking,quoteGenders,quoteCountries,quotePayout,quoteConsent,quoteAge,quoteNeedsPayer} from '@/lib/quote-request';
+
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+function DateOfBirthField({name,legend,who,onChange}:{name:string;legend:string;who:string;onChange:(value:string)=>void}){
+  const [day,setDay]=useState(''),[month,setMonth]=useState(''),[year,setYear]=useState('');
+  const thisYear=new Date().getFullYear(),years=Array.from({length:thisYear-1919},(_,i)=>String(thisYear-i));
+  const lastDay=(m:string,y:string)=>m?new Date(Number(y)||2000,Number(m),0).getDate():31;
+  const value=day&&month&&year?`${year}-${month.padStart(2,'0')}-${day.padStart(2,'0')}`:'';
+  function update(d:string,m:string,y:string){if(d&&Number(d)>lastDay(m,y))d='';setDay(d);setMonth(m);setYear(y);onChange(d&&m&&y?`${y}-${m.padStart(2,'0')}-${d.padStart(2,'0')}`:'');}
+  return <fieldset className="quote-date">
+    <legend>{legend}</legend>
+    <div className="quote-date-parts">
+      <select aria-label={who?`${who} day of birth`:'Day of birth'} required value={day} onChange={e=>update(e.target.value,month,year)}><option value="" disabled>Day</option>{Array.from({length:lastDay(month,year)},(_,i)=>String(i+1)).map(d=><option key={d} value={d}>{d}</option>)}</select>
+      <select aria-label={who?`${who} month of birth`:'Month of birth'} required value={month} onChange={e=>update(day,e.target.value,year)}><option value="" disabled>Month</option>{months.map((m,i)=><option key={m} value={String(i+1)}>{m}</option>)}</select>
+      <select aria-label={who?`${who} year of birth`:'Year of birth'} required value={year} onChange={e=>update(day,month,e.target.value)}><option value="" disabled>Year</option>{years.map(y=><option key={y}>{y}</option>)}</select>
+    </div>
+    <input type="hidden" name={name} value={value}/>
+  </fieldset>;
+}
 import {submitBrochure as submitLeadRequest} from '@/lib/brochure-submission';
 
 export default function QuoteRequestForm({standalone=false}:{standalone?:boolean}){
@@ -9,17 +28,15 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
   const [employment,setEmployment]=useState(''),[country,setCountry]=useState('Jamaica'),[group,setGroup]=useState(false),[more,setMore]=useState(false),[emailPermission,setEmailPermission]=useState(false);
   const [status,setStatus]=useState<'idle'|'sending'|'success'|'error'>('idle'),[error,setError]=useState('');
   const requestId=useRef(''),busy=useRef(false);
-  const [birthDay,setBirthDay]=useState(''),[birthMonth,setBirthMonth]=useState(''),[birthYear,setBirthYear]=useState('');
-  const thisYear=new Date().getFullYear(),years=Array.from({length:thisYear-1919},(_,i)=>String(thisYear-i));
-  const daysInMonth=birthMonth?new Date(Number(birthYear)||2000,Number(birthMonth),0).getDate():31;
-  const dateOfBirth=birthDay&&birthMonth&&birthYear?`${birthYear}-${birthMonth.padStart(2,'0')}-${birthDay.padStart(2,'0')}`:'';
-  const clampDay=(month:string,year:string)=>{if(birthDay&&month&&Number(birthDay)>new Date(Number(year)||2000,Number(month),0).getDate())setBirthDay('');};
+  const [dateOfBirth,setDateOfBirth]=useState(''),[payerDateOfBirth,setPayerDateOfBirth]=useState(''),[payerCountry,setPayerCountry]=useState('Jamaica');
+  const needsPayer=quoteNeedsPayer(employment,dateOfBirth?quoteAge(dateOfBirth):null);
   async function submit(event:FormEvent<HTMLFormElement>){
     event.preventDefault();if(busy.current||status==='success')return;
     busy.current=true;setStatus('sending');
     try{
       const data=Object.fromEntries(new FormData(event.currentTarget));
-      if(!dateOfBirth||new Date(dateOfBirth+'T00:00:00')>new Date()){setError('Please choose a valid date of birth.');setStatus('error');return;}
+      if(quoteAge(dateOfBirth)===null){setError('Please choose a valid date of birth.');setStatus('error');return;}
+      if(needsPayer&&(quoteAge(payerDateOfBirth)??0)<18){setError('The person paying must be 18 or older. Please check their date of birth.');setStatus('error');return;}
       if(!requestId.current)requestId.current=crypto.randomUUID();
       const result=await submitLeadRequest({...data,source:'website-quote-request',requestId:requestId.current,sourcePage:location.pathname,groupRates:group,moreThan10:group&&more,securityGuard:data.securityGuard==='on',emailConsent:emailPermission,whatsappConsent:data.whatsappConsent==='on',contactConsent:data.contactConsent==='on'});
       if(result.ok)setStatus('success');else{setError(result.message);setStatus('error');}
@@ -40,15 +57,7 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
             <label>Title<select name="title" defaultValue=""><option value="">None</option>{['Mr.','Ms.','Mrs.','Dr.'].map(v=><option key={v}>{v}</option>)}</select></label>
             <label>Full name<input name="name" required autoComplete="name" maxLength={100}/></label>
           </div>
-          <fieldset className="quote-date">
-            <legend>Date of birth</legend>
-            <div className="quote-date-parts">
-              <label><span className="sr-only">Day</span><select aria-label="Day of birth" required value={birthDay} onChange={e=>setBirthDay(e.target.value)} autoComplete="bday-day"><option value="" disabled>Day</option>{Array.from({length:daysInMonth},(_,i)=>String(i+1)).map(d=><option key={d} value={d}>{d}</option>)}</select></label>
-              <label><span className="sr-only">Month</span><select aria-label="Month of birth" required value={birthMonth} onChange={e=>{setBirthMonth(e.target.value);clampDay(e.target.value,birthYear);}} autoComplete="bday-month"><option value="" disabled>Month</option>{['January','February','March','April','May','June','July','August','September','October','November','December'].map((m,i)=><option key={m} value={String(i+1)}>{m}</option>)}</select></label>
-              <label><span className="sr-only">Year</span><select aria-label="Year of birth" required value={birthYear} onChange={e=>{setBirthYear(e.target.value);clampDay(birthMonth,e.target.value);}} autoComplete="bday-year"><option value="" disabled>Year</option>{years.map(y=><option key={y}>{y}</option>)}</select></label>
-            </div>
-            <input type="hidden" name="dateOfBirth" value={dateOfBirth}/>
-          </fieldset>
+          <DateOfBirthField name="dateOfBirth" legend="Date of birth" who="" onChange={setDateOfBirth}/>
           {select('gender','Sex or gender',quoteGenders)}
           <label>Country of residence<select name="country" required value={country} onChange={e=>setCountry(e.target.value)}>{quoteCountries.map(v=><option key={v}>{v}</option>)}</select></label>
           {country==='Other'&&<label>Country name<input name="countryOther" required maxLength={100}/></label>}
@@ -60,6 +69,26 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
           <label>Phone number<input name="phone" type="tel" required autoComplete="tel" maxLength={40} placeholder="Include your country/area code"/></label>
           <label>Email address{emailPermission?'':' (optional)'}<input name="email" type="email" required={emailPermission} autoComplete="email" maxLength={254}/></label>
         </div>
+        {needsPayer&&<fieldset className="quote-payer">
+          <legend>Details of the person paying</legend>
+          <p>Because the person to be insured is under 18, a student or not employed, tell us who will pay for the cover. The payer must be 18 or older.</p>
+          <div className="quote-grid">
+            <div className="quote-name-row">
+              <label>Title<select name="payerTitle" defaultValue=""><option value="">None</option>{['Mr.','Ms.','Mrs.','Dr.'].map(v=><option key={v}>{v}</option>)}</select></label>
+              <label>Name of payer<input name="payerName" required maxLength={100}/></label>
+            </div>
+            <DateOfBirthField name="payerDateOfBirth" legend="Payer’s date of birth" who="Payer’s" onChange={setPayerDateOfBirth}/>
+            {select('payerGender','Sex or gender',quoteGenders)}
+            <label>Country of residence<select name="payerCountry" required value={payerCountry} onChange={e=>setPayerCountry(e.target.value)}>{quoteCountries.map(v=><option key={v}>{v}</option>)}</select></label>
+            {payerCountry==='Other'&&<label>Country name<input name="payerCountryOther" required maxLength={100}/></label>}
+            {select('payerMaritalStatus','Marital status',quoteMarital)}
+            {select('payerSmokingStatus','Smoking status',quoteSmoking)}
+            {select('payerEmployment','Employment type',quotePayerEmployment)}
+            <label>Occupation<input name="payerOccupation" required maxLength={100}/></label>
+            <label>Phone number<input name="payerPhone" type="tel" required maxLength={40} placeholder="Include your country/area code"/></label>
+            <label>Email address (optional)<input name="payerEmail" type="email" maxLength={254}/></label>
+          </div>
+        </fieldset>}
         <div className="quote-options">
         <label className="quote-check"><input name="securityGuard" type="checkbox"/><span>I work as a security guard. (optional)</span></label>
         <label className="quote-check"><input type="checkbox" checked={group} onChange={e=>{setGroup(e.target.checked);if(!e.target.checked)setMore(false);}}/><span>I would like group rates. (optional)</span></label>

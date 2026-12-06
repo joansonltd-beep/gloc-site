@@ -22,4 +22,16 @@ assert.equal(parseQuoteRequest(input,date)?.income,'J$3 million to J$5 million')
 assert.equal(parseQuoteRequest({...input,country:'Other'},date),null);
 assert.equal(parseQuoteRequest({...input,email:'test@example.invalid',emailConsent:true,whatsappConsent:true},date)?.emailPermission,'Permission given');
 assert.equal(parseQuoteRequest({...input,phone:'+1 (202) 555‑0147'},date)?.phone,'+1 (202) 555-0147');
+const payer={payerName:'Parent Payer',payerPhone:'+1 876 555 0101',payerDateOfBirth:'1980-06-15',payerGender:'Male',payerCountry:'Jamaica',payerMaritalStatus:'Married',payerSmokingStatus:'Non-smoker',payerEmployment:'Yes',payerOccupation:'Teacher'};
+assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student'},date),null,'student needs a payer');
+assert.equal(parseQuoteRequest({...input,employment:'No',occupation:'None'},date),null,'not employed needs a payer');
+assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer},date)?.payerRequired,'Yes');
+assert.equal(parseQuoteRequest({...input,employment:'No',occupation:'None',...payer},date)?.payerOccupation,'Teacher');
+assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01'},date),null,'under 18 needs a payer');
+assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01',...payer},date)?.payerAge,46);
+assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01',...payer,payerDateOfBirth:'2010-01-01'},date),null,'payer must be 18+');
+assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer,payerEmployment:'No'},date),null,'payer must be working or retired');
+assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer,payerOccupation:''},date),null,'payer occupation required');
+assert.equal(parseQuoteRequest({...input,...payer},date)?.payerRequired,'No');
+assert.equal(parseQuoteRequest({...input,...payer},date)?.payerName,undefined);
 console.log('Quote validation passed: requested fields, DOB/age, permissions, group dependency, employment branches and no general insurance options.');
