@@ -1,5 +1,5 @@
 import { landingFor, landingOptions } from "./insurance-landings";
-export const brochureConsent = "I agree to be contacted about this request.";
+export const brochureConsent = "By requesting these brochures, you agree to be contacted about this request using the contact information provided. Your email and WhatsApp contact preferences will be respected.";
 export function parseBrochureRequest(body: Record<string,unknown>) {
   const text = (value:unknown,max:number) => typeof value === "string" && value.length <= max ? value.trim() : "";
   const name=text(body.name,100), email=text(body.email,254), phone=text(body.phone,40).replace(/[\u2010-\u2015\u2212]/g,"-").replace(/\./g," "), product=text(body.product,200), requestId=text(body.requestId,36);
