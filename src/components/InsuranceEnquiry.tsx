@@ -197,14 +197,14 @@ export default function InsuranceEnquiry({ age = "", goal = "", entry = "Coverag
               <input {...attributes} aria-label={title} required={!optional || (key === "email" && values.emailConsent === "on")} className={input} value={value} onChange={event => update(key, event.target.value)} />
               {consultation && key === "phone" && <label className="mt-4 flex items-start gap-3 text-sm text-slate-700">
                 <input type="checkbox" className="mt-1" checked={values.messagingPermission === "Yes"} onChange={event => update("messagingPermission", event.target.checked ? "Yes" : "No")} />
-                <span>You may contact me on WhatsApp at this number.</span>
+                <span>You may contact me on WhatsApp at this number. (optional)</span>
               </label>}
               {key === "email" && <>
                 <label className="mt-4 flex items-start gap-3 text-sm text-slate-700">
                   <input type="checkbox" className="mt-1" checked={values.emailConsent === "on"} onChange={event => update("emailConsent", event.target.checked ? "on" : "")} />
-                  <span>I give Joanson Baptiste James permission to contact me by email about my insurance enquiry.</span>
+                  <span>I give Joanson Baptiste James permission to contact me by email about my insurance enquiry. (optional)</span>
                 </label>
-                <p className="mt-2 text-sm text-slate-600">If you leave this unticked, email contact will be recorded as permission not given.</p>
+                <p className="mt-2 text-sm text-slate-600">If you leave this unticked, email contact will be recorded as permission not given. If you tick it, please provide your email address.</p>
               </>}
             </>
           )}

@@ -90,9 +90,9 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
       {state==="success"?<p className="landing-success" role="status">Thanks, {firstName}. Joanson will send your brochure personally and follow up with you.</p>:<form onSubmit={submit} ref={formRef}>
         <label>Name<input name="name" autoComplete="name" maxLength={100} required/></label>
         <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required/></label>
-        <label className="landing-consent"><input type="checkbox" name="emailConsent"/><span>You may email me the brochure and follow up about this request.</span></label>
+        <label className="landing-consent"><input type="checkbox" name="emailConsent"/><span>You may email me the brochure and follow up about this request. (optional)</span></label>
         <label>Phone Number<input name="phone" type="tel" autoComplete="tel" defaultValue="+1 876 " maxLength={30} required/></label>
-        <label className="landing-consent"><input type="checkbox" name="whatsappConsent"/><span>You may contact me on WhatsApp at this number.</span></label>
+        <label className="landing-consent"><input type="checkbox" name="whatsappConsent"/><span>You may contact me on WhatsApp at this number. (optional)</span></label>
         <label>Preferred Carrier/Product<select name="product" value={product} onChange={e=>setProduct(e.target.value)} required><option value="" disabled>Choose an option</option>{options.map(option=><option key={option}>{option}</option>)}</select></label>
         <input type="hidden" name="age" value={page.age}/><input type="hidden" name="type" value={page.type}/><input type="hidden" name="pageId" value={page.id}/>
         <div hidden aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off"/></label></div>
