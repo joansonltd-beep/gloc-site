@@ -1227,3 +1227,9 @@ html:has(.welcome-intro) { overflow:hidden; }
 
 .site-shell .site-footer .header-advisor-tagline { flex-wrap:wrap; white-space:normal; row-gap:.25em; }
 .site-shell .site-footer .header-service-5 { font-style:italic; text-decoration:underline; text-underline-offset:.15em; }
+
+/* Conceal inactive service words before and after the transition, including in sticky mobile headers. */
+.header-service-word { visibility:hidden; opacity:0; pointer-events:none; }
+.header-service-word[data-active="true"] { visibility:visible; opacity:1; }
+.site-header .header-service-slot { overflow:hidden; vertical-align:baseline; min-height:1.25em; }
+.site-header .header-service-word:not([data-active="true"]) { display:none; }

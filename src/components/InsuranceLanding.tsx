@@ -8,6 +8,7 @@ import RemainingLandingDetails, { FamilyAccidentBenefits, remainingAgeTag } from
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
 import { landingOptions, landingCardOption, SHOW_GUARDIAN_INDIVIDUAL_HEALTH, type InsuranceLanding as Page } from "@/lib/insurance-landings";
+import { submitBrochure } from "@/lib/brochure-submission";
 import { brochureConsent } from "@/lib/brochure-request";
 
 type Photo = {src:string;alt:string};
@@ -19,6 +20,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
   const [product,setProduct]=useState("");
   const [state,setState]=useState<"idle"|"sending"|"success"|"error">("idle");
   const [firstName,setFirstName]=useState("");
+  const [errorMessage,setErrorMessage]=useState("");
   const requestId=useRef("");
   const formRef=useRef<HTMLFormElement>(null);
   const options=landingOptions(page);
@@ -38,11 +40,10 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
     if(!requestId.current)requestId.current=crypto.randomUUID();
     setState("sending");
     try {
-      const response=await fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json"},signal:AbortSignal.timeout(25000),body:JSON.stringify({...values,source:"landing-brochure-request",requestId:requestId.current,contactConsent:values.contactConsent==="on",emailConsent:values.emailConsent==="on",whatsappConsent:values.whatsappConsent==="on",type:page.type,age:page.age,pageId:page.id,utmSource:new URLSearchParams(location.search).get("utm_source")||""})});
-      const result=await response.json();
-      if(!response.ok || result.saved!==true)throw Error("Not saved");
+      const result=await submitBrochure({...values,source:"landing-brochure-request",requestId:requestId.current,contactConsent:values.contactConsent==="on",emailConsent:values.emailConsent==="on",whatsappConsent:values.whatsappConsent==="on",type:page.type,age:page.age,pageId:page.id,utmSource:new URLSearchParams(location.search).get("utm_source")||""});
+      if(!result.ok){setErrorMessage(result.message);setState("error");return;}
       setFirstName(String(values.name).trim().split(/\s+/)[0]);setState("success");track("brochure_request",page.id,requestId.current);
-    } catch {setState("error");}
+    } catch {setErrorMessage("Your request could not be confirmed. Your details are still here. Please try again.");setState("error");}
   }
   const whatsapp=(label="WhatsApp Joanson",primary=true)=><a className={`landing-button ${primary?"landing-primary":"landing-outline"}`} href={wa()} target="_blank" rel="noopener noreferrer" onClick={()=>track("whatsapp_click",page.id)}>{label === "WhatsApp Joanson" ? <span>Whatsapp him <u>now</u></span> : label}</a>;
   return <article className="insurance-landing" data-senior={page.age==="66-or-older"} data-page-id={page.id}>
@@ -90,13 +91,13 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
         <label>Name<input name="name" autoComplete="name" maxLength={100} required/></label>
         <label>Email<input name="email" type="email" autoComplete="email" maxLength={254} required/></label>
         <label className="landing-consent"><input type="checkbox" name="emailConsent"/><span>You may email me the brochure and follow up about this request.</span></label>
-        <label>Phone Number<input name="phone" type="tel" autoComplete="tel" defaultValue="+1 876 " maxLength={30} required pattern="[+0-9 ()-]{7,30}"/></label>
+        <label>Phone Number<input name="phone" type="tel" autoComplete="tel" defaultValue="+1 876 " maxLength={30} required/></label>
         <label className="landing-consent"><input type="checkbox" name="whatsappConsent"/><span>You may contact me on WhatsApp at this number.</span></label>
         <label>Preferred Carrier/Product<select name="product" value={product} onChange={e=>setProduct(e.target.value)} required><option value="" disabled>Choose an option</option>{options.map(option=><option key={option}>{option}</option>)}</select></label>
         <input type="hidden" name="age" value={page.age}/><input type="hidden" name="type" value={page.type}/><input type="hidden" name="pageId" value={page.id}/>
         <div hidden aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off"/></label></div>
         <label className="landing-consent"><input type="checkbox" name="contactConsent" required/><span>{brochureConsent} <Link href="/privacy">Privacy policy</Link></span></label>
-        {state==="error"&&<p role="alert">Your request could not be saved. Your details are still here. Please try again.</p>}
+        {state==="error"&&<p role="alert">{errorMessage}</p>}
         <button className="landing-button landing-primary" type="submit" disabled={state==="sending"}>{state==="sending"?"Sending…":page.brochureButton}</button>
       </form>}
     </div></section>
