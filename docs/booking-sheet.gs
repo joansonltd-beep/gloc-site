@@ -14,6 +14,7 @@ function doPost(e) {
     var data=JSON.parse(envelope.payload);
     if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.name || !data.phone) throw Error('Rejected');
     lock.waitLock(10000);
+    if(data.entry==='Quote request') return saveQuoteRequest(data);
     if(data.entry==='Brochure request') return saveBrochureRequest(data);
     var sheet=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s').getSheetByName('Leads');
     if(!sheet || sheet.getRange('B5').getValue()!=='Name' || sheet.getRange('AC5').getValue()!=='Request ID') throw Error('Sheet changed');
@@ -46,6 +47,20 @@ function saveBrochureRequest(data) {
   var row=[data.name,data.phone,data.email,data.product,data.type,data.age,data.pageId,data.utmSource,data.consentText,receivedAt,'New request','',data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
   row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
   sheet.getRange(Math.max(6,last+1),2,1,14).setValues([row]);
+  SpreadsheetApp.flush();
+  return reply({ok:true,saved:true,requestId:data.requestId});
+}
+
+function saveQuoteRequest(data) {
+  if(data.contactConsent!==true || !data.dateOfBirth || !data.interest || !data.employment || !data.maritalStatus || !data.smokingStatus) throw Error('Rejected');
+  var sheet=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s').getSheetByName('Quote Requests');
+  if(!sheet || sheet.getRange('B5').getValue()!=='Name' || sheet.getRange('AE5').getValue()!=='Request ID') throw Error('Sheet changed');
+  var last=sheet.getLastRow();
+  if(last>=6 && sheet.getRange(6,31,last-5,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
+  var receivedAt=new Date().toISOString();
+  var row=[data.name,data.title,data.phone,data.email,data.emailPermission,data.dateOfBirth,data.age,data.gender,data.country,data.maritalStatus,data.smokingStatus,data.employment,data.employmentBasis,data.occupation,data.company,data.insuranceStatus,data.interest,data.securityGuard,data.groupRates,data.moreThan10,data.income,data.bestTime,data.comments,data.consentText,data.whatsappPermission,receivedAt,'New request','',data.sourcePage,data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
+  row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
+  sheet.getRange(Math.max(6,last+1),2,1,31).setValues([row]);
   SpreadsheetApp.flush();
   return reply({ok:true,saved:true,requestId:data.requestId});
 }

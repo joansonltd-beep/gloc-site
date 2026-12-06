@@ -9,7 +9,7 @@ export async function submitBrochure(payload:Record<string,unknown>, send:typeof
       const result=await response.json().catch(()=>null);
       if(response.ok&&result?.saved===true)return {ok:true};
       if(response.status===429)return {ok:false,message:'There have been several attempts from this connection. Your details are still here. Please wait 10 minutes before trying again.'};
-      if(response.status===400)return {ok:false,message:'Please check your email and phone number, and choose a product again. Your details are still here.'};
+      if(response.status===400)return {ok:false,message:'Please check your email and phone number, and choose an insurance option again. Your details are still here.'};
       if(response.status===403)return {ok:false,message:'This page could not verify the request. Your details are still here. Please try again from www.joansonbjames.com.'};
       if(response.status<500)break;
     } catch { /* Retry a temporary connection failure with the same request ID. */ }

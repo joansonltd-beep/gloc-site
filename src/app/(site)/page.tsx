@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import QuoteRequestForm from "@/components/QuoteRequestForm";
 import Hero from "@/components/Hero";
 import ClusterCards from "@/components/ClusterCards";
 import HowItWorks from "@/components/HowItWorks";
@@ -47,6 +48,7 @@ export default async function Home() {
           </div>
         </section>
         <HowItWorks />
+        <QuoteRequestForm />
       </div>
     </div>
   );

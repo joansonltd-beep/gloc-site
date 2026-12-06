@@ -7,6 +7,8 @@
 // honeypot field ("website" ,  hidden from humans) is dropped without
 // forwarding. Bots still get an OK response so they don't retry.
 
+import { parseQuoteRequest } from '@/lib/quote-request';
+import { saveQuoteToSheet } from '@/lib/quote-sheet';
 import { saveBrochureToSheet } from '@/lib/brochure-sheet';
 import { parseBrochureRequest } from '@/lib/brochure-request';
 import { sameOrigin } from '@/lib/dashboard/auth';
@@ -71,6 +73,14 @@ export async function POST(request: Request): Promise<Response> {
   // that a real caller never trips it; fails open on storage trouble.
   if (!(await withinRateLimit('lead', request, 20, 10 * 60 * 1000))) {
     return Response.json({ ok: false }, { status: 429 });
+  }
+
+  if (lead.source === 'website-quote-request') {
+    if (!sameOrigin(request)) return Response.json({ok:false},{status:403});
+    const quote=parseQuoteRequest(lead);
+    if (!quote) return Response.json({ok:false},{status:400});
+    try { await saveQuoteToSheet(quote); return Response.json({ok:true,saved:true},{status:201}); }
+    catch { console.error('[quote-request] sheet save unavailable'); return Response.json({ok:false},{status:503}); }
   }
 
   if (lead.source === 'landing-brochure-request') {

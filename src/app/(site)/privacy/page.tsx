@@ -75,6 +75,11 @@ export default function PrivacyPage() {
       </section>
 
       <section className="space-y-3 text-slate-700">
+        <h2 className="text-xl font-semibold text-brand">Quote requests</h2>
+        <p>The quote-request form collects your contact details, date of birth, sex, country, marital and smoking status, employment and occupation, insurance interests and contact preferences. You may also provide a monthly income range, comments, and whether you are a security guard or want group rates. These details are sent through the website’s secure connection to a private Google spreadsheet managed by Joanson, to prepare for a conversation about your options. Email and WhatsApp permissions are separate. Submitting a request does not guarantee insurance acceptance or create a policy.</p>
+      </section>
+
+      <section className="space-y-3 text-slate-700">
         <h2 className="text-xl font-semibold text-brand">Anonymous feedback</h2>
         <p>
           The anonymous feedback form stores your message, optional username and

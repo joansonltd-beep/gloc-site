@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {createHmac} from 'node:crypto';
+const rows=[];let locked=false;
+const sheet={getLastRow:()=>5+rows.length,getRange:(r,c,h,w)=>({getValue:()=>r==='B5'?'Name':'Request ID',getDisplayValues:()=>rows.map(row=>[row[29].slice(1)]),setValues:values=>{assert.equal(c,2);assert.equal(w,31);assert.equal(values[0].length,31);rows.push(...values);}})};
+const context=vm.createContext({LockService:{getScriptLock:()=>({waitLock:()=>locked=true,hasLock:()=>locked,releaseLock:()=>locked=false})},PropertiesService:{getScriptProperties:()=>({getProperty:()=> 'fixture-only'})},Utilities:{computeHmacSha256Signature:(data,key)=>Array.from(createHmac('sha256',key).update(data).digest())},SpreadsheetApp:{openById:id=>{assert.equal(id,'1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s');return {getSheetByName:name=>{assert.equal(name,'Quote Requests');return sheet;}};},flush:()=>{}},ContentService:{MimeType:{JSON:'json'},createTextOutput:text=>({setMimeType:()=>JSON.parse(text)})}});
+vm.runInContext(readFileSync('docs/booking-sheet.gs','utf8'),context);
+const data={requestId:'8f3c2a91-0000-4000-8000-123456789abc',entry:'Quote request',name:'=FORMULA()',phone:'+12025550147',dateOfBirth:'1990-01-01',interest:'Health insurance',employment:'Self-employed',maritalStatus:'Single',smokingStatus:'Non-smoker',contactConsent:true,securityGuard:'Yes',groupRates:'Yes',moreThan10:'Yes',emailPermission:'Permission not given',whatsappPermission:'Permission not given'};
+const envelope=(change={})=>{const timestamp=Date.now(),payload=JSON.stringify(data);return {postData:{contents:JSON.stringify({timestamp,payload,signature:createHmac('sha256','fixture-only').update(`${timestamp}.${payload}`).digest('hex'),...change})}};};
+assert.equal(context.doPost(envelope()).saved,true);assert.equal(rows.length,1);assert.equal(rows[0][0],"'=FORMULA()");assert.equal(rows[0][4],"'Permission not given");assert.equal(rows[0][17],"'Yes");assert.equal(rows[0][19],"'Yes");assert.equal(rows[0][29],"'"+data.requestId);
+assert.equal(context.doPost(envelope()).saved,true);assert.equal(rows.length,1);
+assert.equal(context.doPost(envelope({signature:'bad'})).saved,false);assert.equal(context.doPost(envelope({timestamp:0})).saved,false);assert.equal(locked,false);
+assert.equal('rows' in context.doGet(),false);
+console.log('Quote receiver passed: fixed private tab,31-column mapping, permissions, formula safety, deduplication and signature rejection.');
