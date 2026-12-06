@@ -1,9 +1,10 @@
 "use client";
 
 import Image from "next/image";
+import { isInternalBookingVisit } from "@/lib/booking-intro";
 import BrandTagline from "./BrandTagline";
 import { usePathname } from "next/navigation";
-import { useEffect, useLayoutEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { logoOutline } from "@/lib/logo-outline";
 import { jamaicaOutline } from "@/lib/jamaica-outline";
 
@@ -18,6 +19,7 @@ const words = [...slides.map(slide => slide.word), "Joanson"];
 
 export default function WelcomeIntro({ brandClassName, taglineClassName, previewEnabled = false }: { brandClassName: string; taglineClassName: string; lifeClassName: string; previewEnabled?: boolean }) {
   const pathname = usePathname();
+  const previousPath = useRef<string|null>(null);
   const bookingPage = pathname === "/book";
   const landingPage = pathname.startsWith("/insurance/");
   const brandOnly = bookingPage || landingPage;
@@ -31,6 +33,8 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
   const [reduced, setReduced] = useState(false);
 
   useLayoutEffect(() => {
+    const priorPath=previousPath.current;
+    previousPath.current=pathname;
     setVisible(false);
     setPreview(false);
     if (!eligiblePage) return;
@@ -48,6 +52,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
       setVisible(true);
       return;
     }
+    if (bookingPage && isInternalBookingVisit(priorPath,document.referrer,window.location.origin)) return;
     if (reduce) return;
     if(landingPage){setVisible(true);return;}
     try {

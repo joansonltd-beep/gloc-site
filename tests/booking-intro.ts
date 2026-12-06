@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {isInternalBookingVisit} from '../src/lib/booking-intro';
+const origin='https://www.joansonbjames.com';
+assert.equal(isInternalBookingVisit(null,'',origin),false);
+assert.equal(isInternalBookingVisit(null,'https://google.com/search?q=insurance',origin),false);
+assert.equal(isInternalBookingVisit(null,'https://www.joansonbjames.com/about',origin),true);
+assert.equal(isInternalBookingVisit(null,'https://joansonbjames.com/protect',origin),true);
+assert.equal(isInternalBookingVisit('/about','https://google.com',origin),true);
+assert.equal(isInternalBookingVisit('/insurance/health-insurance/18-to-25','',origin),true);
+assert.equal(isInternalBookingVisit(null,'https://www.joansonbjames.com.evil.invalid/',origin),false);
+assert.equal(isInternalBookingVisit(null,'invalid referrer',origin),false);
+assert.equal(isInternalBookingVisit(null,'http://localhost:3264/about','http://localhost:3264'),true);
+console.log('Booking intro checks passed: direct/outside visits, internal SPA/full-page visits, hostname aliases and lookalike-domain rejection.');
