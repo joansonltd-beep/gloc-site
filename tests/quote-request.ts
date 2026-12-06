@@ -27,9 +27,9 @@ assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Studen
 assert.equal(parseQuoteRequest({...input,employment:'No',occupation:'None'},date),null,'not employed needs a payer');
 assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer},date)?.payerRequired,'Yes');
 assert.equal(parseQuoteRequest({...input,employment:'No',occupation:'None',...payer},date)?.payerOccupation,'Teacher');
-assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01'},date),null,'under 18 needs a payer');
-assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01',...payer},date)?.payerAge,46);
-assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01',...payer,payerDateOfBirth:'2010-01-01'},date),null,'payer must be 18+');
+assert.equal(parseQuoteRequest({...input,dateOfBirth:'2012-05-01'},date)?.payerRequired,'No','age alone does not ask for a payer');
+assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer},date)?.payerAge,46);
+assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer,payerDateOfBirth:'2010-01-01'},date),null,'payer must be 18+');
 assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer,payerEmployment:'No'},date),null,'payer must be working or retired');
 assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Student',...payer,payerOccupation:''},date),null,'payer occupation required');
 assert.equal(parseQuoteRequest({...input,...payer},date)?.payerRequired,'No');

@@ -9,7 +9,7 @@ export function quoteAge(dateOfBirth:string,today=new Date()){
   if(today.getUTCMonth()<birth.getUTCMonth()||(today.getUTCMonth()===birth.getUTCMonth()&&today.getUTCDate()<birth.getUTCDate()))age--;
   return age;
 }
-export const quoteNeedsPayer=(employment:string,age:number|null)=>employment==='No'||employment==='Student'||(age!==null&&age<18);
+export const quoteNeedsPayer=(employment:string)=>employment==='No'||employment==='Student';
 const validPhone=(phone:string)=>/^[+\d\s()-]+$/.test(phone)&&phone.replace(/\D/g,'').length>=7&&phone.replace(/\D/g,'').length<=15;
 const cleanPhone=(phone:string)=>phone.replace(/[\u2010-\u2015\u2212]/g,'-').replace(/\./g,' ');
 export const quoteMarital=["Single","Married","Domestic partnership","Separated","Divorced","Widowed"];
@@ -28,7 +28,7 @@ export function parseQuoteRequest(body:Record<string,unknown>,today=new Date()) 
   if(!["I have insurance","I don't have insurance"].includes(insuranceStatus)||!quoteInterests.includes(interest)||!quoteEmployment.includes(employment)||!quoteMarital.includes(maritalStatus)||!quoteSmoking.includes(smokingStatus)||!quoteGenders.includes(gender)||!quoteCountries.includes(country)||(country==='Other'&&!countryOther)||!quotePayout.includes(payout))return null;
   const occupation=text('occupation',100);
   if(!occupation)return null;
-  const needsPayer=quoteNeedsPayer(employment,age);
+  const needsPayer=quoteNeedsPayer(employment);
   let payer:{payerTitle?:string;payerName?:string;payerPhone?:string;payerEmail?:string;payerDateOfBirth?:string;payerAge?:number;payerGender?:string;payerCountry?:string;payerMaritalStatus?:string;payerSmokingStatus?:string;payerEmployment?:string;payerOccupation?:string}={};
   if(needsPayer){
     const payerName=text('payerName',100),payerPhone=cleanPhone(text('payerPhone',40)),payerEmail=text('payerEmail',254),payerDateOfBirth=text('payerDateOfBirth',10),payerAge=quoteAge(payerDateOfBirth,today);

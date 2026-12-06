@@ -29,7 +29,7 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
   const [status,setStatus]=useState<'idle'|'sending'|'success'|'error'>('idle'),[error,setError]=useState('');
   const requestId=useRef(''),busy=useRef(false);
   const [dateOfBirth,setDateOfBirth]=useState(''),[payerDateOfBirth,setPayerDateOfBirth]=useState(''),[payerCountry,setPayerCountry]=useState('Jamaica');
-  const needsPayer=quoteNeedsPayer(employment,dateOfBirth?quoteAge(dateOfBirth):null);
+  const needsPayer=quoteNeedsPayer(employment);
   async function submit(event:FormEvent<HTMLFormElement>){
     event.preventDefault();if(busy.current||status==='success')return;
     busy.current=true;setStatus('sending');
@@ -71,7 +71,7 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
         </div>
         {needsPayer&&<fieldset className="quote-payer">
           <legend>Details of the person paying</legend>
-          <p>Because the person to be insured is under 18, a student or not employed, tell us who will pay for the cover. The payer must be 18 or older.</p>
+          <p>Because the person to be insured is a student or not employed, tell us who will pay for the cover. The payer must be 18 or older.</p>
           <div className="quote-grid">
             <div className="quote-name-row">
               <label>Title<select name="payerTitle" defaultValue=""><option value="">None</option>{['Mr.','Ms.','Mrs.','Dr.'].map(v=><option key={v}>{v}</option>)}</select></label>
