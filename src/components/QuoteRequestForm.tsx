@@ -10,7 +10,6 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
   const [status,setStatus]=useState<'idle'|'sending'|'success'|'error'>('idle'),[error,setError]=useState('');
   const requestId=useRef(''),busy=useRef(false);
   const [birthDay,setBirthDay]=useState(''),[birthMonth,setBirthMonth]=useState(''),[birthYear,setBirthYear]=useState('');
-  const working=employment==='Yes'||employment==='Self employed';
   const thisYear=new Date().getFullYear(),years=Array.from({length:thisYear-1919},(_,i)=>String(thisYear-i));
   const daysInMonth=birthMonth?new Date(Number(birthYear)||2000,Number(birthMonth),0).getDate():31;
   const dateOfBirth=birthDay&&birthMonth&&birthYear?`${birthYear}-${birthMonth.padStart(2,'0')}-${birthDay.padStart(2,'0')}`:'';
@@ -56,7 +55,7 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
           {select('maritalStatus','Marital status',quoteMarital)}
           {select('smokingStatus','Smoking status',quoteSmoking)}
           <label>Employment type<select name="employment" required value={employment} onChange={e=>setEmployment(e.target.value)}><option value="" disabled>Choose an option</option>{quoteEmployment.map(v=><option key={v}>{v}</option>)}</select></label>
-          <label>{working?'Occupation':'Occupation (optional)'}<input name="occupation" required={working} maxLength={100} autoComplete="organization-title"/></label>
+          <label>Occupation<input name="occupation" required maxLength={100} autoComplete="organization-title"/></label>
           {select('payout','Desired payout amount',quotePayout)}
           <label>Phone number<input name="phone" type="tel" required autoComplete="tel" maxLength={40} placeholder="Include your country/area code"/></label>
           <label>Email address{emailPermission?'':' (optional)'}<input name="email" type="email" required={emailPermission} autoComplete="email" maxLength={254}/></label>

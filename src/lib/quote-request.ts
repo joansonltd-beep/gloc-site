@@ -14,8 +14,8 @@ export function parseQuoteRequest(body:Record<string,unknown>,today=new Date()) 
   if((email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))||(body.emailConsent===true&&!email))return null;
   const insuranceStatus=text('insuranceStatus'),interest=text('interest'),employment=text('employment'),maritalStatus=text('maritalStatus'),smokingStatus=text('smokingStatus'),gender=text('gender'),country=text('country'),countryOther=text('countryOther',100),payout=text('payout');
   if(!["I have insurance","I don't have insurance"].includes(insuranceStatus)||!quoteInterests.includes(interest)||!quoteEmployment.includes(employment)||!quoteMarital.includes(maritalStatus)||!quoteSmoking.includes(smokingStatus)||!quoteGenders.includes(gender)||!quoteCountries.includes(country)||(country==='Other'&&!countryOther)||!quotePayout.includes(payout))return null;
-  const working=employment==='Yes'||employment==='Self employed',occupation=text('occupation',100);
-  if(working&&!occupation)return null;
+  const occupation=text('occupation',100);
+  if(!occupation)return null;
   let age=today.getUTCFullYear()-birth.getUTCFullYear();
   if(today.getUTCMonth()<birth.getUTCMonth()||(today.getUTCMonth()===birth.getUTCMonth()&&today.getUTCDate()<birth.getUTCDate()))age--;
   // The quote sheet's former "income" column receives the desired payout, so the deployed Apps Script needs no change.
