@@ -1224,3 +1224,6 @@ html:has(.welcome-intro) { overflow:hidden; }
 /* Keep the Advisor brand accent consistent with Bulwark's logo. */
 .site-shell .site-main span.header-advisor-accent,
 .site-shell .site-footer span.header-advisor-accent { color:#e97634; }
+
+.site-shell .site-footer .header-advisor-tagline { flex-wrap:wrap; white-space:normal; row-gap:.25em; }
+.site-shell .site-footer .header-service-5 { font-style:italic; text-decoration:underline; text-underline-offset:.15em; }

@@ -69,7 +69,7 @@
     "typeLabel": "Life insurance",
     "title": "Life insurance · 26 to 35",
     "headline": "Your family's plans shouldn't rest on one paycheque.",
-    "subheadline": "Car loan payments, utilities and a growing family. If your income stopped, how long would your household manage? Life cover with living benefits closes that gap.",
+    "subheadline": "Bills, expenses and a growing family. If your income stopped, how long would your household manage? Ask about life insurance that fits those commitments.",
     "primaryCTA": "Learn More",
     "problem": [
       "This is the age when people take on the most obligations at once: car loan payments, childcare, utilities and a partner who plans around two incomes. A group life benefit at work usually covers a year or two of salary and ends when the job ends.",
@@ -141,7 +141,7 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Life insurance",
     "title": "Life insurance · 36 to 45",
-    "headline": "Help your family keep up with bills and school fees.",
+    "headline": "Help your family keep up with bills and expenses.",
     "subheadline": "Your family relies on your income. Life insurance can help them with car loan payments, utilities, school fees and other bills when you die, subject to the policy’s conditions.",
     "primaryCTA": "Learn More",
     "problem": [
@@ -546,8 +546,8 @@
     "ageLabel": "26 to 35",
     "typeLabel": "Term insurance",
     "title": "Term insurance · 26 to 35",
-    "headline": "Match your cover to your mortgage.",
-    "subheadline": "A term plan can match a 20, 25 or 30-year mortgage and help your family pay it after a valid claim. Applications are subject to the insurer’s approval.",
+    "headline": "Match your insurance to your bills and expenses.",
+    "subheadline": "A term plan can help your family with commitments such as a mortgage, car loan and household expenses after a valid claim. Applications are subject to the insurer’s approval.",
     "primaryCTA": "Learn More",
     "problem": [
       "Mortgage creditor cover pays the lender, not your family, and it shrinks as the loan reduces. Your partner still needs income for childcare, school and daily living.",
@@ -586,7 +586,7 @@
       }
     ],
     "why": "Have a conversation with a Financial Advisor who takes the time to understand your goals and explain your options. Learn how each option could help you achieve those goals, which product suits your needs and why it is being recommended. You will have time to ask questions and understand the recommendation before deciding.",
-    "brochureHeadline": "Get the mortgage protection brochures",
+    "brochureHeadline": "Get the term insurance brochures",
     "brochureValue": "See how each plan handles return of premium and riders.",
     "options": [
       "Guardian Flexi-Term Special",
@@ -596,8 +596,8 @@
     ],
     "brochureButton": "Send me the brochures",
     "discussHeadline": "Size your cover with Joanson",
-    "discussBody": "Share your mortgage amount, its end date and your household costs. Joanson works out the sum insured and term that cover them.",
-    "message": "Hi Joanson, I'm between 26 and 35 and I'd like term insurance for my mortgage.",
+    "discussBody": "Share your bills, loan balances and the dates those commitments end. We can work through the insurance amount and term to consider.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like term insurance for my bills and expenses.",
     "reassurance": "Joanson explains the difference between creditor cover and your own term plan before you decide.",
     "layout": "- Hero photo: a couple receiving keys to a home.\n- Three cards. Add a two-column comparison under the cards: \"Mortgage creditor cover\" vs \"Your own term plan\" (who gets paid, does cover reduce, can you move it)."
   },
@@ -1574,7 +1574,7 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Critical illness insurance",
     "title": "Critical illness insurance · 36 to 45",
-    "headline": "If illness stops your income, your bills won't stop.",
+    "headline": "If illness stops your income, your bills and expenses won't stop.",
     "subheadline": "A critical illness lump sum keeps the household running while you focus on recovery. Some plans pay again if the illness returns.",
     "primaryCTA": "Learn More",
     "problem": [
@@ -2947,7 +2947,7 @@
     "ageLabel": "36 to 45",
     "typeLabel": "Investments",
     "title": "Investments · 36 to 45",
-    "headline": "Build savings while keeping up with your bills.",
+    "headline": "Build savings while managing bills and expenses.",
     "subheadline": "Combine growth funds with guaranteed-rate deposits, so part of your money grows and part stays steady.",
     "primaryCTA": "Learn More",
     "problem": [
@@ -3786,7 +3786,7 @@
     "typeLabel": "Help choosing insurance",
     "title": "Help choosing insurance · 26 to 35",
     "headline": "Getting married or starting a family? Here's what to protect first.",
-    "subheadline": "Bills, a growing family and two careers bring new financial responsibilities. Joanson maps each one to the plan that covers it, so you buy only what you need.",
+    "subheadline": "Bills, expenses and a growing family bring financial responsibilities. Let’s talk about the insurance options that fit your needs.",
     "primaryCTA": "Learn More",
     "problem": [
       "Couples often hold whatever cover came with their jobs, plus an old policy bought years ago. Few have looked at it as a household.",
@@ -3794,9 +3794,9 @@
     ],
     "cards": [
       {
-        "heading": "If a parent dies: term cover sized to the mortgage",
+        "heading": "If a parent dies: term insurance for family bills and expenses",
         "carrier": "",
-        "product": "term cover sized to the mortgage",
+        "product": "term insurance for family bills and expenses",
         "risk": "If a parent dies",
         "text": "Guardian Flexi-Term Special or Sagicor Super Term, from J$5M.",
         "why": "",

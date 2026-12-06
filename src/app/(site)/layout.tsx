@@ -111,7 +111,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
                 Joanson “Joey” Baptiste James
               </Link>
               <p>
-                <BrandTagline />
+                <BrandTagline cycle />
               </p>
             </div>
             <div className="footer-links">

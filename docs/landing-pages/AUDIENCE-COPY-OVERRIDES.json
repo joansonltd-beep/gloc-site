@@ -6,7 +6,7 @@
     ]
   },
   "1.2": {
-    "subheadline": "Car loan payments, utilities and a growing family. If your income stopped, how long would your household manage? Life cover with living benefits closes that gap.",
+    "subheadline": "Bills, expenses and a growing family. If your income stopped, how long would your household manage? Ask about life insurance that fits those commitments.",
     "problem": [
       "This is the age when people take on the most obligations at once: car loan payments, childcare, utilities and a partner who plans around two incomes. A group life benefit at work usually covers a year or two of salary and ends when the job ends.",
       "The gap is income replacement for the years your children depend on you, plus money for school fees that does not depend on you being there."
@@ -14,7 +14,7 @@
     "discussBody": "Bring your partner. Joanson reviews your bills, income and children's needs, then shows which plan covers which risk."
   },
   "1.3": {
-    "headline": "Help your family keep up with bills and school fees.",
+    "headline": "Help your family keep up with bills and expenses.",
     "subheadline": "Your family relies on your income. Life insurance can help them with car loan payments, utilities, school fees and other bills when you die, subject to the policy’s conditions.",
     "problem": [
       "Many people at this stage bought a small policy years ago and never updated it. Car loan payments, school fees, utilities and other living costs may have changed since then.",
@@ -28,7 +28,7 @@
     ]
   },
   "4.3": {
-    "headline": "If illness stops your income, your bills won't stop.",
+    "headline": "If illness stops your income, your bills and expenses won't stop.",
     "problem": [
       "Treatment for cancer or a heart condition can mean months away from work. Sick leave can run out while car loan payments, utilities and school fees continue.",
       "The gap is enough cash to replace income for the length of a typical recovery."
@@ -41,13 +41,62 @@
     ]
   },
   "7.3": {
-    "headline": "Build savings while keeping up with your bills.",
+    "headline": "Build savings while managing bills and expenses.",
     "problem": [
       "Car loan payments, utilities and other bills can make it hard to start saving or investing. A plan needs to account for those costs and what you can afford to set aside.",
       "The gap is a balanced mix that grows while keeping some money accessible and steady."
     ]
   },
   "9.2": {
-    "subheadline": "Bills, a growing family and two careers bring new financial responsibilities. Joanson maps each one to the plan that covers it, so you buy only what you need."
+    "subheadline": "Bills, expenses and a growing family bring financial responsibilities. Let’s talk about the insurance options that fit your needs.",
+    "cards": [
+      {
+        "heading": "If a parent dies: term insurance for family bills and expenses",
+        "carrier": "",
+        "product": "term insurance for family bills and expenses",
+        "risk": "If a parent dies",
+        "text": "Guardian Flexi-Term Special or Sagicor Super Term, from J$5M.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "If anyone in the family is seriously ill: JN Life · JN Life Family AIDE",
+        "carrier": "JN Life",
+        "product": "JN Life Family AIDE",
+        "risk": "If anyone in the family is seriously ill",
+        "text": "You plus up to five family members.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "For your child's education: Guardian Life · Guardian Achiever",
+        "carrier": "Guardian Life",
+        "product": "Guardian Achiever",
+        "risk": "For your child's education",
+        "text": "Lump sum at 18.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      },
+      {
+        "heading": "For retirement: JN Life · JNRS",
+        "carrier": "JN Life",
+        "product": "JNRS",
+        "risk": "For retirement",
+        "text": "Tax-deductible personal pension.",
+        "why": "",
+        "hidden": false,
+        "premiumCTA": false
+      }
+    ]
+  },
+  "2.2": {
+    "headline": "Match your insurance to your bills and expenses.",
+    "subheadline": "A term plan can help your family with commitments such as a mortgage, car loan and household expenses after a valid claim. Applications are subject to the insurer’s approval.",
+    "brochureHeadline": "Get the term insurance brochures",
+    "discussBody": "Share your bills, loan balances and the dates those commitments end. We can work through the insurance amount and term to consider.",
+    "message": "Hi Joanson, I'm between 26 and 35 and I'd like term insurance for my bills and expenses."
   }
 }
