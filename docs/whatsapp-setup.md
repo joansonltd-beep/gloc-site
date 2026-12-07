@@ -74,17 +74,17 @@ Then **Deployments** → latest → **Redeploy**.
 
 1. Switch the app from **Development** to **Live** at the top of the app
    dashboard. In Development mode only listed test numbers get replies.
-2. From a different phone, send "Hi" to the business number. You should get the
-   greeting with **Get a quote** and **Talk to Joanson** buttons.
+2. From a different phone, send "Hi" to the business number. You should get
+   "Hi, thanks for messaging Joanson Baptiste James. Where are you with
+   insurance right now?" with two buttons.
 3. Finish one request and check that it appears in the Quote Requests sheet,
    with WhatsApp as the source page.
 
 ## How it behaves
 
-- First message (or a first message after a week of silence): a greeting with
-  the privacy notice and two buttons.
-- **Talk to Joanson**, or typing `agent`: the assistant goes quiet so you can
-  reply yourself.
+- First message (or a first message after a week of silence): a one-line hello
+  and straight into the first question.
+- Typing `agent`: the assistant goes quiet so you can reply yourself.
 - After a request is sent, the assistant stays quiet for that person for 30
   days unless they send the word `quote`.
 - Typing `restart` starts the questions again.

@@ -17,8 +17,9 @@ function checkLimits(replies:Reply[]){for(const r of replies){
 }}
 
 // 1. Employed adult, all taps, email skipped
-type('Hi');assert.equal(session!.step,'menu');checkLimits(last);
-pick('Get a quote');assert.equal(session!.step,'questions');
+type('Hi');assert.equal(session!.step,'questions');checkLimits(last);
+assert.equal((last[0] as {body:string}).body,'Hi, thanks for messaging Joanson Baptiste James. Where are you with insurance right now?','first message goes straight to the first question');
+assert.doesNotMatch(JSON.stringify(last),/privacy/i,'no privacy notice');
 for(const step of [()=>pick('No insurance yet'),()=>pick('Life cover for family'),()=>type('Keisha Brown'),()=>type('14/02/1991'),()=>pick('Female'),()=>pick('Jamaica'),()=>pick('Single'),()=>pick('Non-smoker'),()=>pick('Yes, employed'),()=>type('Security guard'),()=>pick('J$3M to J$5M'),()=>pick('Skip'),()=>pick('Skip')]){step();checkLimits(last);}
 assert.equal(session!.step,'confirm');
 assert.match((last[0] as {body:string}).body,/Name: Keisha Brown/);
@@ -31,7 +32,7 @@ type('thanks!');assert.equal(last.length,0,'quiet after sending');
 type('quote');assert.equal(session!.step,'questions','"quote" starts again');
 
 // 2. Student with a payer, typed answers, a wrong date, another country, group plan
-session=null;type('hello');pick('Get a quote');
+session=null;type('hello');
 pick('I have insurance');pick('Group plans for a team');assert.equal((last[0] as {body:string}).body,'Does the group have more than 10 people?');type('yes');
 type('Andre Smith');
 type('31/02/2008');assert.equal((last[0] as {body:string}).body.startsWith('Please send the date of birth'),true,'invalid date re-asked');
@@ -47,9 +48,9 @@ assert.ok(quote,'student request with payer passes the website checks');
 assert.equal(quote!.payerRequired,'Yes');assert.equal(quote!.payerName,'Marcia Smith');assert.equal(quote!.country,'Barbados');assert.equal(quote!.groupRates,'Yes');assert.equal(quote!.moreThan10,'Yes');assert.equal(quote!.emailPermission,'Permission given');assert.equal(quote!.maritalStatus,'Married');assert.equal(quote!.comments,'Please call after 5');
 
 // 3. Restart, handoff, stale taps, expiry
-session=null;type('hi');pick('Get a quote');pick('No insurance yet');
+session=null;type('hi');pick('No insurance yet');
 tap('payout:0');assert.equal((last[0] as {body:string}).body,'Please tap one of the options below.','old button ignored');
 type('restart');assert.deepEqual(session!.answers,{});
 type('agent');assert.equal(session!.step,'handoff');type('are you there?');assert.equal(last.length,0,'quiet while Joanson handles it');
-now+=8*24*60*60*1000;type('hi again');assert.equal(session!.step,'menu','greeting again after a week');
+now+=8*24*60*60*1000;type('hi again');assert.equal(session!.step,'questions','first question again after a week');assert.deepEqual(session!.answers,{});
 console.log('WhatsApp flow passed: full employed and student-with-payer conversations, typed answers, date checks, payer age, restart, handoff, expiry and WhatsApp size limits.');

@@ -31,14 +31,15 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null){
     if(previous?.seen.includes(messageId))return; // Meta retried a message we already handled.
     let result:FlowResult;
     if(!input){
-      result=previous&&(previous.step==='handoff'||previous.step==='done')?{session:previous,replies:[]}:{session:previous??{step:'menu',answers:{},updatedAt:Date.now(),seen:[]},replies:[{kind:'text',body:'Please answer by typing or tapping one of the options.'}]};
+      result=previous&&(previous.step==='handoff'||previous.step==='done')?{session:previous,replies:[]}:{session:previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]},replies:[{kind:'text',body:'Please answer by typing or tapping one of the options.'}]};
     }else{
       result=handle(previous,input);
       if(result.submit){
         const quote=parseQuoteRequest(requestBody(result.submit,waId,randomUUID()));
         try{
           if(!quote)throw Error('Quote rejected');
-          await saveQuoteToSheet(quote);
+          // WhatsApp customers aren't shown the website's consent sentence, so record what actually happened.
+          await saveQuoteToSheet({...quote,consentText:'Messaged the business on WhatsApp and answered the quote questions there. No consent statement was shown.'});
           result=submitted(result.session);
         }catch{
           result={session:result.session,replies:[{kind:'text',body:'Sorry, your request didn’t go through. Please tap Send request again in a minute, or send the word agent to reach Joanson.'},{kind:'buttons',body:'Try again?',buttons:[{id:'confirm:send',title:'Send request'},{id:'confirm:restart',title:'Start over'}]}]};

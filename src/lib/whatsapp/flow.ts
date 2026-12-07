@@ -9,11 +9,10 @@ export type Reply =
   | {kind:'buttons';body:string;buttons:{id:string;title:string}[]}
   | {kind:'list';body:string;button:string;rows:{id:string;title:string;description?:string}[]};
 export type Incoming={text?:string;choiceId?:string};
-export type Session={step:'menu'|'questions'|'confirm'|'handoff'|'done';answers:Record<string,string>;updatedAt:number;seen:string[]};
+export type Session={step:'questions'|'confirm'|'handoff'|'done';answers:Record<string,string>;updatedAt:number;seen:string[]};
 export type FlowResult={session:Session;replies:Reply[];submit?:Record<string,string>};
 
 const DAY=24*60*60*1000;
-const PRIVACY='https://www.joansonbjames.com/privacy';
 const GROUP=quoteInterests[quoteInterests.length-1];
 const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -95,7 +94,6 @@ function answer(q:Question,input:Incoming,a:Record<string,string>):string|{error
   return q.check?q.check(text,a):text;
 }
 
-const greeting:Reply[]=[{kind:'buttons',body:`Hi, thanks for messaging Joanson Baptiste James. I can take a few details for a free insurance quote. It takes about 3 minutes.\n\nBy tapping Get a quote, you agree that Joanson may use these details to contact you about your insurance and financial planning options. Privacy policy: ${PRIVACY}`,buttons:[{id:'menu:quote',title:'Get a quote'},{id:'menu:talk',title:'Talk to Joanson'}]}];
 const handoff:Reply={kind:'text',body:'No problem. Joanson will reply to you here personally. He’s not available from sunset Friday to sunset Saturday. If you’d like a quote later, send the word quote.'};
 
 function summary(a:Record<string,string>):string{
@@ -115,17 +113,16 @@ export function requestBody(a:Record<string,string>,waId:string,requestId:string
 export function handle(previous:Session|null,input:Incoming,now=Date.now()):FlowResult{
   const text=(input.text??'').trim(),idle=previous?now-previous.updatedAt:Infinity;
   const fresh=(step:Session['step'],answers:Record<string,string>={}):Session=>({step,answers,updatedAt:now,seen:previous?.seen??[]});
-  const start=():FlowResult=>{const s=fresh('questions');return {session:s,replies:[ask(nextQuestion(s.answers)!,s.answers)]};};
-  // A conversation left for a week (or a finished one after a month) starts again with the greeting.
-  if(!previous||(previous.step==='done'?idle>30*DAY:idle>7*DAY))return {session:fresh('menu'),replies:greeting};
+  const start=(hello=false):FlowResult=>{
+    const s=fresh('questions'),first=ask(nextQuestion(s.answers)!,s.answers);
+    return {session:s,replies:[hello?{...first,body:'Hi, thanks for messaging Joanson Baptiste James. '+first.body}:first]};
+  };
+  // A first message, a conversation left for a week, or a finished one after a month goes straight to the first question.
+  if(!previous||(previous.step==='done'?idle>30*DAY:idle>7*DAY))return start(true);
   if(/^(restart|start over)$/i.test(text))return start();
-  if(/^(agent|human|talk to joanson)$/i.test(text)||input.choiceId==='menu:talk')return {session:fresh('handoff'),replies:[handoff]};
+  if(/^(agent|human|talk to joanson)$/i.test(text))return {session:fresh('handoff'),replies:[handoff]};
   // While Joanson is handling a chat, or after a request is sent, the assistant stays quiet unless asked.
   if(previous.step==='handoff'||previous.step==='done')return /^quote$/i.test(text)?start():{session:{...previous,updatedAt:now},replies:[]};
-  if(previous.step==='menu'){
-    if(input.choiceId==='menu:quote'||/^(get a quote|quote|yes|start)$/i.test(text))return start();
-    return {session:{...previous,updatedAt:now},replies:greeting};
-  }
   const answers={...previous.answers};
   if(previous.step==='confirm'){
     if(input.choiceId==='confirm:send'||/^(send|send request|yes)$/i.test(text))return {session:{...previous,updatedAt:now},replies:[],submit:answers};
