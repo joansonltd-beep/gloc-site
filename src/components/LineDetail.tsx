@@ -16,7 +16,12 @@ export default function LineDetail({clusterKey,slug}:{clusterKey:ClusterKey;slug
  return <div className="space-y-10">
   <nav aria-label="Page location" className="text-sm text-slate-600"><Link href={`/${cluster.key}`} className="underline">{cluster.title}</Link><span aria-hidden> / </span>{detail.title}</nav>
   <header className="max-w-3xl"><h1 className="text-4xl font-semibold text-brand">{detail.title} in Jamaica</h1><p className="mt-4 text-lg leading-relaxed text-slate-600">{guide.intro}</p></header>
-  <article className="insurance-guide">{guide.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</section>)}</article>
+  <article className="insurance-guide">{guide.sections.map(section=><section key={section.heading}><h2>{section.heading}</h2>{section.paragraphs.map(paragraph=><p key={paragraph}>{paragraph}</p>)}{slug==='health'&&section.heading==='Using your health insurance'&&<>
+    <p>We offer health insurance through Bulwark Insurance Agency. <a className="underline" href="/rates/health-rates-individual-2025-2026.pdf" target="_blank" rel="noopener noreferrer">View individual health insurance rates</a>.</p>
+    <p>If you are employed and can pay through salary deduction, you and your coworkers can take advantage of discounted rates, subject to the plan’s entry requirements and acceptance. Options are available for you alone, you and your spouse or domestic partner <strong>OR</strong> one child, or you, your spouse or domestic partner, and your children or stepchildren.</p>
+    <p><a className="underline" href="/rates/bulwark-health-rates-1-9-persons.png" target="_blank" rel="noopener noreferrer">View salary deduction rates for 1–9 people</a>.</p>
+    <p>Arranging insurance for 10 or more people? <a className="underline" href="/rates/bulwark-health-rates-10-plus-persons.png" target="_blank" rel="noopener noreferrer">View the further discounted rates for groups of 10 or more</a>.</p>
+  </>}</section>)}</article>
   {["health","critical-illness"].includes(slug)&&<GuardIncomeProtector/>}
   <section className="insurance-guide"><h2>Before choosing a plan</h2><ul className="list-disc space-y-3 pl-5">{guide.checks.map(point=><li key={point}>{point}</li>)}</ul></section>
   <div className="flex flex-wrap gap-x-8 gap-y-4">
