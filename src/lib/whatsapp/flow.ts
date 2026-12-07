@@ -41,13 +41,15 @@ function birthDate(text:string,minAge:number){
 // (24 characters at most), the line under it, and the product saved to the sheet.
 export const whatsappHelp:[string,string,string][]=[
   ['Looking after my family','Life insurance so they are cared for if I die','Life insurance'],
-  ['Covering my mortgage','Life cover to help clear a mortgage or loan','Mortgage or loan life cover'],
+  ['Covering mortgage/loans','Life cover to help clear a mortgage or loan','Mortgage or loan life cover'],
   ['Taking care of my health','A health card for doctor and hospital costs','Health insurance'],
   ['Preparing for illness','A lump sum if I am diagnosed with a serious illness','Critical illness'],
+  ['Protecting my income','Money coming in if I can’t work through illness or injury','Income protection'],
+  ['If I have an accident','Cover for injury or death from an accident','Accident cover'],
+  ['Medical-free insurance','Cover without a medical exam','No medical exam insurance'],
   ['Planning my retirement','An income for when I stop working','Pension'],
   ['Building my savings','Saving and investing for the future','Savings and investing'],
-  ['Looking after my staff','Group life, health or pension plans for a team','Group plans'],
-  ['Not sure yet','I would like to talk it through','Not sure'],
+  ['Covering staff/coworkers','Group life, health or pension plans for a team','Group plans'],
 ];
 export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
 const INTRO='Thank you for messaging! This is the first step. I’m just going to ask you some questions to better assist you. Is that okay?';
