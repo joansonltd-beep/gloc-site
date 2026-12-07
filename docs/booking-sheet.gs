@@ -14,6 +14,7 @@ function doPost(e) {
     var data=JSON.parse(envelope.payload);
     // WhatsApp leads carry `whatsapp`, not `phone`, so they are routed before the general checks below.
     if(data.entry==='WhatsApp lead'){lock.waitLock(10000);return saveWhatsAppLead(data);}
+    if(data.entry==='WhatsApp alert') return sendWhatsAppAlert(data);
     if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.name || !data.phone) throw Error('Rejected');
     lock.waitLock(10000);
     if(data.entry==='Quote request') return saveQuoteRequest(data);
@@ -85,4 +86,24 @@ function saveWhatsAppLead(data) {
   sheet.getRange(Math.max(2,last+1),1,1,row.length).setValues([row]);
   SpreadsheetApp.flush();
   return reply({ok:true,saved:true,requestId:data.requestId});
+}
+
+// Health alerts from the website's daily WhatsApp check. The recipients are fixed here,
+// so a request can't send email anywhere else.
+var WHATSAPP_ALERT_TO='joanson@joansonbjames.com,joansonltd@gmail.com';
+function sendWhatsAppAlert(data) {
+  if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || (data.kind!=='problem' && data.kind!=='fixed')) throw Error('Rejected');
+  var problems=(Array.isArray(data.problems)?data.problems:[]).slice(0,8).map(function(p){return '- '+String(p).slice(0,300);});
+  if(data.kind==='fixed'){
+    MailApp.sendEmail(WHATSAPP_ALERT_TO,'WhatsApp assistant is working again','The website\'s daily check found no problems with the WhatsApp assistant on +1 876-312-0015. It is replying again.');
+  } else {
+    MailApp.sendEmail(WHATSAPP_ALERT_TO,'WhatsApp assistant needs attention','The WhatsApp assistant on +1 876-312-0015 may not be replying to people.\n\nWhat the check found:\n'+problems.join('\n')+'\n\nMost often this is the access token. To fix it: business.facebook.com, Settings, System users, generate a new token (expiry Never, permissions whatsapp_business_messaging and whatsapp_business_management), then paste it into WHATSAPP_ACCESS_TOKEN in Vercel and redeploy.\n\nYou\'ll get one email a day while the problem lasts, and one when it\'s fixed.');
+  }
+  return reply({ok:true,saved:true,requestId:data.requestId});
+}
+
+// Run this once from the Apps Script editor (select it, then Run) to allow sending email
+// and to check both inboxes receive it.
+function testWhatsAppAlertEmail() {
+  MailApp.sendEmail(WHATSAPP_ALERT_TO,'Test: WhatsApp assistant alerts','This is a test. Alerts about the WhatsApp assistant will come to these addresses.');
 }

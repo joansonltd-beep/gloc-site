@@ -1,0 +1,3 @@
+{
+  "crons": [{"path": "/api/whatsapp/health", "schedule": "17 14 * * *"}]
+}

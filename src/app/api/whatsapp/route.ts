@@ -5,6 +5,7 @@ import {whatsappConfig,validSignature,sendReplies} from '@/lib/whatsapp/api';
 import {handle,joansonReplied,type Incoming,type Session,type FlowResult} from '@/lib/whatsapp/flow';
 import {parseWhatsAppLead} from '@/lib/whatsapp/lead';
 import {saveWhatsAppLead} from '@/lib/whatsapp/lead-sheet';
+import {reportSendFailure} from '@/lib/whatsapp/health';
 import {readDocument,writeDocument,Conflict} from '@/lib/dashboard/storage';
 
 export async function GET(request:Request){
@@ -37,7 +38,12 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,p
     else result=handle(previous,input);
     const session={...result.session,seen:[...(previous?.seen??[]),messageId].slice(-20)};
     try{await writeDocument(path,session,etag);}catch(e){if(e instanceof Conflict)continue;throw e;}
-    await sendReplies(waId,result.replies);
+    try{await sendReplies(waId,result.replies);}
+    catch(error){
+      const reason=error instanceof Error?error.message.replace(/^WhatsApp send failed: /,'').slice(0,200):'unknown';
+      console.error('[whatsapp] reply not sent:',reason);
+      await reportSendFailure(reason).catch(()=>console.error('[whatsapp] could not send the alert email'));
+    }
     if(result.lead){
       // The answers are also in the WhatsApp chat itself, so a failed save loses nothing.
       const lead=parseWhatsAppLead(result.lead,waId,randomUUID(),new Date(),profileName);

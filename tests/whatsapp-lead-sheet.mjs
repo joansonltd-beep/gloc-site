@@ -15,9 +15,10 @@ function load(source,tabs={}){
     getDisplayValues:()=>rows.slice(r-2,r-2+h).map(row=>[String(row[c-1]).replace(/^'/,'')]),
     setValues:values=>{if(r===1){values[0].forEach((v,i)=>header[c-1+i]=v);}else{assert.equal(c,1);assert.equal(values[0].length,header.length);rows.push(...values);}}})};};
   const book={tabs,getSheetByName:n=>{if(n!=='WhatsApp Leads'){otherWrites.push(n);return null;}return tabs[n]??null;},insertSheet:n=>(tabs[n]=makeSheet(n))};
-  const context=vm.createContext({LockService:{getScriptLock:()=>{let held=false;return {waitLock:()=>held=true,hasLock:()=>held,releaseLock:()=>held=false};}},PropertiesService:{getScriptProperties:()=>({getProperty:()=>'fixture-only'})},Utilities:{computeHmacSha256Signature:(data,key)=>Array.from(createHmac('sha256',key).update(data).digest())},SpreadsheetApp:{openById:id=>{assert.equal(id,'1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s');return book;},flush:()=>{}},ContentService:{MimeType:{JSON:'json'},createTextOutput:text=>({setMimeType:()=>JSON.parse(text)})}});
+  const mail=[];
+  const context=vm.createContext({MailApp:{sendEmail:(to,subject,body)=>mail.push({to,subject,body})},LockService:{getScriptLock:()=>{let held=false;return {waitLock:()=>held=true,hasLock:()=>held,releaseLock:()=>held=false};}},PropertiesService:{getScriptProperties:()=>({getProperty:()=>'fixture-only'})},Utilities:{computeHmacSha256Signature:(data,key)=>Array.from(createHmac('sha256',key).update(data).digest())},SpreadsheetApp:{openById:id=>{assert.equal(id,'1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s');return book;},flush:()=>{}},ContentService:{MimeType:{JSON:'json'},createTextOutput:text=>({setMimeType:()=>JSON.parse(text)})}});
   vm.runInContext(source,context);
-  return {context,tabs,otherWrites};
+  return {context,tabs,otherWrites,mail};
 }
 const lead={entry:'WhatsApp lead',requestId:'8f3c2a91-0000-4000-8000-123456789abc',name:'=HYPERLINK("x")',whatsapp:'+18765550100',dateOfBirth:'2007-03-10',age:19,maritalStatus:'Single',smokingStatus:'Non-smoker',employment:'Student',occupation:'Student',interest:'Health insurance',payerRequired:'Yes',payerName:'Marcia Smith',payerDateOfBirth:'1975-01-01',payerAge:51,payerEmployment:'Self employed',payerOccupation:'Shop owner',payerPhone:'876 555 0199',cameFrom:'Facebook or Instagram ad',adOrPost:'Protect your family',sourceUrl:'https://fb.me/x'};
 const envelope=(data)=>{const timestamp=Date.now(),payload=JSON.stringify(data);return {postData:{contents:JSON.stringify({timestamp,payload,signature:createHmac('sha256','fixture-only').update(`${timestamp}.${payload}`).digest('hex')})}};};
@@ -36,6 +37,11 @@ assert.equal(updated.context.doPost(envelope({entry:'WhatsApp lead',requestId:'8
 const no=tab.rows.at(-1),at=name=>no[tab.header.indexOf(name)];
 assert.equal(at('Name'),"'Keisha B");assert.equal(at('WhatsApp number'),"'+18765550111");assert.equal(at('Date of birth'),'');assert.equal(at('Status'),"'Said no to questions");assert.equal(at('Notes'),"'Name is from their WhatsApp profile");
 assert.equal(updated.context.doPost(envelope({entry:'WhatsApp lead',requestId:'8f3c2a91-0000-4000-8000-1234567890ab',name:'X',whatsapp:'+18765550112'})).saved,false,'a lead without answers that did not say no is still rejected');
+// Health alerts: fixed recipients, problem and fixed emails, nothing written to the sheet.
+assert.equal(updated.context.doPost(envelope({entry:'WhatsApp alert',requestId:'8f3c2a91-0000-4000-8000-1234567890ac',kind:'problem',problems:['the access token has expired'],to:'someone@else.com'})).saved,true);
+assert.equal(updated.mail.length,1);assert.equal(updated.mail[0].to,'joanson@joansonbjames.com,joansonltd@gmail.com','recipients fixed in the script');assert.match(updated.mail[0].body,/- the access token has expired/);
+assert.equal(updated.context.doPost(envelope({entry:'WhatsApp alert',requestId:'8f3c2a91-0000-4000-8000-1234567890ad',kind:'fixed'})).saved,true);assert.match(updated.mail[1].subject,/working again/);
+assert.equal(updated.context.doPost(envelope({entry:'WhatsApp alert',requestId:'8f3c2a91-0000-4000-8000-1234567890ae',kind:'spam'})).saved,false);assert.equal(updated.mail.length,2);
 assert.deepEqual(updated.otherWrites,[],'no other tab touched');
 
 // A tab made by the first WhatsApp Leads script (commit 288044e, no marital or smoker columns):
@@ -55,4 +61,4 @@ assert.equal(second.context.doPost(envelope(lead)).saved,true);assert.equal(migr
 const before=load(execFileSync('git',['show','ff18081:docs/booking-sheet.gs'],{encoding:'utf8'}));
 assert.equal(before.context.doPost(envelope(lead)).saved,false);
 assert.deepEqual(before.otherWrites,[],'old script does not write the lead anywhere');
-console.log('WhatsApp lead sheet passed: new tab with headers, payer and ad source columns, formula safety, deduplication, required fields, leads who said no, and old script rejects instead of misfiling, and an existing tab gets marital and smoker columns added in place.');
+console.log('WhatsApp lead sheet passed: new tab with headers, payer and ad source columns, formula safety, deduplication, required fields, leads who said no, alert emails to fixed addresses, and old script rejects instead of misfiling, and an existing tab gets marital and smoker columns added in place.');
