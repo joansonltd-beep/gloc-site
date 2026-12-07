@@ -77,7 +77,7 @@ function source(referral?:Referral):Record<string,string>{
   return {cameFrom:type,adOrPost:(referral.headline??'').slice(0,200),sourceUrl:(referral.sourceUrl??'').slice(0,300)};
 }
 
-const handoff:Reply={kind:'text',body:'No problem. You can message Joanson directly on WhatsApp at +1 (876) 210-9898. He’s not available from sunset Friday to sunset Saturday.'};
+const handoff:Reply={kind:'text',body:'No problem. You can message Joanson directly on WhatsApp at +1 (876) 210-9898. He’ll respond within 24 hours.'};
 
 export function handle(previous:Session|null,input:Incoming,now=Date.now()):FlowResult{
   const text=(input.text??'').trim(),idle=previous?now-previous.updatedAt:Infinity;
@@ -101,7 +101,7 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   if(next)return {session:{...previous,answers,updatedAt:now},replies:[ask(next)]};
   const name=answers.name.split(' ')[0];
   // Answers go to the lead sheet; the saved conversation keeps none of them.
-  return {session:{step:'done',answers:{},updatedAt:now,seen},lead:answers,replies:[{kind:'text',body:`Thanks, ${name}. Joanson will message you on WhatsApp from his main number, +1 (876) 210-9898, shortly. He’s not available from sunset Friday to sunset Saturday.`}]};
+  return {session:{step:'done',answers:{},updatedAt:now,seen},lead:answers,replies:[{kind:'text',body:`Thanks, ${name}. Joanson will message you on WhatsApp from his main number, +1 (876) 210-9898, within 24 hours.`}]};
 }
 
 // Joanson replied from the WhatsApp Business app, so the assistant steps back.
