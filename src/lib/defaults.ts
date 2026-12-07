@@ -31,7 +31,7 @@ export type AboutData = {
 };
 
 export const DEFAULT_SETTINGS: SiteSettings = {
-  whatsappNumber: "18763120015",
+  whatsappNumber: "18762109898",
   professionalDescription: "Insurance Guidance in Jamaica",
   footerDisclaimer:
     "Information on this website is general in nature and does not constitute financial, legal or tax advice. Insurance products, eligibility, terms and pricing vary by insurer and individual circumstances.",

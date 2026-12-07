@@ -26,7 +26,7 @@ export default function InsuranceLanding({page, photo, headshot}: {page:Page;pho
   const options=landingOptions(page);
   const cards=page.cards.filter(card=>SHOW_GUARDIAN_INDIVIDUAL_HEALTH || !card.hidden);
   const book=`/book?age=${page.age}&type=${page.type}`;
-  const wa=(message=page.message)=>`https://wa.me/18763120015?text=${encodeURIComponent(message)}`;
+  const wa=(message=page.message)=>`https://wa.me/18762109898?text=${encodeURIComponent(message)}`;
   function choose(index:number) {
     const card=cards[index];
     const matching=landingCardOption(page,card,index);
