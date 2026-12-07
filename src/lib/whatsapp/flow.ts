@@ -49,7 +49,7 @@ export const whatsappHelp:[string,string,string][]=[
   ['Medical-free insurance','Cover without a medical exam','No medical exam insurance'],
   ['Planning my retirement','An income for when I stop working','Pension'],
   ['Building my savings','Saving and investing for the future','Savings and investing'],
-  ['Covering staff/coworkers','Group life, health or pension plans for a team','Group plans'],
+  ['Covering staff/coworkers','Group life, health or pension plans for salaried individuals','Group plans'],
 ];
 export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
 const INTRO='Thank you for messaging! This is the first step. I’m just going to ask you some questions to better assist you. Is that okay?';
