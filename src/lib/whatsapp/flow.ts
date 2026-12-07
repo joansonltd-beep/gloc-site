@@ -1,7 +1,7 @@
 // WhatsApp assistant for people who message the business (often from the
 // Facebook page or an ad): the conversation itself, with no network or storage.
 // It asks a few questions one at a time, then hands the answers back as a lead.
-import {quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
+import {quoteMarital,quoteSmoking,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
 
 export type Reply =
   | {kind:'text';body:string}
@@ -50,10 +50,14 @@ export const whatsappHelp:[string,string,string][]=[
   ['Not sure yet','I would like to talk it through','Not sure'],
 ];
 export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
+const INTRO='Thank you for messaging! This is the first step. I’m just going to ask you some questions to better assist you. Is that okay?';
 // The order here is the order of the conversation.
 const QUESTIONS:Question[]=[
+  {key:'okay',prompt:INTRO,choices:[{value:'Yes',title:'Yes, that’s fine'},{value:'No',title:'No thanks'}]},
   {key:'name',prompt:'What is your full name?',check:length(2,100,'Please send your full name.')},
   {key:'dateOfBirth',prompt:'What is your date of birth? Please send it as DD/MM/YYYY.',check:t=>birthDate(t,0)},
+  {key:'maritalStatus',list:true,prompt:'What is your marital status?',choices:opts(quoteMarital,quoteMarital)},
+  {key:'smokingStatus',prompt:'Do you smoke?',choices:opts(quoteSmoking,['No, I don’t smoke','Yes, I smoke'])},
   {key:'employment',list:true,prompt:'Are you employed?',choices:opts(quoteEmployment,['Yes, employed','Not employed','Self employed','Retired','Student'])},
   {key:'occupation',prompt:'What is your occupation?',check:length(2,100,'Please type your occupation.')},
   {key:'payerName',when:needsPayer,prompt:'Because you’re a student or not employed, I also need some details for the person who would pay for the cover. They must be 18 or older.\n\nWhat is the payer’s full name?',check:length(2,100,'Please send the payer’s full name.')},
@@ -77,6 +81,10 @@ function answer(q:Question,input:Incoming):string|{error:string}{
   if(q.choices){
     if(input.choiceId?.startsWith(q.key+':')){const c=q.choices[Number(input.choiceId.slice(q.key.length+1))];if(c)return c.value;}
     const lower=text.toLowerCase(),n=Number(text);
+    if(q.key==='okay'&&!input.choiceId){
+      if(/^(y|yes|yeah|yea|yep|yup|sure|ok|okay|k|alright|fine|go ahead|of course|no problem)\b/i.test(text))return 'Yes';
+      if(/^(n|no|nope|nah|not now|no thanks)\b/i.test(text))return 'No';
+    }
     const c=q.choices.find(c=>c.title.toLowerCase()===lower||c.value.toLowerCase()===lower)??(Number.isInteger(n)&&n>=1?q.choices[n-1]:undefined);
     return c?c.value:{error:'Please tap one of the options below.'};
   }
@@ -95,13 +103,12 @@ const handoff:Reply={kind:'text',body:'No problem. You can call Joanson on +1 (8
 export function handle(previous:Session|null,input:Incoming,now=Date.now()):FlowResult{
   const text=(input.text??'').trim(),idle=previous?now-previous.updatedAt:Infinity;
   const seen=previous?.seen??[];
-  const start=(hello:boolean):FlowResult=>{
-    const first=ask(QUESTIONS[0]);
-    return {session:{step:'questions',answers:source(input.referral),updatedAt:now,seen},replies:[hello?{...first,body:'Hi, thanks for messaging Joanson Baptiste James. '+first.body}:first]};
+  const start=():FlowResult=>{
+    return {session:{step:'questions',answers:source(input.referral),updatedAt:now,seen},replies:[ask(QUESTIONS[0])]};
   };
   // A first message, a conversation left for a week, or a finished one after a month starts the questions.
-  if(!previous||(previous.step==='questions'?idle>7*DAY:idle>30*DAY))return start(true);
-  if(/^(restart|start over)$/i.test(text))return start(false);
+  if(!previous||(previous.step==='questions'?idle>7*DAY:idle>30*DAY))return start();
+  if(/^(restart|start over)$/i.test(text))return start();
   if(/^(agent|human|talk to joanson)$/i.test(text))return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[handoff]};
   // While Joanson is handling a chat, or after the questions are done, the assistant stays quiet.
   if(previous.step!=='questions')return {session:{...previous,updatedAt:now},replies:[]};
@@ -109,6 +116,8 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   const q=nextQuestion(answers)!;
   const value=answer(q,input);
   if(typeof value!=='string')return {session:{...previous,updatedAt:now},replies:[{kind:'text',body:value.error},ask(q)]};
+  // Said no to the questions: give them Joanson's numbers and step back.
+  if(q.key==='okay'&&value==='No')return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[handoff]};
   answers[q.key]=value;
   const next=nextQuestion(answers);
   if(next)return {session:{...previous,answers,updatedAt:now},replies:[ask(next)]};

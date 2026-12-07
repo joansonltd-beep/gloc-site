@@ -110,8 +110,10 @@ the first time a lead arrives.
 
 ## How it behaves
 
-- Questions, in order: full name, date of birth, employment type, occupation,
-  and what they would like help with.
+- It first asks whether it's okay to ask some questions. If they say no, it
+  gives Joanson's numbers and stays quiet.
+- Questions, in order: full name, date of birth, marital status, smoker or
+  not, employment type, occupation, and what they would like help with.
 - If the employment answer is No or Student, it also asks for the person who
   would pay: name, date of birth (must be 18 or older), employment, occupation
   and phone.

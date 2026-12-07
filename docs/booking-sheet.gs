@@ -70,13 +70,15 @@ function saveQuoteRequest(data) {
 function saveWhatsAppLead(data) {
   if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.name || !data.whatsapp || !data.dateOfBirth || !data.employment || !data.occupation || !data.interest) throw Error('Rejected');
   var book=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s');
-  var headers=['Received at','Name','WhatsApp number','Date of birth','Age','Employment','Occupation','Help with','Payer needed','Payer name','Payer date of birth','Payer age','Payer employment','Payer occupation','Payer phone','Came from','Ad or post','Link','Status','Notes','Request ID'];
+  var headers=['Received at','Name','WhatsApp number','Date of birth','Age','Marital status','Smoker','Employment','Occupation','Help with','Payer needed','Payer name','Payer date of birth','Payer age','Payer employment','Payer occupation','Payer phone','Came from','Ad or post','Link','Status','Notes','Request ID'];
   var sheet=book.getSheetByName('WhatsApp Leads');
   if(!sheet){sheet=book.insertSheet('WhatsApp Leads');sheet.getRange(1,1,1,headers.length).setValues([headers]);sheet.setFrozenRows(1);}
-  if(sheet.getRange(1,21).getValue()!=='Request ID') throw Error('Sheet changed');
+  // A tab made before marital status and smoker were asked gets those two columns added after Age.
+  if(sheet.getRange(1,6).getValue()==='Employment' && sheet.getRange(1,21).getValue()==='Request ID'){sheet.insertColumnsAfter(5,2);sheet.getRange(1,6,1,2).setValues([['Marital status','Smoker']]);}
+  if(sheet.getRange(1,23).getValue()!=='Request ID') throw Error('Sheet changed');
   var last=sheet.getLastRow();
-  if(last>=2 && sheet.getRange(2,21,last-1,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
-  var row=[new Date().toISOString(),data.name,data.whatsapp,data.dateOfBirth,data.age,data.employment,data.occupation,data.interest,data.payerRequired,data.payerName,data.payerDateOfBirth,data.payerAge,data.payerEmployment,data.payerOccupation,data.payerPhone,data.cameFrom,data.adOrPost,data.sourceUrl,'New lead','',data.requestId];
+  if(last>=2 && sheet.getRange(2,23,last-1,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
+  var row=[new Date().toISOString(),data.name,data.whatsapp,data.dateOfBirth,data.age,data.maritalStatus,data.smokingStatus,data.employment,data.occupation,data.interest,data.payerRequired,data.payerName,data.payerDateOfBirth,data.payerAge,data.payerEmployment,data.payerOccupation,data.payerPhone,data.cameFrom,data.adOrPost,data.sourceUrl,'New lead','',data.requestId];
   row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
   sheet.getRange(Math.max(2,last+1),1,1,row.length).setValues([row]);
   SpreadsheetApp.flush();
