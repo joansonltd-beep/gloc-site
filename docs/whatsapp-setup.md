@@ -1,6 +1,6 @@
 # WhatsApp assistant: setup
 
-When someone messages the business WhatsApp number (often after tapping the
+When someone messages the assistant's WhatsApp number (often after tapping the
 Facebook page or an ad), the assistant asks a few questions one at a time and
 saves the answers to the **WhatsApp Leads** tab of the Joanson Leads sheet. The
 code is in `src/lib/whatsapp/` and `src/app/api/whatsapp/route.ts`. It stays
@@ -20,18 +20,23 @@ Blob storage, which counts toward the free plan's monthly storage operations.
 3. In the app, open **App settings** → **Basic**. Add the privacy policy URL
    `https://www.joansonbjames.com/privacy` and save.
 
-## 2. Connect the phone number
+## 2. Add the assistant's phone number
 
-1. In the app, open **WhatsApp** → **API Setup** (or **Getting started**) and add
-   a phone number.
-2. If Meta offers to connect the number already used in the **WhatsApp Business
-   app** ("coexistence"), choose that and follow the QR code steps in the app on
-   your phone. You keep chatting from the app as normal.
-3. If coexistence isn't offered, stop here and decide whether to use a second
-   number for the assistant. A number moved to the platform without coexistence
-   can no longer be used in the phone app.
-4. On the API Setup page, copy the **Phone number ID** (a long number, not the
-   phone number itself).
+The assistant uses a second number, separate from Joanson's main WhatsApp
+Business number (+1 876 210 9898), which stays in the phone app as it is.
+
+1. The second number must not be on WhatsApp or WhatsApp Business. If it is,
+   delete that WhatsApp account first (in that app: Settings, Account, Delete
+   account).
+2. In the Meta app, open **WhatsApp** → **API Setup** → **Add phone number**.
+3. Display name: **Joanson Baptiste James**. Category: Finance. Fill in the
+   business details.
+4. Enter the number and choose **Text message** or **Phone call** to get the
+   code. Enter the code.
+5. On the API Setup page, pick the new number in the **From** list and copy its
+   **Phone number ID** (a long number, not the phone number itself).
+6. Meta reviews the display name. Messages work while it is pending, but the
+   name only shows after approval.
 
 ## 3. Create a permanent access token
 
@@ -83,17 +88,25 @@ the first time a lead arrives.
    **Edit**.
 2. Callback URL: `https://www.joansonbjames.com/api/whatsapp`
 3. Verify token: the same phrase you used for `WHATSAPP_VERIFY_TOKEN`.
-4. **Verify and save**. Under **Webhook fields**, subscribe to **messages**. If
-   **smb_message_echoes** is listed (it is with coexistence), subscribe to it as
-   well: it lets the assistant step back when you reply from your phone.
+4. **Verify and save**. Under **Webhook fields**, subscribe to **messages**.
 
 ## 8. Go live and test
 
 1. Switch the app from **Development** to **Live** at the top of the app
    dashboard. In Development mode only listed test numbers get replies.
-2. From a different phone, send "Hi" to the business number. You should get
+2. Add a payment method in WhatsApp Manager if Meta asks. Replies to people
+   who message first are free, but Meta may still want a card on file.
+3. From a different phone, send "Hi" to the new number. You should get
    "Hi, thanks for messaging Joanson Baptiste James. What is your full name?"
-3. Answer the questions and check that a row appears in the WhatsApp Leads tab.
+4. Answer the questions and check that a row appears in the WhatsApp Leads tab.
+
+## 9. Point Facebook at the new number
+
+1. Facebook Page → **Settings** → **Linked accounts** → **WhatsApp**. Connect the
+   new number (Meta sends a code to it by text or call). This changes the
+   page's WhatsApp button and lets click-to-WhatsApp ads use it.
+2. In Ads Manager, set WhatsApp ads to the new number.
+3. Joanson's main number stays on the website and business cards as it is.
 
 ## How it behaves
 
@@ -104,10 +117,12 @@ the first time a lead arrives.
   and phone.
 - If someone came from a Facebook or Instagram ad or post, the lead records
   which one.
-- When you reply to someone yourself from the WhatsApp Business app, the
-  assistant stops asking that person questions.
-- Typing `agent` also makes it go quiet; typing `restart` starts the questions
-  again.
+- The new number is for questions only. Nobody reads it like a normal inbox.
+  The last message tells people Joanson will contact them from his main
+  number, +1 (876) 210-9898, and he does that from his WhatsApp Business app
+  using the WhatsApp number saved in the sheet.
+- Typing `agent` gives them the main number and the assistant goes quiet;
+  typing `restart` starts the questions again.
 - After the questions are answered, or after you've taken over, it stays quiet
   with that person for 30 days. A conversation left half finished for a week
   starts again from the first question.

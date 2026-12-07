@@ -25,7 +25,7 @@ pick('Yes, employed');assert.equal(body(),'What is your occupation?');
 type('Security guard');assert.equal(body(),'What would you like help with?');
 pick('Life cover for family');
 assert.equal(session!.step,'done');assert.deepEqual(session!.answers,{},'answers not kept');
-assert.match(body(),/^Thanks, Keisha\. Joanson will reply/);
+assert.match(body(),/^Thanks, Keisha\. Joanson will message you on WhatsApp from his main number, \+1 \(876\) 210-9898/);
 let saved=parseWhatsAppLead(lead!,'18765550100',randomUUID(),today);
 assert.ok(saved);assert.equal(saved!.whatsapp,'+18765550100');assert.equal(saved!.cameFrom,'Facebook or Instagram ad');assert.equal(saved!.adOrPost,'Protect your family');assert.equal(saved!.payerRequired,'No');assert.equal(saved!.age,35);
 assert.ok(!('phone' in saved!),'number sent as whatsapp, not phone');
