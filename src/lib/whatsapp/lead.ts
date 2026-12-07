@@ -1,4 +1,5 @@
-import {quoteInterests,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
+import {quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
+import {whatsappHelpValues} from './flow';
 
 // Checks the assistant's answers before they go to the WhatsApp Leads tab.
 // The number is sent as `whatsapp`, never `phone`: the sheet script's older
@@ -6,7 +7,7 @@ import {quoteInterests,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsP
 // instead of writing them to the wrong tab.
 export function parseWhatsAppLead(a:Record<string,string>,waId:string,requestId:string,today=new Date()){
   const age=quoteAge(a.dateOfBirth??'',today);
-  if(!a.name||age===null||!quoteEmployment.includes(a.employment)||!a.occupation||!quoteInterests.includes(a.interest)||!/^\d{7,15}$/.test(waId))return null;
+  if(!a.name||age===null||!quoteEmployment.includes(a.employment)||!a.occupation||!whatsappHelpValues.includes(a.interest)||!/^\d{7,15}$/.test(waId))return null;
   const needsPayer=quoteNeedsPayer(a.employment);
   let payer={};
   if(needsPayer){

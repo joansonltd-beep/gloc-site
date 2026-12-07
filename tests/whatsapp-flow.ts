@@ -23,9 +23,9 @@ type('Keisha Brown');assert.match(body(),/date of birth/);
 type('14/02/1991');assert.equal(body(),'Are you employed?');
 pick('Yes, employed');assert.equal(body(),'What is your occupation?');
 type('Security guard');assert.equal(body(),'What would you like help with?');
-pick('Life cover for family');
+pick('Looking after my family');
 assert.equal(session!.step,'done');assert.deepEqual(session!.answers,{},'answers not kept');
-assert.match(body(),/^Thanks, Keisha\. Joanson will message you on WhatsApp from his main number, \+1 \(876\) 210-9898/);
+assert.equal(body(),'Thanks, Keisha. Joanson will get back to you within 24 hours, by call from +1 (876) 319-5639 or WhatsApp from +1 (876) 210-9898.');assert.equal(lead!.interest,'Looking after my family (Life insurance)');
 let saved=parseWhatsAppLead(lead!,'18765550100',randomUUID(),today);
 assert.ok(saved);assert.equal(saved!.whatsapp,'+18765550100');assert.equal(saved!.cameFrom,'Facebook or Instagram ad');assert.equal(saved!.adOrPost,'Protect your family');assert.equal(saved!.payerRequired,'No');assert.equal(saved!.age,35);
 assert.ok(!('phone' in saved!),'number sent as whatsapp, not phone');
@@ -40,7 +40,7 @@ type('Marcia Smith');type('01/01/2012');assert.match(last[0].body,/18 or older/,
 type('01/01/1975');pick('Self employed');type('Shop owner');type('876 555 0199');type('3');
 saved=parseWhatsAppLead(lead!,'12465550123',randomUUID(),today);
 assert.ok(saved,'student lead with payer passes');
-assert.equal(saved!.payerRequired,'Yes');assert.equal((saved as Record<string,unknown>).payerName,'Marcia Smith');assert.equal(saved!.interest,'Getting health insurance (a health card)');assert.equal(saved!.cameFrom,'Direct message');
+assert.equal(saved!.payerRequired,'Yes');assert.equal((saved as Record<string,unknown>).payerName,'Marcia Smith');assert.equal(saved!.interest,'Taking care of my health (Health insurance)');assert.equal(saved!.cameFrom,'Direct message');
 
 // 3. Restart, agent, Joanson replying, stale taps, expiry
 session=null;type('hi');type('Test Person');

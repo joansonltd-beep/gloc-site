@@ -28,8 +28,8 @@ assert.equal(updated.context.doPost(envelope(lead)).saved,true);assert.equal(tab
 assert.equal(updated.context.doPost(envelope({...lead,requestId:'8f3c2a91-0000-4000-8000-123456789abd',occupation:''})).saved,false);
 assert.deepEqual(updated.otherWrites,[],'no other tab touched');
 
-// Script as currently deployed (before this change): a WhatsApp lead is rejected, not written to the Leads tab.
-const before=load(execFileSync('git',['show','HEAD:docs/booking-sheet.gs'],{encoding:'utf8'}));
+// Script before the WhatsApp Leads tab (commit ff18081): a WhatsApp lead is rejected, not written to the Leads tab.
+const before=load(execFileSync('git',['show','ff18081:docs/booking-sheet.gs'],{encoding:'utf8'}));
 assert.equal(before.context.doPost(envelope(lead)).saved,false);
 assert.deepEqual(before.otherWrites,[],'old script does not write the lead anywhere');
 console.log('WhatsApp lead sheet passed: new tab with headers, payer and ad source columns, formula safety, deduplication, required fields, and old script rejects instead of misfiling.');

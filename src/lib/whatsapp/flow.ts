@@ -1,7 +1,7 @@
 // WhatsApp assistant for people who message the business (often from the
 // Facebook page or an ad): the conversation itself, with no network or storage.
 // It asks a few questions one at a time, then hands the answers back as a lead.
-import {quoteInterests,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
+import {quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
 
 export type Reply =
   | {kind:'text';body:string}
@@ -37,6 +37,19 @@ function birthDate(text:string,minAge:number){
   return iso;
 }
 
+// What people can pick for "What would you like help with?": the title shown
+// (24 characters at most), the line under it, and the product saved to the sheet.
+export const whatsappHelp:[string,string,string][]=[
+  ['Looking after my family','Life insurance so they are cared for if I die','Life insurance'],
+  ['Covering my mortgage','Life cover to help clear a mortgage or loan','Mortgage or loan life cover'],
+  ['Taking care of my health','A health card for doctor and hospital costs','Health insurance'],
+  ['Preparing for illness','A lump sum if I am diagnosed with a serious illness','Critical illness'],
+  ['Planning my retirement','An income for when I stop working','Pension'],
+  ['Building my savings','Saving and investing for the future','Savings and investing'],
+  ['Looking after my staff','Group life, health or pension plans for a team','Group plans'],
+  ['Not sure yet','I would like to talk it through','Not sure'],
+];
+export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
 // The order here is the order of the conversation.
 const QUESTIONS:Question[]=[
   {key:'name',prompt:'What is your full name?',check:length(2,100,'Please send your full name.')},
@@ -48,7 +61,7 @@ const QUESTIONS:Question[]=[
   {key:'payerEmployment',when:needsPayer,prompt:'Is the payer employed?',choices:opts(quotePayerEmployment,['Employed','Self employed','Retired'])},
   {key:'payerOccupation',when:needsPayer,prompt:'What is the payer’s occupation?',check:length(2,100,'Please type the payer’s occupation.')},
   {key:'payerPhone',when:needsPayer,prompt:'What is the payer’s phone number? Include the area code.',check:t=>/^[+\d\s()-]+$/.test(t)&&t.replace(/\D/g,'').length>=7&&t.replace(/\D/g,'').length<=15?t:{error:'Please send a phone number with the area code, for example 876 555 0100.'}},
-  {key:'interest',list:true,prompt:'What would you like help with?',choices:quoteInterests.map((value,i)=>({value,description:value,title:['Life cover for family','Life cover for a loan','Health insurance','Critical illness','Pension and retirement','Saving and investing','Group plans for a team'][i]}))},
+  {key:'interest',list:true,prompt:'What would you like help with?',choices:whatsappHelp.map(([title,description,product])=>({value:`${title} (${product})`,title,description}))},
 ];
 
 function nextQuestion(a:Record<string,string>){return QUESTIONS.find(q=>(q.when?.(a)??true)&&!(q.key in a));}
@@ -77,7 +90,7 @@ function source(referral?:Referral):Record<string,string>{
   return {cameFrom:type,adOrPost:(referral.headline??'').slice(0,200),sourceUrl:(referral.sourceUrl??'').slice(0,300)};
 }
 
-const handoff:Reply={kind:'text',body:'No problem. You can message Joanson directly on WhatsApp at +1 (876) 210-9898. He’ll respond within 24 hours.'};
+const handoff:Reply={kind:'text',body:'No problem. You can call Joanson on +1 (876) 319-5639 or WhatsApp him at +1 (876) 210-9898. He’ll respond within 24 hours.'};
 
 export function handle(previous:Session|null,input:Incoming,now=Date.now()):FlowResult{
   const text=(input.text??'').trim(),idle=previous?now-previous.updatedAt:Infinity;
@@ -101,7 +114,7 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   if(next)return {session:{...previous,answers,updatedAt:now},replies:[ask(next)]};
   const name=answers.name.split(' ')[0];
   // Answers go to the lead sheet; the saved conversation keeps none of them.
-  return {session:{step:'done',answers:{},updatedAt:now,seen},lead:answers,replies:[{kind:'text',body:`Thanks, ${name}. Joanson will message you on WhatsApp from his main number, +1 (876) 210-9898, within 24 hours.`}]};
+  return {session:{step:'done',answers:{},updatedAt:now,seen},lead:answers,replies:[{kind:'text',body:`Thanks, ${name}. Joanson will get back to you within 24 hours, by call from +1 (876) 319-5639 or WhatsApp from +1 (876) 210-9898.`}]};
 }
 
 // Joanson replied from the WhatsApp Business app, so the assistant steps back.
