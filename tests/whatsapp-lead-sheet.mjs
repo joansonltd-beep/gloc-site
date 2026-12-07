@@ -31,6 +31,11 @@ const col=name=>tab.rows[0][tab.header.indexOf(name)];
 assert.equal(col('Marital status'),"'Single");assert.equal(col('Smoker'),"'Non-smoker");assert.equal(col('Payer name'),"'Marcia Smith");assert.equal(col('Came from'),"'Facebook or Instagram ad");assert.equal(col('Status'),"'New lead");
 assert.equal(updated.context.doPost(envelope(lead)).saved,true);assert.equal(tab.rows.length,1,'retries are not saved twice');
 assert.equal(updated.context.doPost(envelope({...lead,requestId:'8f3c2a91-0000-4000-8000-123456789abd',occupation:''})).saved,false);
+// Someone who said no: saved with only their number, profile name and source.
+assert.equal(updated.context.doPost(envelope({entry:'WhatsApp lead',requestId:'8f3c2a91-0000-4000-8000-1234567890aa',declined:'Yes',name:'Keisha B',whatsapp:'+18765550111',cameFrom:'Facebook or Instagram ad',adOrPost:'Protect your family',sourceUrl:''})).saved,true);
+const no=tab.rows.at(-1),at=name=>no[tab.header.indexOf(name)];
+assert.equal(at('Name'),"'Keisha B");assert.equal(at('WhatsApp number'),"'+18765550111");assert.equal(at('Date of birth'),'');assert.equal(at('Status'),"'Said no to questions");assert.equal(at('Notes'),"'Name is from their WhatsApp profile");
+assert.equal(updated.context.doPost(envelope({entry:'WhatsApp lead',requestId:'8f3c2a91-0000-4000-8000-1234567890ab',name:'X',whatsapp:'+18765550112'})).saved,false,'a lead without answers that did not say no is still rejected');
 assert.deepEqual(updated.otherWrites,[],'no other tab touched');
 
 // A tab made by the first WhatsApp Leads script (commit 288044e, no marital or smoker columns):
@@ -50,4 +55,4 @@ assert.equal(second.context.doPost(envelope(lead)).saved,true);assert.equal(migr
 const before=load(execFileSync('git',['show','ff18081:docs/booking-sheet.gs'],{encoding:'utf8'}));
 assert.equal(before.context.doPost(envelope(lead)).saved,false);
 assert.deepEqual(before.otherWrites,[],'old script does not write the lead anywhere');
-console.log('WhatsApp lead sheet passed: new tab with headers, payer and ad source columns, formula safety, deduplication, required fields, and old script rejects instead of misfiling, and an existing tab gets marital and smoker columns added in place.');
+console.log('WhatsApp lead sheet passed: new tab with headers, payer and ad source columns, formula safety, deduplication, required fields, leads who said no, and old script rejects instead of misfiling, and an existing tab gets marital and smoker columns added in place.');

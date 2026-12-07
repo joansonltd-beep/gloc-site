@@ -52,7 +52,7 @@ export const whatsappHelp:[string,string,string][]=[
   ['Covering staff/coworkers','Group life, health or pension plans for salaried individuals','Group plans'],
 ];
 export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
-const INTRO='Thank you for messaging! This is the first step. I’m just going to ask you some questions to better assist you. Is that okay?';
+const INTRO='Hi, thanks for reaching out and taking this first step 😊. In order to better assist you, I’m going to ask you a few questions, is that okay?';
 // The order here is the order of the conversation.
 const QUESTIONS:Question[]=[
   {key:'okay',prompt:INTRO,choices:[{value:'Yes',title:'Yes, that’s fine'},{value:'No',title:'No thanks'}]},
@@ -118,8 +118,8 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   const q=nextQuestion(answers)!;
   const value=answer(q,input);
   if(typeof value!=='string')return {session:{...previous,updatedAt:now},replies:[{kind:'text',body:value.error},ask(q)]};
-  // Said no to the questions: give them Joanson's numbers and step back.
-  if(q.key==='okay'&&value==='No')return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[handoff]};
+  // Said no to the questions: give them Joanson's numbers, step back, and still record them as a lead.
+  if(q.key==='okay'&&value==='No')return {session:{step:'handoff',answers:{},updatedAt:now,seen},lead:{...answers,declined:'Yes'},replies:[handoff]};
   answers[q.key]=value;
   const next=nextQuestion(answers);
   if(next)return {session:{...previous,answers,updatedAt:now},replies:[ask(next)]};

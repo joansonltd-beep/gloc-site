@@ -27,7 +27,7 @@ function incoming(message:WaMessage):Incoming|null{
 // One private file per conversation, named by a hash so phone numbers don't appear in paths.
 const sessionPath=(waId:string)=>`whatsapp/sessions/${createHash('sha256').update(waId).digest('hex')}.json`;
 
-async function processMessage(waId:string,messageId:string,input:Incoming|null){
+async function processMessage(waId:string,messageId:string,input:Incoming|null,profileName=''){
   const path=sessionPath(waId);
   for(let attempt=0;attempt<3;attempt++){
     const {value:previous,etag}=await readDocument<Session|null>(path,null);
@@ -40,7 +40,7 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null){
     await sendReplies(waId,result.replies);
     if(result.lead){
       // The answers are also in the WhatsApp chat itself, so a failed save loses nothing.
-      const lead=parseWhatsAppLead(result.lead,waId,randomUUID());
+      const lead=parseWhatsAppLead(result.lead,waId,randomUUID(),new Date(),profileName);
       try{if(!lead)throw Error('Lead rejected');await saveWhatsAppLead(lead);}
       catch(error){console.error('[whatsapp] lead not saved to sheet:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
@@ -62,7 +62,7 @@ export async function POST(request:Request){
   if(!config)return new Response('Not configured',{status:404});
   const raw=await request.text();
   if(!validSignature(raw,request.headers.get('x-hub-signature-256'),config.appSecret))return new Response('Forbidden',{status:403});
-  let body:{entry?:{changes?:{field?:string;value?:{metadata?:{phone_number_id?:string};messages?:WaMessage[];message_echoes?:WaMessage[]}}[]}[]};
+  let body:{entry?:{changes?:{field?:string;value?:{metadata?:{phone_number_id?:string};messages?:WaMessage[];message_echoes?:WaMessage[];contacts?:{wa_id?:string;profile?:{name?:string}}[]}}[]}[]};
   try{body=JSON.parse(raw);}catch{return new Response('Bad request',{status:400});}
   for(const entry of body.entry??[])for(const change of entry.changes??[]){
     const value=change.value;
@@ -74,7 +74,7 @@ export async function POST(request:Request){
     }
     for(const message of value.messages??[]){
       if(!message.from||!message.id)continue;
-      try{await processMessage(message.from,message.id,incoming(message));}
+      try{await processMessage(message.from,message.id,incoming(message),value.contacts?.find(c=>c.wa_id===message.from)?.profile?.name??'');}
       catch(error){console.error('[whatsapp] message not handled:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
   }
