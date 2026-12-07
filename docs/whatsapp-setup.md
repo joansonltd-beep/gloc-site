@@ -1,10 +1,10 @@
-# WhatsApp quote assistant: setup
+# WhatsApp assistant: setup
 
-The assistant replies to anyone who messages the business WhatsApp number. It asks
-the quote questions one at a time and saves the answers to the Quote Requests
-sheet, the same as the website quote form. The code is in `src/lib/whatsapp/` and
-`src/app/api/whatsapp/route.ts`. It stays switched off until the four Vercel
-settings in step 5 exist.
+When someone messages the business WhatsApp number (often after tapping the
+Facebook page or an ad), the assistant asks a few questions one at a time and
+saves the answers to the **WhatsApp Leads** tab of the Joanson Leads sheet. The
+code is in `src/lib/whatsapp/` and `src/app/api/whatsapp/route.ts`. It stays
+switched off until the four Vercel settings in step 5 exist.
 
 Cost: Meta does not charge for replies sent within 24 hours of a customer's
 message, and the assistant only ever replies. It runs on the existing Vercel
@@ -26,8 +26,7 @@ Blob storage, which counts toward the free plan's monthly storage operations.
    a phone number.
 2. If Meta offers to connect the number already used in the **WhatsApp Business
    app** ("coexistence"), choose that and follow the QR code steps in the app on
-   your phone. You keep chatting from the app as normal, and the assistant
-   answers new enquiries.
+   your phone. You keep chatting from the app as normal.
 3. If coexistence isn't offered, stop here and decide whether to use a second
    number for the assistant. A number moved to the platform without coexistence
    can no longer be used in the phone app.
@@ -62,30 +61,54 @@ Add these for **Production**:
 
 Then **Deployments** → latest → **Redeploy**.
 
-## 6. Connect the webhook
+## 6. Update the Google Sheet script
+
+The sheet's Apps Script needs the WhatsApp Leads addition. Until it is updated,
+WhatsApp answers are not saved to the sheet (they are still in the WhatsApp
+chat), and nothing is written to the wrong tab.
+
+1. Open the Joanson Leads spreadsheet → **Extensions** → **Apps Script**.
+2. Replace the script with the current `docs/booking-sheet.gs` from the website
+   repository, and save.
+3. **Deploy** → **Manage deployments** → the existing web app → **Edit** (pencil)
+   → **Version**: **New version** → **Deploy**. Keep the same deployment so its
+   URL doesn't change.
+
+The **WhatsApp Leads** tab is created automatically, with its column headings,
+the first time a lead arrives.
+
+## 7. Connect the webhook
 
 1. Back in the Meta app, open **WhatsApp** → **Configuration** → **Webhook** →
    **Edit**.
 2. Callback URL: `https://www.joansonbjames.com/api/whatsapp`
 3. Verify token: the same phrase you used for `WHATSAPP_VERIFY_TOKEN`.
-4. **Verify and save**, then under **Webhook fields** subscribe to **messages**.
+4. **Verify and save**. Under **Webhook fields**, subscribe to **messages**. If
+   **smb_message_echoes** is listed (it is with coexistence), subscribe to it as
+   well: it lets the assistant step back when you reply from your phone.
 
-## 7. Go live and test
+## 8. Go live and test
 
 1. Switch the app from **Development** to **Live** at the top of the app
    dashboard. In Development mode only listed test numbers get replies.
 2. From a different phone, send "Hi" to the business number. You should get
-   "Hi, thanks for messaging Joanson Baptiste James. Where are you with
-   insurance right now?" with two buttons.
-3. Finish one request and check that it appears in the Quote Requests sheet,
-   with WhatsApp as the source page.
+   "Hi, thanks for messaging Joanson Baptiste James. What is your full name?"
+3. Answer the questions and check that a row appears in the WhatsApp Leads tab.
 
 ## How it behaves
 
-- First message (or a first message after a week of silence): a one-line hello
-  and straight into the first question.
-- Typing `agent`: the assistant goes quiet so you can reply yourself.
-- After a request is sent, the assistant stays quiet for that person for 30
-  days unless they send the word `quote`.
-- Typing `restart` starts the questions again.
-- Answers are cleared from the progress file once they are saved to the sheet.
+- Questions, in order: full name, date of birth, employment type, occupation,
+  and what they would like help with.
+- If the employment answer is No or Student, it also asks for the person who
+  would pay: name, date of birth (must be 18 or older), employment, occupation
+  and phone.
+- If someone came from a Facebook or Instagram ad or post, the lead records
+  which one.
+- When you reply to someone yourself from the WhatsApp Business app, the
+  assistant stops asking that person questions.
+- Typing `agent` also makes it go quiet; typing `restart` starts the questions
+  again.
+- After the questions are answered, or after you've taken over, it stays quiet
+  with that person for 30 days. A conversation left half finished for a week
+  starts again from the first question.
+- Answers are removed from the progress file once the questions are finished.

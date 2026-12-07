@@ -1,0 +1,19 @@
+import {quoteInterests,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
+
+// Checks the assistant's answers before they go to the WhatsApp Leads tab.
+// The number is sent as `whatsapp`, never `phone`: the sheet script's older
+// general path requires `phone`, so an out-of-date script rejects these
+// instead of writing them to the wrong tab.
+export function parseWhatsAppLead(a:Record<string,string>,waId:string,requestId:string,today=new Date()){
+  const age=quoteAge(a.dateOfBirth??'',today);
+  if(!a.name||age===null||!quoteEmployment.includes(a.employment)||!a.occupation||!quoteInterests.includes(a.interest)||!/^\d{7,15}$/.test(waId))return null;
+  const needsPayer=quoteNeedsPayer(a.employment);
+  let payer={};
+  if(needsPayer){
+    const payerAge=quoteAge(a.payerDateOfBirth??'',today);
+    if(!a.payerName||payerAge===null||payerAge<18||!quotePayerEmployment.includes(a.payerEmployment)||!a.payerOccupation||!a.payerPhone)return null;
+    payer={payerName:a.payerName,payerDateOfBirth:a.payerDateOfBirth,payerAge,payerEmployment:a.payerEmployment,payerOccupation:a.payerOccupation,payerPhone:a.payerPhone};
+  }
+  return {entry:'WhatsApp lead',requestId,name:a.name,whatsapp:'+'+waId,dateOfBirth:a.dateOfBirth,age,employment:a.employment,occupation:a.occupation,interest:a.interest,payerRequired:needsPayer?'Yes':'No',...payer,cameFrom:a.cameFrom??'Direct message',adOrPost:a.adOrPost??'',sourceUrl:a.sourceUrl??''};
+}
+export type WhatsAppLead=NonNullable<ReturnType<typeof parseWhatsAppLead>>;
