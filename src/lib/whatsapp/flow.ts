@@ -1,0 +1,134 @@
+// WhatsApp assistant for people who message the business (often from the
+// Facebook page or an ad): the conversation itself, with no network or storage.
+// It asks a few questions one at a time, then hands the answers back as a lead.
+import {quoteMarital,quoteSmoking,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
+
+export type Reply =
+  | {kind:'text';body:string}
+  | {kind:'buttons';body:string;buttons:{id:string;title:string}[]}
+  | {kind:'list';body:string;button:string;rows:{id:string;title:string;description?:string}[]};
+export type Referral={sourceType?:string;headline?:string;sourceUrl?:string};
+export type Incoming={text?:string;choiceId?:string;referral?:Referral};
+export type Session={step:'questions'|'handoff'|'done';answers:Record<string,string>;updatedAt:number;seen:string[]};
+export type FlowResult={session:Session;replies:Reply[];lead?:Record<string,string>};
+
+const DAY=24*60*60*1000;
+
+type Choice={title:string;value:string;description?:string};
+type Question={
+  key:string;
+  when?:(a:Record<string,string>)=>boolean;
+  prompt:string;
+  choices?:Choice[];
+  list?:boolean;
+  check?:(text:string)=>string|{error:string};
+};
+const opts=(values:string[],titles:string[]):Choice[]=>values.map((value,i)=>({value,title:titles[i]}));
+const needsPayer=(a:Record<string,string>)=>quoteNeedsPayer(a.employment??'');
+const length=(min:number,max:number,error:string)=>(text:string)=>text.length>=min&&text.length<=max?text:{error};
+const dobError='Please send the date of birth as DD/MM/YYYY, for example 14/02/1991.';
+function birthDate(text:string,minAge:number){
+  const m=text.match(/^(\d{1,2})[/\-. ](\d{1,2})[/\-. ](\d{4})$/);
+  if(!m)return {error:dobError};
+  const iso=`${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;
+  const age=quoteAge(iso);
+  if(age===null)return {error:dobError};
+  if(age<minAge)return {error:'The person paying must be 18 or older. Please send their date of birth as DD/MM/YYYY.'};
+  return iso;
+}
+
+// What people can pick for "What would you like help with?": the title shown
+// (24 characters at most), the line under it, and the product saved to the sheet.
+export const whatsappHelp:[string,string,string][]=[
+  ['Looking after my family','Life insurance so they are cared for if I die','Life insurance'],
+  ['Covering mortgage/loans','Life cover to help clear a mortgage or loan','Mortgage or loan life cover'],
+  ['Taking care of my health','A health card for doctor and hospital costs','Health insurance'],
+  ['Preparing for illness','A lump sum if I am diagnosed with a serious illness','Critical illness'],
+  ['Protecting my income','Money coming in if I can’t work through illness or injury','Income protection'],
+  ['If I have an accident','Cover for injury or death from an accident','Accident cover'],
+  ['Medical-free insurance','Cover without a medical exam','No medical exam insurance'],
+  ['Planning my retirement','An income for when I stop working','Pension'],
+  ['Building my savings','Saving and investing for the future','Savings and investing'],
+  ['Covering staff/coworkers','Group life, health or pension plans for salaried individuals','Group plans'],
+];
+export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
+const INTRO='Hi, thanks for reaching out and taking this first step 😊. In order to better assist you, I’m going to ask you a few questions, is that okay?';
+// The order here is the order of the conversation.
+const QUESTIONS:Question[]=[
+  {key:'okay',prompt:INTRO,choices:[{value:'Yes',title:'Yes, that’s fine'},{value:'No',title:'No thanks'}]},
+  {key:'name',prompt:'What is your full name?',check:length(2,100,'Please send your full name.')},
+  {key:'dateOfBirth',prompt:'What is your date of birth? Please send it as DD/MM/YYYY.',check:t=>birthDate(t,0)},
+  {key:'maritalStatus',list:true,prompt:'What is your marital status?',choices:opts(quoteMarital,quoteMarital)},
+  {key:'smokingStatus',prompt:'Do you smoke?',choices:opts(quoteSmoking,['No, I don’t smoke','Yes, I smoke'])},
+  {key:'employment',list:true,prompt:'Are you employed?',choices:opts(quoteEmployment,['Yes, employed','Not employed','Self employed','Retired','Student'])},
+  {key:'occupation',prompt:'What is your occupation?',check:length(2,100,'Please type your occupation.')},
+  {key:'payerName',when:needsPayer,prompt:'Because you’re a student or not employed, I also need some details for the person who would pay for the cover. They must be 18 or older.\n\nWhat is the payer’s full name?',check:length(2,100,'Please send the payer’s full name.')},
+  {key:'payerDateOfBirth',when:needsPayer,prompt:'What is the payer’s date of birth? Please send it as DD/MM/YYYY.',check:t=>birthDate(t,18)},
+  {key:'payerEmployment',when:needsPayer,prompt:'Is the payer employed?',choices:opts(quotePayerEmployment,['Employed','Self employed','Retired'])},
+  {key:'payerOccupation',when:needsPayer,prompt:'What is the payer’s occupation?',check:length(2,100,'Please type the payer’s occupation.')},
+  {key:'payerPhone',when:needsPayer,prompt:'What is the payer’s phone number? Include the area code.',check:t=>/^[+\d\s()-]+$/.test(t)&&t.replace(/\D/g,'').length>=7&&t.replace(/\D/g,'').length<=15?t:{error:'Please send a phone number with the area code, for example 876 555 0100.'}},
+  {key:'interest',list:true,prompt:'What would you like help with?',choices:whatsappHelp.map(([title,description,product])=>({value:`${title} (${product})`,title,description}))},
+];
+
+function nextQuestion(a:Record<string,string>){return QUESTIONS.find(q=>(q.when?.(a)??true)&&!(q.key in a));}
+
+function ask(q:Question):Reply{
+  if(q.choices&&q.list)return {kind:'list',body:q.prompt,button:'Choose',rows:q.choices.map((c,i)=>({id:`${q.key}:${i}`,title:c.title,...(c.description&&c.description!==c.title?{description:c.description}:{})}))};
+  if(q.choices)return {kind:'buttons',body:q.prompt,buttons:q.choices.map((c,i)=>({id:`${q.key}:${i}`,title:c.title}))};
+  return {kind:'text',body:q.prompt};
+}
+
+function answer(q:Question,input:Incoming):string|{error:string}{
+  const text=(input.text??'').trim();
+  if(q.choices){
+    if(input.choiceId?.startsWith(q.key+':')){const c=q.choices[Number(input.choiceId.slice(q.key.length+1))];if(c)return c.value;}
+    const lower=text.toLowerCase(),n=Number(text);
+    if(q.key==='okay'&&!input.choiceId){
+      if(/^(y|yes|yeah|yea|yep|yup|sure|ok|okay|k|alright|fine|go ahead|of course|no problem)\b/i.test(text))return 'Yes';
+      if(/^(n|no|nope|nah|not now|no thanks)\b/i.test(text))return 'No';
+    }
+    const c=q.choices.find(c=>c.title.toLowerCase()===lower||c.value.toLowerCase()===lower)??(Number.isInteger(n)&&n>=1?q.choices[n-1]:undefined);
+    return c?c.value:{error:'Please tap one of the options below.'};
+  }
+  if(!text)return {error:'Please type your answer.'};
+  return q.check?q.check(text):text;
+}
+
+function source(referral?:Referral):Record<string,string>{
+  if(!referral)return {cameFrom:'Direct message'};
+  const type=referral.sourceType==='ad'?'Facebook or Instagram ad':referral.sourceType==='post'?'Facebook or Instagram post':'Ad or post';
+  return {cameFrom:type,adOrPost:(referral.headline??'').slice(0,200),sourceUrl:(referral.sourceUrl??'').slice(0,300)};
+}
+
+const handoff:Reply={kind:'text',body:'No problem. You can call Joanson on +1 (876) 319-5639 or WhatsApp him at +1 (876) 210-9898. He’ll respond within 24 hours.'};
+
+export function handle(previous:Session|null,input:Incoming,now=Date.now()):FlowResult{
+  const text=(input.text??'').trim(),idle=previous?now-previous.updatedAt:Infinity;
+  const seen=previous?.seen??[];
+  const start=():FlowResult=>{
+    return {session:{step:'questions',answers:source(input.referral),updatedAt:now,seen},replies:[ask(QUESTIONS[0])]};
+  };
+  // A first message, a conversation left for a week, or a finished one after a month starts the questions.
+  if(!previous||(previous.step==='questions'?idle>7*DAY:idle>30*DAY))return start();
+  if(/^(restart|start over)$/i.test(text))return start();
+  if(/^(agent|human|talk to joanson)$/i.test(text))return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[handoff]};
+  // While Joanson is handling a chat, or after the questions are done, the assistant stays quiet.
+  if(previous.step!=='questions')return {session:{...previous,updatedAt:now},replies:[]};
+  const answers={...previous.answers};
+  const q=nextQuestion(answers)!;
+  const value=answer(q,input);
+  if(typeof value!=='string')return {session:{...previous,updatedAt:now},replies:[{kind:'text',body:value.error},ask(q)]};
+  // Said no to the questions: give them Joanson's numbers, step back, and still record them as a lead.
+  if(q.key==='okay'&&value==='No')return {session:{step:'handoff',answers:{},updatedAt:now,seen},lead:{...answers,declined:'Yes'},replies:[handoff]};
+  answers[q.key]=value;
+  const next=nextQuestion(answers);
+  if(next)return {session:{...previous,answers,updatedAt:now},replies:[ask(next)]};
+  const name=answers.name.split(' ')[0];
+  // Answers go to the lead sheet; the saved conversation keeps none of them.
+  return {session:{step:'done',answers:{},updatedAt:now,seen},lead:answers,replies:[{kind:'text',body:`Thanks, ${name}. Joanson will get back to you within 24 hours, by call from +1 (876) 319-5639 or WhatsApp from +1 (876) 210-9898.`}]};
+}
+
+// Joanson replied from the WhatsApp Business app, so the assistant steps back.
+export function joansonReplied(previous:Session|null,now=Date.now()):Session{
+  return {step:'handoff',answers:{},updatedAt:now,seen:previous?.seen??[]};
+}
