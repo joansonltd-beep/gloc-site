@@ -40,13 +40,13 @@ function birthDate(text:string,minAge:number){
 // What people can pick for "What would you like help with?": the title shown
 // (24 characters at most), the line under it, and the product saved to the sheet.
 export const whatsappHelp:[string,string,string][]=[
-  ['Looking after my family','Life insurance so they are cared for if I die','Life insurance'],
+  ['Looking after my family','Life cover so they are cared for if I die','Life insurance'],
   ['Covering mortgage/loans','Life cover to help clear a mortgage or loan','Mortgage or loan life cover'],
   ['Taking care of my health','A health card for doctor and hospital costs','Health insurance'],
   ['Preparing for illness','A lump sum if I am diagnosed with a serious illness','Critical illness'],
   ['Protecting my income','Money coming in if I can’t work through illness or injury','Income protection'],
   ['If I have an accident','Cover for injury or death from an accident','Accident cover'],
-  ['Medical-free insurance','Cover without a medical exam','No medical exam insurance'],
+  ['Medical-free cover','Cover without a medical exam','No medical exam insurance'],
   ['Planning my retirement','An income for when I stop working','Pension'],
   ['Building my savings','Saving and investing for the future','Savings and investing'],
   ['Covering staff/coworkers','Group life, health or pension plans for salaried individuals','Group plans'],
