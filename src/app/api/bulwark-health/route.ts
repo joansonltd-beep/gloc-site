@@ -13,7 +13,7 @@ export async function POST(request:Request){
  const payload=JSON.stringify(healthBatchPdfPayload(data));if(Buffer.byteLength(payload)>512000)return Response.json({saved:false},{status:400});
  const timestamp=Date.now(),signature=createHmac('sha256',secret).update(`${timestamp}.${payload}`).digest('hex');
  const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({timestamp,payload,signature}),cache:'no-store',signal:AbortSignal.timeout(55000)});
- const result=await response.json();if(!response.ok||result.ok!==true||result.saved!==true||result.requestId!==data.requestId)throw Error('Save not confirmed');
+ const result=await response.json();if(!response.ok||result.ok!==true||result.saved!==true||result.requestId!==data.requestId)return Response.json({saved:false,code:['verify','route','gip pdf','health pdf'].includes(result.code)?result.code:'receiver_rejected'},{status:503});
  return Response.json({saved:true},{headers:{'Cache-Control':'no-store'}});
- }catch{return Response.json({saved:false},{status:503,headers:{'Cache-Control':'no-store'}});}
+ }catch(error){return Response.json({saved:false,code:error instanceof SyntaxError?'receiver_format':'delivery_failed'},{status:503,headers:{'Cache-Control':'no-store'}});}
 }
