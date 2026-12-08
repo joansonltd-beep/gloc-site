@@ -2,19 +2,24 @@
 // Bound to Joanson™ Leads. Never return rows or accept unsigned requests.
 function doPost(e) {
   var lock = LockService.getScriptLock();
+  var stage='verify_secret';
   try {
     var envelope = JSON.parse(e.postData.contents);
     var secret = PropertiesService.getScriptProperties().getProperty('BOOKING_SHEET_WEBHOOK_SECRET');
+    if(!secret)throw Error('Rejected');
+    stage='verify_time';
     if (!secret || typeof envelope.payload !== 'string' || envelope.payload.length > 512000 || typeof envelope.timestamp !== 'number' || Math.abs(Date.now()-envelope.timestamp)>300000) throw Error('Rejected');
+    stage='verify_signature';
     var expected = Utilities.computeHmacSha256Signature(envelope.timestamp+'.'+envelope.payload,secret).map(function(b){return ('0'+((b+256)%256).toString(16)).slice(-2);}).join('');
     if (typeof envelope.signature !== 'string' || envelope.signature.length !== expected.length) throw Error('Rejected');
     var difference=0;
     for(var i=0;i<expected.length;i++) difference |= expected.charCodeAt(i)^envelope.signature.charCodeAt(i);
     if(difference) throw Error('Rejected');
+    stage='route';
     var data=JSON.parse(envelope.payload);
     if(envelope.payload.length>16384 && data.entry!=='Health enrollment')throw Error('Rejected');
-    if(data.entry==='Health enrollment'){lock.waitLock(10000);return saveGipEnrollment(data);}
-    if(data.entry==='GIP enrollment'){lock.waitLock(10000);return saveGipEnrollment(data);}
+    if(data.entry==='Health enrollment'){stage='health pdf';lock.waitLock(10000);return saveGipEnrollment(data);}
+    if(data.entry==='GIP enrollment'){stage='gip pdf';lock.waitLock(10000);return saveGipEnrollment(data);}
     // WhatsApp leads carry `whatsapp`, not `phone`, so they are routed before the general checks below.
     if(data.entry==='WhatsApp lead'){lock.waitLock(10000);return saveWhatsAppLead(data);}
     if(data.entry==='WhatsApp alert') return sendWhatsAppAlert(data);
@@ -35,7 +40,8 @@ function doPost(e) {
     SpreadsheetApp.flush();
     return reply({ok:true,saved:true,requestId:data.requestId});
   } catch(error) {
-    return reply({ok:false,saved:false});
+    console.error('[enrollment] '+stage+': '+(['Rejected','Wrong Drive account','Drive not configured','Folder must be private'].indexOf(error.message)>=0?error.message:error.name));
+    return reply({ok:false,saved:false,code:stage});
   } finally {
     if(lock.hasLock()) lock.releaseLock();
   }
