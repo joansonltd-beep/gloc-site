@@ -78,6 +78,10 @@ export default function PrivacyPage() {
         <h2 className="text-xl font-semibold text-brand">Quote requests</h2>
         <p>The quote-request form collects your contact details, date of birth, sex, country, marital and smoking status, employment and occupation, insurance interests and contact preferences. You may also provide a monthly income range, comments, and whether you are a security guard or want group rates. These details are sent through the website’s secure connection to a private Google spreadsheet managed by Joanson, to prepare for a conversation about your options. Email and WhatsApp permissions are separate. Submitting a request does not guarantee insurance acceptance or create a policy.</p>
       </section>
+      <section className="space-y-3 text-slate-700">
+        <h2 className="text-xl font-semibold text-brand">Guards Income Protector enrollment</h2>
+        <p>The Bulwark GIP enrollment form collects personal and employer details, beneficiary and trustee information, details of any selected dependants, your plan choice, TRN and typed salary-deduction authorization. When you submit the form, these details are saved as a PDF in a private Google Drive folder owned by Joanson. The PDF is used to review and process your enrollment request. It is not published on this website or used for advertising. Provide other people’s details only if you are authorized to do so. Submission does not confirm insurance acceptance.</p>
+      </section>
 
       <section className="space-y-3 text-slate-700">
         <h2 className="text-xl font-semibold text-brand">Anonymous feedback</h2>

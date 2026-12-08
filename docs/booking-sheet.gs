@@ -12,6 +12,7 @@ function doPost(e) {
     for(var i=0;i<expected.length;i++) difference |= expected.charCodeAt(i)^envelope.signature.charCodeAt(i);
     if(difference) throw Error('Rejected');
     var data=JSON.parse(envelope.payload);
+    if(data.entry==='GIP enrollment'){lock.waitLock(10000);return saveGipEnrollment(data);}
     // WhatsApp leads carry `whatsapp`, not `phone`, so they are routed before the general checks below.
     if(data.entry==='WhatsApp lead'){lock.waitLock(10000);return saveWhatsAppLead(data);}
     if(data.entry==='WhatsApp alert') return sendWhatsAppAlert(data);
@@ -38,6 +39,34 @@ function doPost(e) {
   }
 }
 function doGet(){return reply({ok:true,service:'Joanson booking intake'});}
+
+// Run once from the editor to authorize Drive and prepare the private folder.
+function setupGipDrive(){
+  if(Session.getEffectiveUser().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Wrong Drive account');
+  var props=PropertiesService.getScriptProperties(),id=props.getProperty('GIP_DRIVE_FOLDER_ID');
+  var folder=id?DriveApp.getFolderById(id):DriveApp.createFolder('Bulwark GIP Enrollments');
+  if(folder.getSharingAccess()!==DriveApp.Access.PRIVATE||folder.getOwner().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Folder must be private and owned by Joanson');
+  props.setProperty('GIP_DRIVE_FOLDER_ID',folder.getId());
+  console.log('Private GIP enrollment folder ready.');
+}
+function saveGipEnrollment(data){
+  if(!/^[0-9a-f-]{36}$/i.test(data.requestId)||!data.name||data.name.length>200||!/^\d{4}-\d{2}-\d{2}$/.test(data.dateOfBirth)||!Array.isArray(data.sections)||data.sections.length<5||data.sections.length>14||!data.authorizationText||!data.privacyText)throw Error('Rejected');
+  if(Session.getEffectiveUser().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Wrong Drive account');
+  var id=PropertiesService.getScriptProperties().getProperty('GIP_DRIVE_FOLDER_ID');if(!id)throw Error('Drive not configured');
+  var folder=DriveApp.getFolderById(id);
+  if(folder.getSharingAccess()!==DriveApp.Access.PRIVATE||folder.getOwner().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Folder must be private');
+  var date=data.dateOfBirth.split('-'),safeName=data.name.replace(/[\\/:*?"<>|\x00-\x1f]/g,'').replace(/\s+/g,' ').trim();
+  if(!safeName)throw Error('Rejected');
+  var filename=safeName+' '+date[2]+date[1]+date[0]+'.pdf',description='GIP request '+data.requestId,files=folder.getFilesByName(filename);
+  while(files.hasNext()){if(files.next().getDescription()===description)return reply({ok:true,saved:true,requestId:data.requestId});}
+  var esc=function(v){return String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');};
+  var html='<html><head><meta charset="UTF-8"><style>@page{size:A4;margin:18mm}body{font-family:Arial,sans-serif;font-size:10pt;color:#111}h1{font-size:20pt}h2{font-size:13pt;margin-top:20px;page-break-after:avoid}table{width:100%;border-collapse:collapse}td{border:1px solid #ccc;padding:7px;vertical-align:top;word-wrap:break-word}td:first-child{width:36%;font-weight:bold}tr{page-break-inside:avoid}p{line-height:1.45}.meta{font-size:9pt;color:#444}</style></head><body><h1>Guards Income Protector enrollment</h1><p>Bulwark Insurance Agency · Submitted through Joanson</p><p class="meta">Received: '+esc(new Date().toISOString())+'<br>Request: '+esc(data.requestId)+'</p><h2>Selected insurance</h2><p>'+esc(data.plan)+' · Children: '+esc(data.childCount)+' · Spouse: '+(data.includeSpouse?'Yes':'No')+'<br>Total monthly salary deduction: J$'+esc(Number(data.monthlyTotal).toFixed(2))+'</p>';
+  data.sections.forEach(function(section){if(!section.title||!Array.isArray(section.rows)||section.rows.length>20)throw Error('Rejected');html+='<h2>'+esc(section.title)+'</h2><table>';section.rows.forEach(function(row){if(typeof row.label!=='string'||typeof row.value!=='string'||row.value.length>1000)throw Error('Rejected');var value=row.value;if(/date|birth/i.test(row.label)&&/^\d{4}-\d{2}-\d{2}$/.test(value)){var p=value.split('-');value=p[2]+'/'+p[1]+'/'+p[0];}html+='<tr><td>'+esc(row.label)+'</td><td>'+esc(value).replace(/\n/g,'<br>')+'</td></tr>';});html+='</table>';});
+  html+='<h2>Confirmed salary deduction authorization</h2><p>'+esc(data.authorizationText)+'</p><p>Monthly amount: J$'+esc(Number(data.monthlyTotal).toFixed(2))+'</p><h2>Consent confirmed</h2><p>'+esc(data.privacyText)+'</p><p class="meta">This document records an enrollment request and the applicant’s typed signature. It is not confirmation that insurance is in place.</p></body></html>';
+  var pdf=Utilities.newBlob(html,'text/html','enrollment.html').getAs(MimeType.PDF).setName(filename);
+  var file=folder.createFile(pdf);file.setDescription(description);
+  return reply({ok:true,saved:true,requestId:data.requestId});
+}
 function reply(body){return ContentService.createTextOutput(JSON.stringify(body)).setMimeType(ContentService.MimeType.JSON);}
 
 function saveBrochureRequest(data) {

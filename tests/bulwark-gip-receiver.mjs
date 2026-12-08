@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import vm from 'node:vm';
+import fs from 'node:fs';
+const code=fs.readFileSync('docs/booking-sheet.gs','utf8'),files=[];let html='';
+const folder={getSharingAccess:()=> 'PRIVATE',getOwner:()=>({getEmail:()=> 'joansonltd@gmail.com'}),getFilesByName:name=>{const list=files.filter(f=>f.name===name);return {hasNext:()=>Boolean(list.length),next:()=>list.shift()};},createFile:blob=>{const file={name:blob.name,description:'',setDescription(d){this.description=d;},getDescription(){return this.description;}};files.push(file);return file;}};
+const context=vm.createContext({Session:{getEffectiveUser:()=>({getEmail:()=> 'joansonltd@gmail.com'})},PropertiesService:{getScriptProperties:()=>({getProperty:()=> 'private-folder'})},DriveApp:{Access:{PRIVATE:'PRIVATE'},getFolderById:()=>folder},Utilities:{newBlob:s=>{html=s;return {getAs:()=>({setName:name=>({name})})};}},MimeType:{PDF:'application/pdf'},ContentService:{MimeType:{JSON:'application/json'},createTextOutput:s=>({setMimeType:()=>JSON.parse(s)})},console});
+vm.runInContext(code,context);
+const data={requestId:'087bda3d-4a49-48fe-8faf-1f1ab1b96e4c',name:'TEST Enrollment',dateOfBirth:'1990-01-02',sections:Array.from({length:5},(_,i)=>({title:'Section '+i,rows:[{label:'Example',value:'<script>unsafe</script>'}]})),plan:'Plan 1',monthlyTotal:1100,childCount:0,includeSpouse:false,authorizationText:'Synthetic test authorization',privacyText:'Synthetic test consent'};
+assert.equal(context.saveGipEnrollment(data).saved,true);assert.equal(files[0].name,'TEST Enrollment 02011990.pdf');assert.ok(html.includes('&lt;script&gt;unsafe&lt;/script&gt;'));assert.ok(!html.includes('<script>'));
+assert.equal(context.saveGipEnrollment(data).saved,true);assert.equal(files.length,1);
+context.DriveApp.getFolderById=()=>({...folder,getSharingAccess:()=> 'ANYONE'});assert.throws(()=>context.saveGipEnrollment({...data,requestId:'187bda3d-4a49-48fe-8faf-1f1ab1b96e4c'}),/private/);
+console.log('GIP PDF receiver: filename DDMMYYYY, escaped text, private folder restriction and duplicate prevention passed.');

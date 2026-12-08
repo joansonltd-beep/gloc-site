@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {sectionsFor,parseGip,gipPdfPayload,monthlyTotal,type GipInput} from '../src/lib/bulwark-gip';
+const data:GipInput={requestId:'087bda3d-4a49-48fe-8faf-1f1ab1b96e4c',values:{},beneficiaryCount:4,childCount:3,includeSpouse:true,includeTrustee:true,plan:3,authorized:true,consent:true};
+for(const s of sectionsFor(data))for(const f of s.fields)data.values[s.key+'.'+f.key]=f.options?.[0]??(f.type==='date'?'1990-01-02':f.type==='tel'?'8765550100':f.type==='email'?'test@example.com':f.type==='number'?'25':'TEST '+f.label);
+data.values['authorization.trn']='000000000';data.values['personal.firstName']='TEST';data.values['personal.lastName']='Enrollment';
+for(let i=0;i<3;i++)data.values[`child${i}.dateOfBirth`]='2015-01-02';
+const now=new Date('2026-12-08T12:00:00Z');assert.ok(parseGip(data,now));
+assert.equal(monthlyTotal(3,3,true),2492);
+assert.equal(parseGip({...data,consent:false},now),null);
+assert.equal(parseGip({...data,beneficiaryCount:5},now),null);
+assert.equal(parseGip({...data,values:{...data.values,'beneficiary0.split':'24'}},now),null);
+assert.equal(parseGip({...data,values:{...data.values,'beneficiary0.dateOfBirth':'2026-02-30'}},now),null);
+assert.equal(parseGip({...data,includeTrustee:false,values:{...data.values,'beneficiary0.dateOfBirth':'2020-01-01'}},now),null);
+assert.equal(parseGip({...data,values:{...data.values,'child0.dateOfBirth':'1990-01-01'}},now),null);
+assert.equal(parseGip({...data,values:{...data.values,'personal.email':'not email'}},now),null);
+const payload=gipPdfPayload(parseGip({...data,values:{...data.values,'personal.email':''}},now)!);
+assert.equal(payload.sections.length,13);assert.equal(payload.sections[0].rows.find(r=>r.label==='Email')?.value,'Not provided');assert.ok(JSON.stringify(payload).length<16384);
+console.log('GIP: full form, totals, consent, invalid dates, beneficiary shares, trustee and child rules passed.');
