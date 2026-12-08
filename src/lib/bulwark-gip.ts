@@ -4,7 +4,7 @@ const names:Field[]=[{key:'firstName',label:'First name'},{key:'middleName',labe
 const gender:Field={key:'gender',label:'Gender',options:['Male','Female']};
 const dob:Field={key:'dateOfBirth',label:'Date of birth',type:'date'};
 const contact:Field[]=[{key:'address',label:'Home address',type:'textarea'},{key:'phone',label:'Phone number',type:'tel'},{key:'network',label:'Phone network',options:['Digi','Flow'],optional:true},{key:'phone2',label:'Second phone number',type:'tel',optional:true},{key:'network2',label:'Second phone network',options:['Digi','Flow'],optional:true},{key:'email',label:'Email',type:'email',optional:true}];
-export const personal:Section={key:'personal',title:'Personal information',fields:[{key:'submissionType',label:'Submission type',options:['New','Update','Upgrade']},...names,dob,gender,...contact]};
+export const personal:Section={key:'personal',title:'Personal information',fields:[...names,dob,gender,...contact]};
 export const employer:Section={key:'employer',title:'Employer’s information',fields:[{key:'name',label:'Name of employer'},{key:'address',label:'Address of employer',type:'textarea'},{key:'employeeId',label:'Employee ID number'},{key:'location',label:'Location'},{key:'parish',label:'Parish'}]};
 export const beneficiary=(i:number):Section=>({key:`beneficiary${i}`,title:`Beneficiary ${i+1}`,fields:[...names,{key:'relationship',label:'Relationship'},gender,dob,{key:'split',label:'Benefit share (%)',type:'number'}]});
 export const trustee:Section={key:'trustee',title:'Trustee information',fields:[...names,{key:'relationship',label:'Relationship'},dob,{key:'phone',label:'Phone number',type:'tel'},gender]};

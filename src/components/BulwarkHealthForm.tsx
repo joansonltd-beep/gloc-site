@@ -5,7 +5,7 @@ import {privacyText,authorizationText,type Section} from '@/lib/bulwark-gip';
 const money=(n:number)=>'J$'+n.toLocaleString('en-JM',{minimumFractionDigits:2,maximumFractionDigits:2});
 type ApplicantHandle={collect:()=>HealthInput};
 function Applicant({number,ref}:{number:number;ref:Ref<ApplicantHandle>}){
- const id=useId(),requestId=useRef(''),[values,setValues]=useState<Record<string,string>>({'personal.submissionType':'New'}),[category,setCategory]=useState(0),[household,setHousehold]=useState(0),[plan,setPlan]=useState(0),[children,setChildren]=useState(1),[beneficiaries,setBeneficiaries]=useState(1),[trustee,setTrustee]=useState(false),[groupSize,setGroupSize]=useState(''),[authorized,setAuthorized]=useState(false),[consent,setConsent]=useState(false);
+ const id=useId(),requestId=useRef(''),[values,setValues]=useState<Record<string,string>>({}),[category,setCategory]=useState(0),[household,setHousehold]=useState(0),[plan,setPlan]=useState(0),[children,setChildren]=useState(1),[beneficiaries,setBeneficiaries]=useState(1),[trustee,setTrustee]=useState(false),[groupSize,setGroupSize]=useState(''),[authorized,setAuthorized]=useState(false),[consent,setConsent]=useState(false);
  const trap=useRef<HTMLInputElement>(null),childCount=household===2?1:household===3?children:0,includeSpouse=household===1||household===3;
  const data:HealthInput={requestId:'',values,category,household,plan,childCount,includeSpouse,includeTrustee:trustee,beneficiaryCount:beneficiaries,groupSize,authorized,consent};
  useImperativeHandle(ref,()=>({collect:()=>{if(!requestId.current)requestId.current=crypto.randomUUID();return {...data,requestId:requestId.current,website:trap.current?.value??''};}}));
