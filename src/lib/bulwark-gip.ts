@@ -19,12 +19,12 @@ export type GipInput={requestId:string;values:Record<string,string>;beneficiaryC
 export function monthlyTotal(plan:number,children:number,spouseSelected:boolean){return (plans[plan]?.monthly??0)+children*140+(spouseSelected?222:0);}
 export function sectionsFor(d:Pick<GipInput,'beneficiaryCount'|'childCount'|'includeSpouse'|'includeTrustee'>){return [personal,employer,...Array.from({length:d.beneficiaryCount},(_,i)=>beneficiary(i)),...(d.includeTrustee?[trustee]:[]),authorization,nextOfKin,...(d.includeSpouse?[spouse]:[]),...Array.from({length:d.childCount},(_,i)=>child(i))];}
 function dateAge(s:string,now:Date){if(!/^\d{4}-\d{2}-\d{2}$/.test(s))return null;const d=new Date(s+'T00:00:00Z');if(!Number.isFinite(d.getTime())||d.toISOString().slice(0,10)!==s||s>now.toISOString().slice(0,10))return null;return now.getUTCFullYear()-d.getUTCFullYear()-(now.toISOString().slice(5,10)<s.slice(5)?1:0);}
-export function parseGip(input:unknown,now=new Date()):GipInput|null{
+export function parseGip(input:unknown,now=new Date(),profile?:{sections:(d:GipInput)=>Section[];maxChildren:number}):GipInput|null{
  if(!input||typeof input!=='object')return null;const d=input as GipInput;
  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(d.requestId)||!d.values||typeof d.values!=='object'||Array.isArray(d.values)||d.authorized!==true||d.consent!==true||Boolean(d.website))return null;
- if(!Number.isInteger(d.beneficiaryCount)||d.beneficiaryCount<1||d.beneficiaryCount>4||!Number.isInteger(d.childCount)||d.childCount<0||d.childCount>3||!Number.isInteger(d.plan)||d.plan<0||d.plan>3||typeof d.includeSpouse!=='boolean'||typeof d.includeTrustee!=='boolean')return null;
+ if(!Number.isInteger(d.beneficiaryCount)||d.beneficiaryCount<1||d.beneficiaryCount>4||!Number.isInteger(d.childCount)||d.childCount<0||d.childCount>(profile?.maxChildren??3)||!Number.isInteger(d.plan)||d.plan<0||d.plan>3||typeof d.includeSpouse!=='boolean'||typeof d.includeTrustee!=='boolean')return null;
  const values:Record<string,string>={};
- for(const section of sectionsFor(d))for(const f of section.fields){const key=section.key+'.'+f.key;const raw=d.values[key];if(raw!==undefined&&typeof raw!=='string')return null;const v=(raw??'').trim();if((!f.optional&&!v)||v.length>(f.type==='textarea'?1000:160)||/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(v))return null;
+ for(const section of (profile?.sections??sectionsFor)(d))for(const f of section.fields){const key=section.key+'.'+f.key;const raw=d.values[key];if(raw!==undefined&&typeof raw!=='string')return null;const v=(raw??'').trim();if((!f.optional&&!v)||v.length>(f.type==='textarea'?1000:160)||/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(v))return null;
  if(v&&f.options&&!f.options.includes(v))return null;
  if(v&&f.type==='date'&&f.key!=='startDate'&&dateAge(v,now)===null)return null;
  if(v&&f.key==='startDate'){const dt=new Date(v+'T00:00:00Z');if(!/^\d{4}-\d{2}-\d{2}$/.test(v)||!Number.isFinite(dt.getTime())||dt.toISOString().slice(0,10)!==v)return null;}

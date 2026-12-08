@@ -5,13 +5,15 @@ function doPost(e) {
   try {
     var envelope = JSON.parse(e.postData.contents);
     var secret = PropertiesService.getScriptProperties().getProperty('BOOKING_SHEET_WEBHOOK_SECRET');
-    if (!secret || typeof envelope.payload !== 'string' || envelope.payload.length > 16384 || typeof envelope.timestamp !== 'number' || Math.abs(Date.now()-envelope.timestamp)>300000) throw Error('Rejected');
+    if (!secret || typeof envelope.payload !== 'string' || envelope.payload.length > 512000 || typeof envelope.timestamp !== 'number' || Math.abs(Date.now()-envelope.timestamp)>300000) throw Error('Rejected');
     var expected = Utilities.computeHmacSha256Signature(envelope.timestamp+'.'+envelope.payload,secret).map(function(b){return ('0'+((b+256)%256).toString(16)).slice(-2);}).join('');
     if (typeof envelope.signature !== 'string' || envelope.signature.length !== expected.length) throw Error('Rejected');
     var difference=0;
     for(var i=0;i<expected.length;i++) difference |= expected.charCodeAt(i)^envelope.signature.charCodeAt(i);
     if(difference) throw Error('Rejected');
     var data=JSON.parse(envelope.payload);
+    if(envelope.payload.length>16384 && data.entry!=='Health enrollment')throw Error('Rejected');
+    if(data.entry==='Health enrollment'){lock.waitLock(10000);return saveGipEnrollment(data);}
     if(data.entry==='GIP enrollment'){lock.waitLock(10000);return saveGipEnrollment(data);}
     // WhatsApp leads carry `whatsapp`, not `phone`, so they are routed before the general checks below.
     if(data.entry==='WhatsApp lead'){lock.waitLock(10000);return saveWhatsAppLead(data);}
@@ -50,22 +52,35 @@ function setupGipDrive(){
   console.log('Private GIP enrollment folder ready.');
 }
 function saveGipEnrollment(data){
-  if(!/^[0-9a-f-]{36}$/i.test(data.requestId)||!data.name||data.name.length>200||!/^\d{4}-\d{2}-\d{2}$/.test(data.dateOfBirth)||!Array.isArray(data.sections)||data.sections.length<5||data.sections.length>14||!data.authorizationText||!data.privacyText)throw Error('Rejected');
+  if(!/^[0-9a-f-]{36}$/i.test(data.requestId)||!data.name||data.name.length>500||!/^\d{4}-\d{2}-\d{2}$/.test(data.dateOfBirth)||!Array.isArray(data.sections)||data.sections.length<5||data.sections.length>700||!data.authorizationText||!data.privacyText)throw Error('Rejected');
   if(Session.getEffectiveUser().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Wrong Drive account');
-  var id=PropertiesService.getScriptProperties().getProperty('GIP_DRIVE_FOLDER_ID');if(!id)throw Error('Drive not configured');
+  var health=data.entry==='Health enrollment',group=health&&Number(data.applicantCount)>1;
+  var id=PropertiesService.getScriptProperties().getProperty(health?'HEALTH_DRIVE_FOLDER_ID':'GIP_DRIVE_FOLDER_ID');if(!id)throw Error('Drive not configured');
   var folder=DriveApp.getFolderById(id);
   if(folder.getSharingAccess()!==DriveApp.Access.PRIVATE||folder.getOwner().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Folder must be private');
   var date=data.dateOfBirth.split('-'),safeName=data.name.replace(/[\\/:*?"<>|\x00-\x1f]/g,'').replace(/\s+/g,' ').trim();
   if(!safeName)throw Error('Rejected');
-  var filename=safeName+' '+date[2]+date[1]+date[0]+'.pdf',description='GIP request '+data.requestId,files=folder.getFilesByName(filename);
+  var company=String(data.company||'').replace(/[\\/:*?"<>|\x00-\x1f]/g,'').replace(/\s+/g,' ').trim();
+  if(group&&(!company||!Array.isArray(data.applicantNames)||data.applicantNames.length!==data.applicantCount||data.applicantCount>30))throw Error('Rejected');
+  var filename=group?company+' — '+data.applicantCount+' employees.pdf':safeName+' '+date[2]+date[1]+date[0]+'.pdf',description=(health?'Health request ':'GIP request ')+data.requestId,files=folder.getFilesByName(filename);
   while(files.hasNext()){if(files.next().getDescription()===description)return reply({ok:true,saved:true,requestId:data.requestId});}
   var esc=function(v){return String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');};
-  var html='<html><head><meta charset="UTF-8"><style>@page{size:A4;margin:18mm}body{font-family:Arial,sans-serif;font-size:10pt;color:#111}h1{font-size:20pt}h2{font-size:13pt;margin-top:20px;page-break-after:avoid}table{width:100%;border-collapse:collapse}td{border:1px solid #ccc;padding:7px;vertical-align:top;word-wrap:break-word}td:first-child{width:36%;font-weight:bold}tr{page-break-inside:avoid}p{line-height:1.45}.meta{font-size:9pt;color:#444}</style></head><body><h1>Guards Income Protector enrollment</h1><p>Bulwark Insurance Agency · Submitted through Joanson</p><p class="meta">Received: '+esc(new Date().toISOString())+'<br>Request: '+esc(data.requestId)+'</p><h2>Selected insurance</h2><p>'+esc(data.plan)+' · Children: '+esc(data.childCount)+' · Spouse: '+(data.includeSpouse?'Yes':'No')+'<br>Total monthly salary deduction: J$'+esc(Number(data.monthlyTotal).toFixed(2))+'</p>';
-  data.sections.forEach(function(section){if(!section.title||!Array.isArray(section.rows)||section.rows.length>20)throw Error('Rejected');html+='<h2>'+esc(section.title)+'</h2><table>';section.rows.forEach(function(row){if(typeof row.label!=='string'||typeof row.value!=='string'||row.value.length>1000)throw Error('Rejected');var value=row.value;if(/date|birth/i.test(row.label)&&/^\d{4}-\d{2}-\d{2}$/.test(value)){var p=value.split('-');value=p[2]+'/'+p[1]+'/'+p[0];}html+='<tr><td>'+esc(row.label)+'</td><td>'+esc(value).replace(/\n/g,'<br>')+'</td></tr>';});html+='</table>';});
-  html+='<h2>Confirmed salary deduction authorization</h2><p>'+esc(data.authorizationText)+'</p><p>Monthly amount: J$'+esc(Number(data.monthlyTotal).toFixed(2))+'</p><h2>Consent confirmed</h2><p>'+esc(data.privacyText)+'</p><p class="meta">This document records an enrollment request and the applicant’s typed signature. It is not confirmation that insurance is in place.</p></body></html>';
+  var html='<html><head><meta charset="UTF-8"><style>@page{size:A4;margin:18mm}body{font-family:Arial,sans-serif;font-size:10pt;color:#111}h1{font-size:20pt}h2{font-size:13pt;margin-top:20px;page-break-after:avoid}table{width:100%;border-collapse:collapse}td{border:1px solid #ccc;padding:7px;vertical-align:top;word-wrap:break-word}td:first-child{width:36%;font-weight:bold}tr{page-break-inside:avoid}p{line-height:1.45}.meta{font-size:9pt;color:#444}.cover{page-break-after:always}.cover h1{font-size:30pt;margin-top:60px}</style></head><body>';
+  if(group){html+='<div class="cover"><h1>Group Application</h1><h2>'+esc(company)+'</h2><p>'+esc(data.applicantCount)+' employees</p><h2>Applicants</h2><ol>';data.applicantNames.forEach(function(name){html+='<li>'+esc(name)+'</li>';});html+='</ol><p>Bulwark health insurance · Submitted through Joanson</p><p class="meta">Received: '+esc(new Date().toISOString())+'<br>Request: '+esc(data.requestId)+'</p></div>';}
+  if(!group)html+='<h1>'+(health?'Health insurance enrollment':'Guards Income Protector enrollment')+'</h1><p>Bulwark Insurance Agency · Submitted through Joanson</p><p class="meta">Received: '+esc(new Date().toISOString())+'<br>Request: '+esc(data.requestId)+'</p><h2>Selected insurance</h2><p>'+esc(data.plan)+(group?'':' · Children: '+esc(data.childCount)+' · Spouse: '+(data.includeSpouse?'Yes':'No'))+'<br>'+(health?'Monthly premium':'Total monthly salary deduction')+': J$'+esc(Number(data.monthlyTotal).toFixed(2))+'</p>';
+  data.sections.forEach(function(section){if(!section.title||!Array.isArray(section.rows)||section.rows.length>20)throw Error('Rejected');html+='<h2'+(group&&/^Applicant [0-9]+:/.test(section.title)?' style="page-break-before:always"':'')+'>'+esc(section.title)+'</h2><table style="table-layout:fixed">';section.rows.forEach(function(row){if(typeof row.label!=='string'||typeof row.value!=='string'||row.value.length>1000)throw Error('Rejected');var value=row.value;if(/date|birth/i.test(row.label)&&/^\d{4}-\d{2}-\d{2}$/.test(value)){var p=value.split('-');value=p[2]+'/'+p[1]+'/'+p[0];}html+='<tr><td style="width:36%;word-break:normal">'+esc(row.label)+'</td><td style="width:64%;word-break:normal">'+esc(value).replace(/\n/g,'<br>')+'</td></tr>';});html+='</table>';});
+  html+='<h2>'+(health?'Applicant authorization':'Confirmed salary deduction authorization')+'</h2><p>'+esc(data.authorizationText)+'</p><p>Monthly amount: J$'+esc(Number(data.monthlyTotal).toFixed(2))+'</p><h2>Consent confirmed</h2><p>'+esc(data.privacyText)+'</p><p class="meta">This document records an enrollment request and the applicant’s typed signature. It is not confirmation that insurance is in place.</p></body></html>';
   var pdf=Utilities.newBlob(html,'text/html','enrollment.html').getAs(MimeType.PDF).setName(filename);
   var file=folder.createFile(pdf);file.setDescription(description);
   return reply({ok:true,saved:true,requestId:data.requestId});
+}
+function setupHealthDrive(){
+  if(Session.getEffectiveUser().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Wrong Drive account');
+  var props=PropertiesService.getScriptProperties(),id=props.getProperty('HEALTH_DRIVE_FOLDER_ID');
+  var folder=id?DriveApp.getFolderById(id):DriveApp.createFolder('Bulwark Health Applications');
+  if(folder.getSharingAccess()!==DriveApp.Access.PRIVATE||folder.getOwner().getEmail().toLowerCase()!=='joansonltd@gmail.com')throw Error('Folder must be private and owned by Joanson');
+  props.setProperty('HEALTH_DRIVE_FOLDER_ID',folder.getId());
+  console.log('Private health enrollment folder ready.');
 }
 function reply(body){return ContentService.createTextOutput(JSON.stringify(body)).setMimeType(ContentService.MimeType.JSON);}
 
