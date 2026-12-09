@@ -258,3 +258,20 @@ The ZIP is an earlier checkpoint, not the latest release. It excludes secrets, d
 
 CONTINUITY LIMIT
 This is instruction-driven continuity, not automatic lossless memory. AGENTS.md directs future article work to read this file. If the local Documents file is unavailable, use docs/website-and-article-log.txt and disclose that limitation.
+
+ADDITIONAL ARTICLE INSPIRATION SOURCE, 9 DECEMBER 2026
+Owner-approved source: https://www.getrichslowly.org/articles/
+Use Get Rich Slowly for potential topics and questions alongside the supplied books. Develop original writing and examples for Jamaican readers; do not copy articles or import foreign tax, pension, credit or insurance rules. Compare every idea against the existing inventory and drafts. Verify local financial facts independently. The archive could not be retrieved by the browsing tool during this update; do not claim a full archive review.
+
+GET RICH SLOWLY BROWSER REVIEW, 9 DECEMBER 2026
+Correction to earlier access note: site opened successfully in the in-app browser. Reviewed archive pages 1 and 2 and read main article content for growing-up-poor, self-centered-shopping and nonmonetary-investments. This is a focused review, not a review of the entire archive.
+Proposed ideas only, NOT written/published articles:
+1. You earn more now. Why do you still feel guilty spending? Childhood money experiences, fear of losing progress, planned enjoyment without shame. Distinct from salary-increase spending audit. Source: https://www.getrichslowly.org/growing-up-poor/
+2. Before you buy it on special, decide what you actually need. Needs checklist, total delivered cost, local alternatives, warranty/repair questions. Distinct from car affordability. Source: https://www.getrichslowly.org/self-centered-shopping/
+3. Will that course help you earn more? Compare skills employers request with course fees/time, free learning and proof of ability. No promise of employment or higher pay. Source: https://www.getrichslowly.org/nonmonetary-investments/
+4. How to talk about money before it becomes an argument. Starting a conversation, discussing different priorities and choosing follow-up actions. Distinct from existing proportional bill-splitting worked example. Inspiration from archive excerpt: https://www.getrichslowly.org/couple-money-talks/ (full article not read this turn).
+5. What do you want your savings to make possible? Define a personal goal before choosing where money goes; time horizon, accessible cash and appropriate long-term choices. Keep distinct from existing savings-method comparisons and salary budgets. Inspiration from archive excerpt: https://www.getrichslowly.org/a-values-driven-life/ (full article not read this turn).
+Suggested first pair: 1 and 2, because both offer a different angle from the current ten articles. No copied personal stories or imported overseas financial rules. Insurance only where it fits the reader's actual goal. Potential titles/angles checked for AI clichés; no flags. Verify Jamaican facts before full drafting.
+
+PUBLIC BOOK REFERENCES REMOVED, 9 DECEMBER 2026
+Owner instruction: do not publish the books used or their source entries; retain external web sources. Removed book names/authors from article prose and source lists across all ten articles. Preserved the practical guidance, factual external references and illustrative-example notices. Renamed public source heading Sources and hide it when no sources remain. Corrected payslip citation numbering. Book references above remain a historical/private editorial record, not the current public bibliography. Future articles should use the supplied books privately for reasoning and framing; publish relevant external factual sources, not a reading list of supplied books. No new article added.
