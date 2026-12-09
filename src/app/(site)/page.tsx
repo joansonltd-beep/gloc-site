@@ -1,55 +1,8 @@
-import type { Metadata } from "next";
+import type {Metadata} from "next";
 import Link from "next/link";
-import QuoteRequestForm from "@/components/QuoteRequestForm";
-import Hero from "@/components/Hero";
-import ClusterCards from "@/components/ClusterCards";
-import HowItWorks from "@/components/HowItWorks";
-import { getSiteSettings, getClusters } from "@/lib/siteData";
-export const metadata: Metadata = { alternates: { canonical: "/" } };
-export default async function Home() {
-  const [settings, clusters] = await Promise.all([
-    getSiteSettings(),
-    getClusters(),
-  ]);
-  return (
-    <div className="homepage">
-      <Hero headline={settings.heroHeadline} description="Insurance guidance for individuals, families and businesses across Jamaica. Explore your options and find insurance that fits your needs." />
-      <div className="home-content">
-        <ClusterCards clusters={clusters} />
-        <section className="home-resources" id="resources" aria-labelledby="resources-title">
-          <h2 id="resources-title">Tools &amp; resources</h2>
-          <nav className="home-quick-links" aria-label="Tools and resources">
-            <Link href="/tools">Browse calculators and planning tools <span aria-hidden>→</span></Link>
-            <Link href="/tools#router">Find a starting point <span aria-hidden>→</span></Link>
-            <Link href="/book">Find out more <span aria-hidden>→</span></Link>
-          </nav>
-        </section>
-        <section className="home-invitation">
-          <div className="home-invitation-copy">
-            <h2>Talk through your insurance options</h2>
-            <Link href="/book" className="button-gold">
-              Start a conversation <span aria-hidden>→</span>
-            </Link>
-          </div>
-        </section>
-        <section className="personal-section">
-          <div>
-            <h2>Meet your financial advisor</h2>
-          </div>
-          <div>
-            <p>
-              {settings.agentName} is a financial advisor serving Jamaica.
-              Let’s compare options from different insurers and work through
-              how each one fits your needs.
-            </p>
-            <Link href="/about" className="button-text">
-              More about Joanson <span aria-hidden>↗</span>
-            </Link>
-          </div>
-        </section>
-        <HowItWorks />
-        <QuoteRequestForm />
-      </div>
-    </div>
-  );
-}
+import Image from "next/image";
+import AdviceStartingPoint from "@/components/AdviceStartingPoint";
+import AdviceInvitation from "@/components/AdviceInvitation";
+export const metadata:Metadata={title:"Financial guidance for real life in Jamaica | Joanson Baptiste James",description:"Work through your household budget, savings, debt, insurance and retirement goals with Joanson Baptiste James, Financial Advisor in Jamaica.",alternates:{canonical:"/"}};
+const topics=[{n:"01",title:"Money as a couple",text:"Shared bills, different salaries and the things you both want to achieve.",href:"/blog?topic=couples"},{n:"02",title:"Preparing for a baby",text:"Make room for childcare costs, changes in income and a growing family.",href:"/blog?topic=parents"},{n:"03",title:"Making your salary work",text:"Understand where your pay goes and decide what to do with what remains.",href:"/blog?topic=salary"},{n:"04",title:"Planning beyond work",text:"Bring your retirement arrangements and future expenses into the same discussion.",href:"/grow"}];
+export default function Home(){return <div className="advice-home"><section className="advice-hero"><div className="advice-hero-copy"><p className="advice-kicker">Financial guidance · Jamaica</p><h1>Let’s work out what your money needs to do.</h1><p className="advice-lede">A practical conversation about the bills you pay and the plans you want to make.</p><p>We can look at what comes in, what goes out and what you want to achieve. Then decide what deserves attention first.</p><Link href="/book" className="advice-button">Let’s look at your numbers <span aria-hidden>↗</span></Link><p className="advice-small">The conversation costs you nothing. You decide what to do.</p></div><div className="advice-hero-photo"><Image src="/images/stock/family-dinner.webp" alt="A Black family spending time together around their dinner table" fill sizes="(max-width:760px) 100vw, 52vw" preload/></div></section><div className="advice-page-width"><AdviceStartingPoint/><section className="advice-topics"><div className="advice-section-heading"><p className="advice-kicker">Money meets real life</p><h2>Start with what is on your mind.</h2></div><div className="advice-topic-grid">{topics.map(t=><Link key={t.n} href={t.href} className="advice-topic"><span className="advice-index">{t.n}</span><h3>{t.title}</h3><p>{t.text}</p><span className="advice-text-link">Read and work it through <span aria-hidden>↗</span></span></Link>)}</div></section><section className="advice-feature"><div className="advice-feature-image"><Image src="/images/stock/family-garden.webp" alt="A couple enjoying time outdoors with their young child" fill sizes="(max-width:760px) 100vw, 42vw"/></div><div><p className="advice-kicker">From the blog · Money as a couple</p><h2>Two incomes. One set of household decisions.</h2><p>Who pays which bill? How much stays personal? What happens to wedding savings when a parent needs help?</p><p>Work through a Jamaican couple’s example and a few questions you can put on the table together.</p><Link className="advice-text-link" href="/blog/split-bills-as-a-couple-jamaica">Read How to Split Bills as a Couple <span aria-hidden>↗</span></Link></div></section><section className="advice-approach"><div><p className="advice-kicker">Meet Joanson Baptiste James</p><h2>You should understand the decision before you make it.</h2></div><div><p>My background in banking and teaching shapes the way I work. We begin with your responsibilities and the things you want your money to make possible.</p><p>I would rather you leave with a clear plan and buy nothing than take on a product you do not need. If debt or savings comes first, I will say so.</p><Link className="advice-text-link" href="/about">Get to know my approach <span aria-hidden>↗</span></Link></div></section><section className="advice-resources"><div><p className="advice-kicker">Understand before you decide</p><h2>Use the information. Ask the questions.</h2></div><div className="advice-resource-links"><Link href="/tools">Work through your figures <span>Calculators with assumptions you can change ↗</span></Link><Link href="/protect">Understand insurance <span>What it pays for, what it leaves to you ↗</span></Link><Link href="/grow">Think about retirement <span>Your existing arrangements and the questions to ask ↗</span></Link><Link href="/business">Plan benefits for your team <span>Options for employers and their employees ↗</span></Link></div></section><AdviceInvitation/></div></div>;}

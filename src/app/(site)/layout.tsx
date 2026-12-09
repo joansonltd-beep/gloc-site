@@ -1,6 +1,7 @@
 import BrandTagline from "@/components/BrandTagline";
 import WelcomeIntro from "@/components/WelcomeIntro";
 import PublicPageImage from "@/components/PublicPageImage";
+import "./advice-preview.css";
 import Image from "next/image";
 import { Archivo, Barlow_Semi_Condensed, DM_Sans, Syne, Dancing_Script } from "next/font/google";
 import localFont from "next/font/local";
@@ -40,7 +41,7 @@ export default async function SiteLayout({
     "@type": "Person",
     "@id": `${SITE_URL}/#advisor`,
     name: "Joanson “Joey” Baptiste James",
-    description: "Independent insurance guidance and comparison across multiple insurers in Jamaica.",
+    description: "Financial guidance and education for households in Jamaica.",
     telephone: "+18763195639",
     jobTitle: "Financial advisor",
     url: SITE_URL,
@@ -94,7 +95,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
               <div className="header-brand-copy">
                 <span className={`brand-name ${wordmarkFont.className}`}>Joanson</span>
                 <span className={`header-brand-tagline ${taglineFont.className}`}>
-                  <BrandTagline cycle />
+                  <BrandTagline />
                 </span>
               </div>
             </Link>
@@ -111,27 +112,28 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
                 Joanson “Joey” Baptiste James
               </Link>
               <p>
-                <BrandTagline cycle />
+                <BrandTagline />
               </p>
             </div>
             <div className="footer-links">
-              <Link href="/protect">Family &amp; health</Link>
+              <Link href="/blog">Read the blog</Link>
+              <Link href="/protect">Understand insurance</Link>
               <Link href="/grow">Retirement &amp; savings</Link>
               <Link href="/business">Group insurance</Link>
             </div>
             <div className="footer-links">
               <Link href="/about">About Joanson</Link>
               <Link href="/book">Start a conversation</Link>
-              <Link href="/quote">Request a free quote</Link>
+              <Link href="/tools">Tools &amp; resources</Link>
               <Link href="/contact">Get in touch</Link>
-              <a href={buildWhatsAppLink(settings.whatsappNumber, "Hi, I would like to discuss my insurance options.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+              <a href={buildWhatsAppLink(settings.whatsappNumber, "Hi, I would like help working through my financial priorities.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
               <Link href="/privacy">Privacy policy</Link>
               <Link href="/credits">Image &amp; map credits</Link>
               <SocialLinks settings={settings} />
             </div>
           </div>
           <div className="footer-bottom">
-            <p>{settings.footerDisclaimer}</p>
+            <div><p>Joanson Baptiste James is an agent of Bulwark Insurance Agency and is registered with the Financial Services Commission.</p><p>{settings.footerDisclaimer} Applications are subject to the insurer’s assessment and acceptance.</p></div>
             <span>
               © {new Date().getFullYear()} Joanson “Joey” Baptiste James.
             </span>

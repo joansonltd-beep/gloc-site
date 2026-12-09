@@ -7,7 +7,7 @@ import { Chat, Mobile } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Me in Jamaica",
   description:
-    "Contact Joanson “Joey” Baptiste James for insurance guidance across Jamaica. Call me, message me on WhatsApp or start a conversation.",
+    "Contact Joanson “Joey” Baptiste James for financial guidance in Jamaica. Call me, message me on WhatsApp or start a conversation.",
   alternates: { canonical: "/contact" },
 });
 export default async function ContactPage() {
@@ -40,11 +40,10 @@ export default async function ContactPage() {
     <div className="space-y-10">
       <header>
         <h1 className="mt-4 text-4xl font-semibold text-brand">
-          Insurance guidance across Jamaica
+          What would you like help working out?
         </h1>
         <p className="mt-4 max-w-xl leading-relaxed text-slate-600">
-          Message or call me to start a conversation. If you prefer to choose a
-          time, you can book online.
+          Call me, send a WhatsApp message or use the form to tell me what is on your mind. I am not available from sunset on Friday to sunset on Saturday.
         </p>
       </header>
       <div className="grid gap-4 sm:grid-cols-2">

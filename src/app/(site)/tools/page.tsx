@@ -11,7 +11,7 @@ import TermInsuranceForm from "@/components/tools/TermInsuranceForm";
 import EducationSavingsCalculator from "@/components/tools/EducationSavingsCalculator";
 
 export const metadata = pageMetadata({
-  title: "Insurance tools and calculators",
+  title: "Financial tools and calculators",
   description: "Explore life insurance, critical illness, education savings, pensions and group insurance with planning tools for Jamaica.",
   alternates: { canonical: "/tools" },
 });
@@ -33,7 +33,7 @@ export default function ToolsPage() {
     <div className="space-y-9">
       <header>
         <h1 className="text-3xl font-semibold text-brand sm:text-4xl">Tools &amp; resources</h1>
-        <p className="mt-3 max-w-2xl text-slate-600">Estimate insurance needs, explore savings scenarios or prepare an insurance enquiry.</p>
+        <p className="mt-3 max-w-2xl text-slate-600">Work through a question using your own figures. Change the assumptions and see what the result depends on. An illustration helps organise the discussion; it does not decide what you should buy.</p>
       </header>
       <NavigationCards menu="tools" />
       <NeedsRouter />

@@ -50,7 +50,9 @@ export default function SiteNav() {
       </button>
       <nav id="site-navigation" aria-label="Main navigation" className={`site-nav ${open ? "is-open" : ""}`}>
         <ul className="site-nav-items">
-          {Object.entries(siteMenus).map(([id, { label, href, groups }]) => (
+          <li><Link href="/book" onClick={close}>Get Advice</Link></li>
+          <li><Link href="/blog" onClick={close}>Blog</Link></li>
+          {Object.entries({tools:siteMenus.tools}).map(([id, { label, href, groups }]) => (
             <li key={id} className="site-nav-dropdown"
               onPointerEnter={event => {
                 if (!open && event.pointerType === "mouse") setActive(id);
@@ -85,7 +87,7 @@ export default function SiteNav() {
               </div>
             </li>
           ))}
-          <li><Link href="/contact" aria-current={pathname === "/contact" ? "page" : undefined} onClick={close}>Client Care</Link></li>
+          <li><Link href="/contact" aria-current={pathname === "/contact" ? "page" : undefined} onClick={close}>Contact</Link></li>
           <li><Link href="/about" aria-current={pathname === "/about" ? "page" : undefined} onClick={close}>About Joanson</Link></li>
         </ul>
         <Link href="/book" className="nav-book" onClick={close}>Start a conversation <span aria-hidden>↗</span></Link>
