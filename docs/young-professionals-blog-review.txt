@@ -68,3 +68,40 @@ Reviewed headings, paragraphs and CTAs for the owner’s banned words, formulaic
 
 Checks
 8 unique blog articles total; original six retained. Source facts cross-checked, arithmetic reconciled, metadata lengths valid, images visually inspected and source/license recorded. TypeScript passed. Local browser routes, article imagery, commuting tables and salary-topic listing reviewed. Local only; no deployment or social messages.
+
+
+THIRD PAIR: AUTHORISED FOR PUBLICATION 9 DECEMBER 2026
+
+5. Before you apply for the loan, read your credit report.
+/blog/check-credit-report-jamaica
+965 words. Report versus score, EveryData formerly Creditinfo, free annual report, request/dispute records, borrowing affordability. No universal score scale, guaranteed approval or promise to erase accurate history. No personal documents collected through the website.
+
+6. You got the partner draw. How much of it is yours to spend?
+/blog/throwing-partner-vs-saving-jamaica
+981 words. Invented ten-person J$5,000 weekly round; early, middle and late draws; continuing commitment, bank transfers, money-market funds and suitable untouched long-term insurance savings. No fund/yield recommendation. JDIC deposit protection distinguished from investment funds, insurance and informal contributions. The organiser's bank account does not establish separate protection for each participant; account structure and rules matter.
+
+Verified sources
+https://boj.org.jm/core-functions/financial-system/credit-reporting/
+https://boj.org.jm/about-boj/faq/
+https://jm.everydata.com/
+https://jm.everydata.com/credit-report-options
+https://www.crifcaribbean.com/consumers/jamaica-consumers/
+https://www.jdic.org/deposit-insurance-scheme/
+https://www.jdic.org/faqs/
+https://www.fscjamaica.org/industry/securities/
+https://www.jncb.com/offers/unit-trust-campaign/
+Partner's general structure cross-checked against Jamaica Observer, What happen to the partner money?, 15 March 2022; no case details or allegations repeated.
+Sources checked 9 December 2026. No outbound insurer sales links introduced.
+
+Book use and copy review
+Pape: organise existing debts, separate savings from spending, schedule transfers.
+Housel: preserve accessible savings for uncertain expenses and future choices.
+Gap Selling and Problem Prospecting: lead with the reader's actual borrowing or savings decision; explain the service through useful questions and examples. No fabricated authority, testimonials or urgency.
+Human Review: Cliché Check
+Cliché Check: No flags.
+Complete new copy reviewed for banned words, formulaic negative parallels, inflated language, mechanical lists and vague claims. No premiums, return promises or withdrawal promotion.
+
+Checks before release
+Ten unique articles total; existing eight retained. Arithmetic and weekly draw commitments reconcile; metadata lengths checked. Both new photos real, unique and licensed. Local pages and draw table reviewed in browser. Full production build result recorded in checkpoint.
+
+Publication authorisation: owner requested two more with the same book-led approach and cliché review, then make all live. Latest labelled security-team intro asset is also included in the site release. Previous approved site design and all 63 selector landing pages retained. Release results are recorded in the checkpoint.

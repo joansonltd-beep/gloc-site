@@ -1,5 +1,287 @@
 [
   {
+    "slug": "check-credit-report-jamaica",
+    "topic": "salary",
+    "title": "Before you apply for the loan, read your credit report.",
+    "seoTitle": "How to Check Your Credit Report in Jamaica",
+    "description": "Request your Jamaican credit report, check the details and find out how to dispute an error before applying for a loan.",
+    "image": "/images/blog/credit-report.webp",
+    "alt": "A Black woman reviewing documents beside her laptop",
+    "takeaway": "Read the accounts and payment history behind the score. Question anything inaccurate before relying on the report for your next borrowing decision.",
+    "sharePrompt": "Know someone thinking about a loan or hire purchase? Send them this before they apply.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "You have found the car, worked out the deposit and checked the monthly payment. Then the lender asks about an old account you thought was settled. It is better to find out what your credit report says before that conversation."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A credit report records information supplied about your borrowing and repayments. A credit score summarises credit risk using a scoring model. The number matters to a lender, but you can learn more about what needs attention by reading the accounts underneath it."
+      },
+      {
+        "kind": "heading",
+        "text": "Start with a licensed Jamaican credit bureau"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Bank of Jamaica supervises credit reporting and lists the licensed bureaus. EveryData Jamaica, formerly Creditinfo Jamaica, and CRIF Information Bureau Jamaica are among the names on that list. EveryData and Creditinfo are not two separate bureaus to compare. (Source 1.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "BOJ says a consumer can request one free credit report from a bureau in each calendar year. Additional reports or score products can have different terms or temporary offers. Ask what is included before agreeing to a paid service. A free report and a particular score package are not necessarily the same product. (Sources 2 and 3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Find the bureau through BOJ’s directory, then follow its current request process. CRIF’s published requirements include a request form, TRN, identification and proof of address. Requirements depend on the application method, so check what the bureau asks for before sending documents. Use its verified service, not this website’s booking form, for that personal information. (Source 4.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Check the account details before judging the number"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Set aside time to read the report with your own statements nearby. An unfamiliar entry needs a question, not an immediate assumption that someone has done something wrong. Names can change, account references can look different and reporting dates can lag behind a payment."
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "What to check",
+            "What to compare it with"
+          ],
+          [
+            "Your identifying details",
+            "Your own current records"
+          ],
+          [
+            "Accounts and lenders",
+            "Loans, cards and hire-purchase agreements you recognise"
+          ],
+          [
+            "Balances and account status",
+            "Statements and any settlement letter"
+          ],
+          [
+            "Late-payment entries",
+            "Receipts and the date payment was due"
+          ],
+          [
+            "Recent enquiries",
+            "Credit applications you remember making"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "If an account is shown as open after you settled it, first check the date of the report and the payment. Keep the settlement receipt or letter. If a payment was genuinely late, clearing the balance is different from proving the history was wrong. Do not expect every accurate late-payment entry to disappear because an account has now been paid."
+      },
+      {
+        "kind": "heading",
+        "text": "Put an error into a written dispute"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Identify the account, the entry you question and what you believe the correct information should be. Attach the relevant evidence through the bureau’s approved channel. Keep a copy, the submission date and the reference number. Clear records are more useful than repeated calls with no way to connect the conversations."
+      },
+      {
+        "kind": "paragraph",
+        "text": "EveryData provides an online dispute service for inaccuracies and says an updated report is supplied if a correction is made. CRIF also publishes a dispute-request process. BOJ’s guidance describes a right to complain about inaccurate or incomplete information. If the response leaves the issue unresolved, check BOJ’s current complaint-review procedure and deadlines. (Sources 2–4.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You can also ask the lender that supplied the information to check its records. If the same issue appears on more than one report, raise it with each bureau showing it. Correcting one report does not tell you what every other bureau now holds."
+      },
+      {
+        "kind": "heading",
+        "text": "A score is part of a lending decision"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The lender still has to decide whether the borrowing fits its requirements. Income, existing commitments and the proposed loan can all matter. A particular score does not guarantee approval or a particular interest rate. Ask the lender which report it uses and what else it needs to assess your application."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you have little borrowing history, find out what that means for the application you are considering. Taking a loan purely to produce a score adds a repayment obligation. Begin with whether you need the borrowing and whether your budget can support it."
+      },
+      {
+        "kind": "heading",
+        "text": "Make the next payment easier to manage"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scott Pape’s The Barefoot Investor recommends writing down debts and organising payments. You can apply that habit without using the Australian credit-report agencies or student-loan rules in the book. List each required payment, its due date and the account it comes from. Check that an automatic instruction actually results in a credited payment."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A payment that fits only when overtime arrives may be too tight. Work from reliable take-home income and allow for necessary expenses. If a due date causes a recurring problem, ask the lender whether it can be changed and get the agreed arrangement in writing."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Morgan Housel’s The Psychology of Money argues for keeping room for unexpected events. Accessible emergency savings can help you manage an unavoidable expense without immediately missing a loan payment. Keep that money separate from everyday spending if it helps you preserve it."
+      },
+      {
+        "kind": "heading",
+        "text": "Improving the report and choosing the loan are different decisions"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A corrected report gives you better information. It does not decide whether a car payment, card limit or personal loan is right for your salary. Compare the total repayment and what the commitment leaves for the goals you care about. [The commuting-cost example shows why a monthly instalment is only part of the decision](/blog/car-vs-public-transport-cost-jamaica)."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the borrowing would leave no room to save, revisit the amount or timing. You can [work through a salary budget](/blog/budget-150000-salary-jamaica) before making another application. Set aside short-term savings separately from any longer-term arrangement you intend to leave untouched."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Use the bureau and lender for corrections and account decisions. If you want help seeing how a proposed payment fits your financial goals, [start a conversation](/book). You do not need to upload your full credit report to begin; your income, payment amounts and the question you want to resolve are enough for an initial discussion."
+      }
+    ],
+    "sources": [
+      "1. Bank of Jamaica, Credit Reporting and licensed-bureau directory. Checked 9 December 2026. Source: boj.org.jm/core-functions/financial-system/credit-reporting/.",
+      "2. Bank of Jamaica, FAQs: credit-report access, free annual report and complaints about inaccurate or incomplete information. Checked 9 December 2026. Source: boj.org.jm/about-boj/faq/.",
+      "3. EveryData Jamaica, Consumer Credit Report and Credit Report Options: current request and dispute processes. Checked 9 December 2026. Sources: jm.everydata.com and jm.everydata.com/credit-report-options. Promotional offers are not treated as permanent entitlements.",
+      "4. CRIF Information Bureau Jamaica, Jamaica Consumers: report-request requirements and dispute forms. Checked 9 December 2026. Source: crifcaribbean.com/consumers/jamaica-consumers/.",
+      "Scott Pape, The Barefoot Investor, supplied reading: organising debts and payment records. Morgan Housel, The Psychology of Money, supplied reading: allowing for unexpected costs. No overseas credit-score scale or reporting procedure is applied to Jamaica."
+    ]
+  },
+  {
+    "slug": "throwing-partner-vs-saving-jamaica",
+    "topic": "salary",
+    "title": "You got the partner draw. How much of it is yours to spend?",
+    "seoTitle": "Throwing Partner vs Saving in Jamaica: Compare Your Options",
+    "description": "Compare an early partner draw, a late draw and automatic savings. Work out the payments still due before deciding what suits your goal.",
+    "image": "/images/blog/partner-saving.webp",
+    "alt": "A Black man counting money at a desk with paperwork and a laptop",
+    "takeaway": "Receiving an early draw does not end your contributions. Check the full commitment, when you need the money and what happens if a member stops paying.",
+    "sharePrompt": "Throwing partner with friends or colleagues? Compare the early and late draw example before agreeing to the next round.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The draw reaches your hand as one useful amount. You can pay a course fee, buy the appliance or stop seeing the money disappear in small purchases. That is part of the appeal of throwing partner. Before deciding what to do with the draw, check the payments that still have to leave your salary."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A traditional partner is a rotating arrangement: members contribute an agreed amount and take turns receiving the pooled money. The draw order and any organiser’s fee depend on the arrangement. This article uses an invented round to compare the timing. It is not an invitation to join a scheme or a claim that every partner works the same way. (Source 1.)"
+      },
+      {
+        "kind": "heading",
+        "text": "An early draw and a late draw do different jobs"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Suppose ten people each contribute J$5,000 a week for ten weeks. One person receives J$50,000 each week. Assume everyone pays on time, each person receives one draw and there are no fees or interest. Here is what that means:"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Your draw position",
+            "What has happened by that week",
+            "Contributions still due"
+          ],
+          [
+            "Week 1",
+            "You have paid J$5,000 and received J$50,000",
+            "J$45,000 over the next nine weeks"
+          ],
+          [
+            "Week 5",
+            "You have paid J$25,000 and received J$50,000",
+            "J$25,000 over the next five weeks"
+          ],
+          [
+            "Week 10",
+            "You have paid J$50,000 and received J$50,000",
+            "None for that completed round"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "An early draw gives you access to a large amount before you have made most of your contributions. It also leaves a commitment to the people waiting their turn. A late draw requires you to wait while building up that amount. In this no-fee example, the J$50,000 is pooled contributions, not an investment profit."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the contribution is weekly, budget by the actual dates. Four payments of J$5,000 need J$20,000. Five need J$25,000. A monthly salary has to cover whichever schedule falls before the next payday. Receiving the draw does not remove those dates."
+      },
+      {
+        "kind": "heading",
+        "text": "Know what happens if a payment is missed"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ask who keeps the records, how payment is acknowledged and how the draw order is agreed. Find out what happens if someone receives an early draw and then stops paying, or if a person waiting for a draw needs to leave. Ask who would make up a shortfall and whether that promise is documented."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Trust and a history of successful rounds can explain why someone is comfortable participating. They cannot make another person’s future payments certain. Keep a record of what you agreed and what you paid. Avoid committing money needed for necessary bills on the assumption that someone else will always fill a gap."
+      },
+      {
+        "kind": "heading",
+        "text": "Could an automatic transfer do the saving job?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Saving J$5,000 into your own account each week for ten weeks also sets aside J$50,000 before interest or fees. It does not deliver that full amount in week one. It does give you a direct record of your own deposits, subject to the account’s access rules."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scott Pape’s The Barefoot Investor uses separate accounts and automatic transfers to reduce the number of spending decisions you have to make. If the discipline of paying on a set day is what you value in partner, test a standing transfer on that same day. Compare account fees and minimum balances so a small saving is not needlessly reduced by charges."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check where the money is held. JDIC’s published deposit-insurance limit is J$1.2 million per depositor, per insured institution and ownership category, subject to the scheme’s rules. An informal partner is not an insured deposit account in your name. The fact that the organiser uses a bank does not establish that your contribution has separate JDIC protection. (Source 2.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Where does a money-market fund fit?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A money-market fund pools investors’ money in short-term debt instruments. It is different from a rotating partner and from a bank savings account. Ask what the particular fund holds, its charges and how long a redemption takes. Redemption means selling your units to receive money back. A recent return is not a promised future return. (Source 3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "JDIC protection for qualifying bank deposits does not extend to investment-fund units or a life insurance policy. Regulation also does not promise an investment return. Before choosing a fund, check the provider and the product’s documents, including the possibility of losses and any limits on getting money when you need it. (Sources 2 and 3.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Match the arrangement to when you need the money"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If a course fee is due in six weeks and your draw is scheduled for week ten, the arrangement will not meet that deadline without another source of money. The same timing problem can arise with a fixed deposit or any account that restricts access. Write down the payment date before choosing where to save."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For emergencies, keep some money accessible without waiting for a draw. Morgan Housel’s The Psychology of Money explains the value of savings for expenses you cannot predict. You can have a planned goal and still keep a separate reserve for the month that goes differently."
+      },
+      {
+        "kind": "heading",
+        "text": "Some savings are meant to stay untouched for years"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For a longer-term goal, compare a regular savings account with other suitable arrangements. Certain life insurance plans combine insurance with a savings or cash-value feature. If you need the insurance and can maintain the payments, that may suit part of the money you intend to leave alone over years."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ask for the charges, payment term and written illustrations before committing. Distinguish projections from guarantees, and check what stopping early would mean. Keep emergency money elsewhere. The purpose is to maintain the long-term plan, not to use it for routine expenses. [The first-paycheck guide explains how insurance can fit alongside other savings methods](/blog/first-jamaican-payslip-explained)."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Choose based on the amount, timing and commitment you can sustain. If you would like help fitting a savings goal alongside your current bills, [let’s work through it](/book). We can begin with what you can set aside and when you want it available."
+      }
+    ],
+    "sources": [
+      "1. General description of the Jamaican partner arrangement cross-checked against Jamaica Observer, What happen to the partner money?, 15 March 2022. The ten-person round and all calculations are invented examples, not a claim about any organiser.",
+      "2. Jamaica Deposit Insurance Corporation, Deposit Insurance Scheme and depositor FAQs. Scope, limits and exclusions checked 9 December 2026. Source: jdic.org/deposit-insurance-scheme/. Verify that the institution and account qualify; an informal partner contribution is not an individual insured account.",
+      "3. Financial Services Commission Jamaica, Securities industry and unit-trust disclosure guidance; NCB, Unit Trust Campaign product education. Reviewed 9 December 2026 for pooled-fund structure and investment risk. No fund, yield or investment allocation is recommended.",
+      "Scott Pape, The Barefoot Investor, supplied reading: separate accounts and scheduled savings. Morgan Housel, The Psychology of Money, supplied reading: retaining savings for unexpected needs.",
+      "Sun Life, Shedding Light on Life Insurance: A Practical Guide, supplied reading, and the local insurance-source checks in the linked first-paycheck guide support the distinction between policies with savings features and other insurance. No insurance premium or return is quoted."
+    ]
+  },
+  {
     "slug": "manage-slb-loan-repayment-jamaica",
     "topic": "salary",
     "title": "You finished university. Your SLB loan is still here.",

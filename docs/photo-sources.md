@@ -103,3 +103,8 @@ Real photographs under the Pexels License, resized and encoded as WebP without g
 - Images illustrate the topics; neither photograph is represented as documenting a Jamaican borrower or the invented commute budget.
 
 - `intro/jamaican-security-team.webp`: AI-generated with built-in image generation, expressly requested and approved by owner. Fictional Jamaican officers in generic white/navy uniforms, inspired by locally familiar uniform styling (Atlas reference), no copied company marks. Final centered image exec-46e11396-1859-41ee-b0ce-ec0739dd94d2.png. Replaces review-only company photo and cleared single-guard placeholder.
+
+- `intro/jamaican-security-team-labelled.webp`: built-in AI edit of approved centered team; SECURITY added in white uppercase on each wearer right navy chest-pocket flap. Original generated image retained; source exec-c9886872-afb7-4249-99ba-e513abbf86f6.png.
+
+- `blog/credit-report.webp`: Jep Gambardella, Pexels 7690151, real Black woman checking documents and a laptop. https://www.pexels.com/photo/focused-black-woman-with-laptop-examining-documents-7690151/ . Pexels License.
+- `blog/partner-saving.webp`: Tima Miroshnichenko, Pexels 6693643, real Black man counting cash at his desk. https://www.pexels.com/photo/man-in-black-dress-shirt-sitting-counting-dollar-bills-6693643/ . Pexels License. Illustrative photograph; currency and people are not presented as the Jamaican example.
