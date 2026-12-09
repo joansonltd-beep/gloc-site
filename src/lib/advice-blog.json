@@ -1,5 +1,327 @@
 [
   {
+    "slug": "manage-slb-loan-repayment-jamaica",
+    "topic": "salary",
+    "title": "You finished university. Your SLB loan is still here.",
+    "seoTitle": "SLB Loan Repayment in Jamaica: A Graduate’s Guide",
+    "description": "Find your repayment date, organise SLB payments and understand what to ask if you are still studying or struggling to pay.",
+    "image": "/images/blog/slb-repayment.webp",
+    "alt": "A young Black man reading a book at home",
+    "takeaway": "Get your actual repayment date and required payment in writing. Put that amount into your budget, then check that payments reach the right loan account.",
+    "sharePrompt": "Finished studying, or helping someone who has? Send them this before the first SLB payment is due.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "You have finished exams. You may still be waiting on a job, a better salary or a graduation ceremony. Meanwhile, the loan that helped pay for your education has its own timetable. Finding out what you owe can be uncomfortable. It also gives you an amount you can plan around."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Start with your loan account rather than a payment figure someone else remembers. The rules depend on the product and your agreement. This guide was checked against the Students’ Loan Bureau’s published information on 8 December 2026. Your statement and any written arrangement with the SLB are the records to use for your own payments."
+      },
+      {
+        "kind": "heading",
+        "text": "Find the repayment date before planning around it"
+      },
+      {
+        "kind": "paragraph",
+        "text": "SLB’s current FAQ describes repayment beginning in September of the year after completion of study, with a fourteen-month post-study period. Its 2026 notice names 30 September 2026 for those who completed their programmes the previous year. Confirm the date recorded on your account; do not calculate it from the date of your graduation ceremony. PAYS and postgraduate arrangements can involve payments while studying. (Sources 1–3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ask for a current statement showing the balance, required monthly payment and first due date. Check the interest rate that applies to your account, any insurance charge and any overdue amount. Principal means the loan amount still owed, separate from interest and charges. Arrears means payments that should already have been made."
+      },
+      {
+        "kind": "heading",
+        "text": "A moratorium is a payment pause with conditions"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For a Targeted Loan, the in-school period generally allows you to defer scheduled repayments while interest accrues. It is not an interest-free period. If your programme takes longer than expected, SLB says a Graduation Date Extension can be requested through the Customer Portal. An extension needs to be arranged; continuing to study does not itself confirm approval. (Sources 1 and 3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you have not found work, contact the SLB and explain what you can afford. Ask which arrangements you may apply for and what documents they need. Until a change is agreed, work from the existing payment schedule. Keep the response and any revised schedule with your records."
+      },
+      {
+        "kind": "heading",
+        "text": "Make the payment easy to trace"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The repayment notice lists options including the portal, bank arrangements and salary deduction. It says payments fall due on the last business day of the month and asks borrowers to use their loan account number and TRN. It also warns of monthly penalties for arrears or underpayment and says accounts are reported to credit bureaus each month. (Source 2.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Choose a payment method you can check. An instruction to your bank or employer is only the first step. Keep the receipt, then check the loan statement to see whether the amount was credited correctly. If payroll shows a deduction that you cannot find on the loan account, raise it with payroll and the SLB promptly. Keep your TRN and account details in private correspondence."
+      },
+      {
+        "kind": "heading",
+        "text": "Put the actual instalment into your month"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Suppose your required payment is J$12,000 a month. That number is an illustration, not an SLB quotation. If the rest of your budget leaves only J$8,000, there is a J$4,000 gap to address before the due date. Sending J$8,000 without an agreed change does not make a J$12,000 instalment fully paid."
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "What to write down",
+            "Your answer"
+          ],
+          [
+            "Current required payment",
+            "Use your statement"
+          ],
+          [
+            "Due date and payment-processing time",
+            "Confirm for your payment method"
+          ],
+          [
+            "Amount available after necessary bills",
+            "Use take-home income"
+          ],
+          [
+            "Any shortfall",
+            "Required payment minus available amount"
+          ],
+          [
+            "Next action",
+            "Change the budget or seek an agreed arrangement"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scott Pape’s The Barefoot Investor recommends listing debts and organising regular payments. Apply that practical habit here. The Australian student-loan rules in his book are different from Jamaica’s, so do not copy his advice on when that particular overseas loan becomes payable."
+      },
+      {
+        "kind": "heading",
+        "text": "What about guarantors on older loans?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "SLB states that the guarantor requirement for new applications was removed from 1 April 2024. If an older loan involved a guarantor, ask what the change means for that signed agreement. Get written confirmation of any release rather than assuming the announcement cancels an existing obligation. (Source 3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If someone stood for you, a direct update can prevent them hearing about a problem late. You can explain what the statement says and what you are doing to resolve it. You do not need to make a payment promise you cannot maintain."
+      },
+      {
+        "kind": "heading",
+        "text": "If you want to pay extra, give the payment instructions"
+      },
+      {
+        "kind": "paragraph",
+        "text": "SLB’s repayment notice tells borrowers whose accounts are current to submit a formal Principal Payment Request for an extra principal payment. It describes options affecting the term or instalment. Ask how the money will be applied and what schedule will follow. (Source 2.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Compare the benefit of paying extra with the cash you would have left for an emergency. Morgan Housel’s The Psychology of Money argues for leaving room for things to go wrong. Putting every available dollar towards a loan can leave you needing to borrow again when an unavoidable expense arrives."
+      },
+      {
+        "kind": "heading",
+        "text": "Saving can continue alongside a repayment plan"
+      },
+      {
+        "kind": "paragraph",
+        "text": "An accessible savings account and a small automatic transfer may help you handle expenses without missing the next instalment. Keep planned expenses separate where you can. Once the loan payment and necessary bills fit, decide what you can consistently set aside for goals further away."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Certain life insurance plans with savings features may suit part of a long-term goal you intend to leave untouched. They belong in a comparison with other savings arrangements, after considering the insurance need and ongoing cost. Avoid committing money you already need for loan payments. [The first-paycheck guide explains the distinction](/blog/first-jamaican-payslip-explained)."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Use the SLB for account decisions and formal repayment arrangements. If you want help fitting the payment alongside your other goals, [let’s work through your budget](/book). Bring the amount due and your take-home income; we can begin with those figures."
+      }
+    ],
+    "sources": [
+      "1. Students’ Loan Bureau, Frequently Asked Questions. Repayment timing, Graduation Date Extension and product distinctions. Checked 8 December 2026. Source: slbja.com/frequently-asked-questions/.",
+      "2. Students’ Loan Bureau, Your Repayment Begins Here. 2026 repayment notice, payment methods, credit reporting and Principal Payment Request. Checked 8 December 2026. Source: slbja.com/loan-repayment-options/.",
+      "3. Students’ Loan Bureau, loan product information: loans.slbja.com. Product differences, moratorium interest and removal of the guarantor requirement for new applications from April 2024. Checked 8 December 2026.",
+      "Scott Pape, The Barefoot Investor, supplied reading: organising debts and payments. Morgan Housel, The Psychology of Money, supplied reading: allowing room for unexpected expenses. Australian student-loan and tax rules are not applied to Jamaica.",
+      "All budget amounts are illustrative. Account decisions, extensions and repayment changes must be confirmed by the SLB."
+    ]
+  },
+  {
+    "slug": "car-vs-public-transport-cost-jamaica",
+    "topic": "salary",
+    "title": "You can make the car payment. Can you keep the car?",
+    "seoTitle": "Car vs Public Transport in Jamaica: Monthly Cost Guide",
+    "description": "Compare a car payment with the full monthly cost of driving, route taxis and buses. Use a worked example and replace it with your own fares.",
+    "image": "/images/blog/commuting-cost.webp",
+    "alt": "A young Black man seated in a car looking towards the camera",
+    "takeaway": "Compare the full monthly cost of each commute. Include annual renewals and repairs, then check what remains for bills and savings before signing a loan.",
+    "sharePrompt": "Thinking about a first car? Compare this with the journeys you actually make, then send it to someone making the same decision.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "After another long journey home, the car payment starts to look reasonable. You would leave when you want, avoid some transfers and stop asking for a lift. Those benefits matter. Put a price on the whole arrangement before you decide how much borrowing your salary can support."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A car may help with late shifts, children or a route that public transport serves poorly. For someone else, the same purchase would consume the money they need to move out or build savings. Your working hours and actual journeys belong in this decision."
+      },
+      {
+        "kind": "heading",
+        "text": "Record the commute you have now"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For two working weeks, write down each fare, transfer and extra journey. Include the taxi after a late finish and the trip from the bus stop to home. Record waiting time too. If a route costs less but leaves you unable to get home after work, it is not a complete alternative."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Transport Authority publishes fare tables by service and route. Its site carries June and July 2026 notices, so use the current table for your route rather than an older fare you find online. Private coach services have their own bookings and prices. An intercity coach journey and a local bus commute are different comparisons. (Source 1.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Compare the same month on each side"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Here is an invented example for 22 working days. J$600 is the combined outward-and-return fare per workday, not a fare for a named Jamaican route. Every car amount below is also a placeholder, not a dealer, lender, insurer or petrol-station quote. Replace the figures with your own written quotations and travel record."
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Public-transport spending",
+            "Illustrative J$ per month"
+          ],
+          [
+            "Workday fares: 600 × 22",
+            "13,200"
+          ],
+          [
+            "Additional or late journeys",
+            "6,000"
+          ],
+          [
+            "Weekend travel",
+            "4,000"
+          ],
+          [
+            "Total public-transport budget",
+            "23,200"
+          ]
+        ]
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Car cash-flow budget",
+            "Illustrative J$ per month"
+          ],
+          [
+            "Loan instalment",
+            "36,000"
+          ],
+          [
+            "Fuel for all planned journeys",
+            "18,000"
+          ],
+          [
+            "Parking",
+            "4,000"
+          ],
+          [
+            "Tolls",
+            "6,000"
+          ],
+          [
+            "Savings for servicing, tyres and repairs",
+            "7,500"
+          ],
+          [
+            "Reserve for annual insurance and vehicle renewals",
+            "10,000"
+          ],
+          [
+            "Total car cash-flow budget",
+            "81,500"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "In this example, driving with the loan needs J$58,300 more each month. Owning the car outright removes the J$36,000 instalment, but the other amounts still total J$45,500. A paid-off car has running costs too."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The monthly comparison excludes the deposit and purchase-day costs. List those separately: inspection, transfer or registration costs, lender fees and any immediate work the vehicle needs. Some annual payments may be due upfront before you have built the reserve. You need a way to pay them on their due dates."
+      },
+      {
+        "kind": "heading",
+        "text": "Monthly reserves make annual bills visible"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A J$10,000 monthly reserve builds J$120,000 over twelve months before interest or fees. That arithmetic does not say what your insurance and renewals will cost. Start with the actual amounts due, subtract what you have saved and divide the gap by the months remaining. If a bill is due in three months, dividing it by twelve will leave you short."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Vehicle insurance, fitness and licensing are part of the ownership calculation. Jamaica’s road-traffic rules require the relevant valid documents. Check the renewal dates and current charges for the vehicle you are considering. Keep repairs separate from routine servicing; an inspection can identify work already needed, but it cannot rule out every future fault. (Source 2.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Ask more than what the monthly payment will be"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ask the lender for the deposit, fees, interest basis, term and total repayment in writing. Find out whether the rate can change and what happens if you pay early. Compare offers for the same amount borrowed and the same term. A smaller instalment stretched over more months may cost more in total."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scott Pape’s The Barefoot Investor takes a cautious view of borrowing for cars that can lose value. The useful question here is how much future income you want committed to the purchase. His Australian rules of thumb are not Jamaican lending requirements or a substitute for your budget."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The car may also fall in value. That is an ownership cost, although it is not a separate cash payment each month. The table measures money leaving your budget and does not add depreciation to the full loan instalment. An economic-cost comparison would separate loan principal, interest and depreciation to avoid counting the purchase twice."
+      },
+      {
+        "kind": "heading",
+        "text": "Try the payment before taking on the loan"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If your current transport budget is J$23,200, test whether you can set aside the extra J$58,300 for a few months while continuing that commute. This does not prove a lender will approve you. It shows what that change feels like alongside the bills you already pay."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the transfer repeatedly has to come back to pay necessary expenses, review the purchase price or timing. A cheaper car, a different work arrangement or delaying the purchase may give you more room. Also compare any reliable carpool or mixed option available to you. Savings achieved by missing work or travelling unsafely would not solve the problem."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Morgan Housel’s The Psychology of Money argues for leaving room for error. Before committing, ask what happens if a repair arrives in the same month as a higher household bill. Check the cost of alternative transport while the car is unavailable. A budget that works only when the vehicle never needs attention is incomplete."
+      },
+      {
+        "kind": "heading",
+        "text": "Decide where any money saved will go"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If a less expensive commute suits your life, an automatic transfer can preserve some of the difference. Build accessible emergency savings and put money towards the goal you chose, whether that is education, a deposit or a trip. You can keep those pots separate from everyday spending."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For money intended to remain untouched for years, you can compare longer-term savings arrangements, including suitable life insurance with savings features where you also need the insurance. Keep the ongoing payments affordable and emergency funds accessible elsewhere. [The salary-budget example explores those choices](/blog/budget-150000-salary-jamaica)."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You may still decide the car is worth the cost. Make that decision with the full figure and what it leaves for the rest of your life. If you want to check the purchase against your financial goals, [let’s go through the numbers](/book)."
+      }
+    ],
+    "sources": [
+      "1. Transport Authority, Fare Tables and 2026 fare notices, ta.org.jm/fare-table. Checked 8 December 2026. No actual route or coach fare is quoted in the example.",
+      "2. Jamaica Road Traffic Act 2018, section 7, and Road Traffic Regulations 2022, regulation 10: insurance, fitness and licensing requirements. Checked 8 December 2026. Annual amounts shown are budget placeholders, not statutory fees or insurance quotations.",
+      "Scott Pape, The Barefoot Investor, supplied reading: considering debt on vehicles and organising regular savings. Morgan Housel, The Psychology of Money, supplied reading: retaining room for unexpected costs.",
+      "All transport, running-cost and financing amounts in the tables are invented illustrations. Obtain current route fares, vehicle-specific quotations and loan terms before deciding."
+    ]
+  },
+  {
     "slug": "first-jamaican-payslip-explained",
     "topic": "salary",
     "title": "Your first salary landed. Why is it less than the offer?",
