@@ -12,11 +12,11 @@ import { ageRanges, coverageGoals } from "@/lib/insurance-enquiry";
 const featured = [
   { label: "Financial guidance", photo: "family-garden", kind: "guidance" },
   { label: "Insurance finder", photo: "pexels-8236397" },
-  { label: "Critical illness insurance", photo: "clinic-conversation", copySide: "right", href: "/protect/critical-illness", action: "Explore critical illness insurance", description: "A cash benefit after a qualifying serious illness can help with treatment, everyday bills and time away from work." },
-  { label: "Life insurance", photo: "family-dinner", href: "/protect/life-insurance", action: "Explore life insurance", description: "Help the people you leave behind pay household bills, school fees and debts when you die." },
-  { label: "Health Insurance", photo: "health-checkup", href: "/protect/health", action: "Explore health insurance", description: "Help pay for eligible doctor visits, prescriptions, tests and hospital care, depending on the plan." },
-  { label: "Plan for retirement", photo: "retirement-bench", href: "/grow", action: "Explore retirement planning", description: "Build savings for retirement and explore ways to turn those savings into a regular income." },
-  { label: "Group insurance", photo: "team-at-work", href: "/business", action: "Explore group insurance", description: "Help your employees plan for medical expenses, provide for their families and save for retirement." },
+  { label: "Critical illness insurance", heading: "The health what-ifs.", photo: "clinic-conversation", copySide: "right", href: "/protect/critical-illness", action: "Let’s talk about the what-ifs", description: "It’s easy to put off the “what-ifs” of health. It’s about time you thought about yours. Let’s work out what a serious illness could mean for your bills and time away from work." },
+  { label: "Life insurance", heading: "Life goes on. So do the bills.", photo: "family-dinner", href: "/protect/life-insurance", action: "Think through my responsibilities", description: "You’ve heard it before. But what happens to your responsibilities when you’re gone? Let’s work out what you’d want in place for the people who count on you." },
+  { label: "Health Insurance", heading: "When the doctor hands you the bill.", photo: "health-checkup", href: "/protect/health", action: "Understand what I’d pay", description: "A health card isn’t the whole answer. What does it pay, what do you pay, and who in your family is included? Let’s make that clear." },
+  { label: "Plan for retirement", heading: "Life after the payslip.", photo: "retirement-bench", href: "/grow", action: "Work out my retirement options", description: "Work won’t always be the plan. The bills still need one. Let’s look at the life you want after work and what it would take to fund it." },
+  { label: "Group insurance", heading: "Your people show up for you.", photo: "team-at-work", href: "/business", action: "Let’s talk about my team", description: "What are you putting in place for them? Let’s talk about health and life benefits that make sense for your team and your business." },
 ];
 
 export default function Hero({ headline, description }: { headline: string; description: string }) {
@@ -85,7 +85,7 @@ export default function Hero({ headline, description }: { headline: string; desc
             </>
           ) : (
             <>
-              <h2>{slide.label}</h2>
+              <h2>{slide.heading ?? slide.label}</h2>
               <p className="hero-description">{slide.description ?? description}</p>
               <Link href={slide.href ?? "/protect"} className="hero-slide-link">{slide.action} <span aria-hidden>→</span></Link>
             </>

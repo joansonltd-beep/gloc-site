@@ -11,6 +11,7 @@ export default function ClusterCards({
 }: {
   clusters: ClusterData[];
 }) {
+  const framing:Record<string,{title:string;body:string}>={protect:{title:"The people who count on you",body:"Think through the responsibilities you carry and what you would want in place for your family."},grow:{title:"Life after the payslip",body:"Work through the life you want after work and the arrangements that could help fund it."},business:{title:"The people behind your business",body:"Discuss health and life benefits that make sense for your team and what the business can maintain."}};
   return (
     <section
       id="explore"
@@ -19,7 +20,7 @@ export default function ClusterCards({
     >
       <div className="section-heading">
         <div>
-          <h2 id="explore-title">Explore your insurance options</h2>
+          <h2 id="explore-title">What would you like to put in place?</h2>
         </div>
       </div>
       <div className="planning-grid">
@@ -31,9 +32,9 @@ export default function ClusterCards({
                 className="aspect-[4/3] h-auto w-full"
               />
             </div>
-            <h3>{c.title}</h3>
-            <p>{c.intent}</p>
-            <span className="planning-card-link">Explore this insurance <span aria-hidden>→</span></span>
+            <h3>{framing[c.key]?.title ?? c.title}</h3>
+            <p>{framing[c.key]?.body ?? c.intent}</p>
+            <span className="planning-card-link">Let’s work through the options <span aria-hidden>→</span></span>
           </Link>
         ))}
       </div>

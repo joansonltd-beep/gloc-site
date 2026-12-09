@@ -2,8 +2,8 @@
   {
     "slug": "split-bills-as-a-couple-jamaica",
     "topic": "couples",
-    "title": "How to Split Bills as a Couple in Jamaica",
-    "description": "Work out shared bills, savings and debt as a couple in Jamaica, with a practical example and questions to discuss before combining your money.",
+    "title": "Two incomes. So why are you still short?",
+    "description": "You both pay bills, but one of you still feels stretched. Work through a Jamaican couple’s example and decide how to split the load.",
     "image": "/images/stock/pexels-8236397.webp",
     "alt": "A couple outdoors with their young child",
     "blocks": [
@@ -198,13 +198,16 @@
       "Smart Couples Finish Rich, David Bach.",
       "I Will Teach You to Be Rich, Ramit Sethi.",
       "The Psychology of Money, Morgan Housel."
-    ]
+    ],
+    "seoTitle": "How to Split Bills as a Couple in Jamaica",
+    "takeaway": "A fair split starts with what each of you earns and what the household needs to pay. Agree on that before deciding whether to combine accounts.",
+    "sharePrompt": "Know someone you share bills with? Send this to them before your next money conversation."
   },
   {
     "topic": "parents",
     "slug": "budget-for-a-baby-jamaica",
-    "title": "A baby budget that includes changes in your income",
-    "description": "Look beyond the shopping list. Work through income, childcare and the benefits already attached to your job.",
+    "title": "The baby budget is more than the shopping list.",
+    "description": "You can price a cot and still miss the biggest change in the budget: what happens to your household income.",
     "image": "/images/stock/health-checkup.webp",
     "alt": "A Black healthcare professional talking with a patient",
     "blocks": [
@@ -252,13 +255,16 @@
     "sources": [
       "The Psychology of Money, Morgan Housel.",
       "Life Insurance Made Simple, Anita Muecke. General benefit and policy questions adapted to Jamaica."
-    ]
+    ],
+    "seoTitle": "A baby budget that includes changes in your income",
+    "takeaway": "Put expected income, childcare and the benefits attached to your job on one page. The shopping list is only part of what will change.",
+    "sharePrompt": "Planning for a baby together? This is a useful conversation to have before the shopping starts."
   },
   {
     "topic": "salary",
     "slug": "make-your-salary-work-jamaica",
-    "title": "Your salary increased. Why is there still nothing left?",
-    "description": "Use the money that reaches your account to understand what is happening between paydays.",
+    "title": "Your pay went up. Where did the extra money go?",
+    "description": "A higher salary can disappear into a more expensive routine. Here’s how to see what changed between paydays.",
     "image": "/images/stock/team-at-work.webp",
     "alt": "Colleagues working together",
     "blocks": [
@@ -306,13 +312,16 @@
     "sources": [
       "Financial Intelligence, Karen Berman and Joe Knight with John Case. Cash-flow principles adapted to household decisions.",
       "I Will Teach You to Be Rich, Ramit Sethi."
-    ]
+    ],
+    "seoTitle": "Your salary increased. Why is there still nothing left?",
+    "takeaway": "Compare what reaches your account with the commitments you now have. Then decide what you want the increase to do.",
+    "sharePrompt": "Know someone who asked where their salary went? This may help them work it out."
   },
   {
     "topic": "protection",
     "slug": "understand-work-insurance-jamaica",
-    "title": "What your work insurance may leave you paying yourself",
-    "description": "A benefit at work can be useful. Understand its limits before deciding what else you need.",
+    "title": "You have a work health card. What do you still pay?",
+    "description": "Having a card and knowing what it pays are different things. These are the questions to ask before a bill arrives.",
     "image": "/images/stock/retirement-bench.webp",
     "alt": "An older Black couple sitting together outdoors",
     "blocks": [
@@ -360,6 +369,9 @@
     "sources": [
       "Shedding Light on Life Insurance, Sun Life. General principles only.",
       "Insurance Handbook, Insurance Information Institute. General definitions only."
-    ]
+    ],
+    "seoTitle": "What your work insurance may leave you paying yourself",
+    "takeaway": "Check the current benefits, who is included and what you must pay yourself. Ask what changes if you leave the job.",
+    "sharePrompt": "Share this with someone who wants to understand their work benefits."
   }
 ]
