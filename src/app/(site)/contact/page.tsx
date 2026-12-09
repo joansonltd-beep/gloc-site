@@ -23,7 +23,7 @@ export default async function ContactPage() {
       value: "Send a message",
       href: buildWhatsAppLink(
         settings.whatsappNumber,
-        "Hi Joanson, I'd like to discuss my planning questions.",
+        "Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.",
       ),
       icon: Chat,
       external: true,

@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 
-const services = ["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life"];
+const services = ["Critical Illness", "Health", "Pensions", "Financial Planning", "Group Cover", "Life", "Savings", "Vacations", "Education", "Family Goals", "Home Ownership", "Retirement"];
 
 export default function BrandTagline({ cycle = false, intro = false }: { cycle?: boolean; intro?: boolean }) {
   const [active, setActive] = useState(5);

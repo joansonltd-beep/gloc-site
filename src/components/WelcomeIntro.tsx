@@ -13,7 +13,7 @@ const slides = [
   { word: "Health", photo: "health-doctor", alt: "A Black healthcare professional in a white coat consulting with a Black patient" },
   { word: "Critical Illness", photo: "critical-illness-care", alt: "A healthcare professional caring for a patient in a hospital bed" },
   { word: "Pension and Retirement Plans", photo: "pensions-couple", alt: "An older Black couple smiling together outdoors" },
-  { word: "Group Coverage", photo: "group", alt: "Three colleagues wearing matching red and grey work uniforms" },
+  { word: "Group Coverage", photo: "group", alt: "A Black security guard in uniform smiling at the camera" },
 ];
 const words = [...slides.map(slide => slide.word), "Joanson"];
 
@@ -90,7 +90,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
       <div key={run} className="intro-frames" aria-hidden="true">
         {!brandOnly && slides.map((slide, index) => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
-            <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + slide.photo + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
+            <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + (slide.photo === "group" ? "group-guard-facing-camera" : slide.photo) + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
             <span className={`intro-slide-label ${taglineClassName}`}><span className={`intro-product intro-product-${slide.photo}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span></span>
           </div>
         ))}
@@ -98,26 +98,17 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
           <div className="intro-brand-lockup">
           <div className="intro-jamaica">
             <svg viewBox={jamaicaOutline.viewBox} fill="none" aria-hidden="true">
-              <defs><clipPath id="intro-jamaica-clip"><path d={jamaicaOutline.d} /></clipPath></defs>
-              <g className="intro-flag" clipPath="url(#intro-jamaica-clip)">
-                <rect width="1850" height="760" fill="#009b3a" />
-                <path d="M0 0 L925 380 L0 760 Z M1850 0 L925 380 L1850 760 Z" fill="#000" />
-                <path d="M0 0 L1850 760 M0 760 L1850 0" stroke="#fed100" strokeWidth="85" />
-              </g>
               <path className="intro-coastline intro-coastline-north" pathLength="1" d={jamaicaOutline.north} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
               <path className="intro-coastline intro-coastline-south" pathLength="1" d={jamaicaOutline.south} stroke="currentColor" strokeWidth="3" strokeLinejoin="round" />
-              {jamaicaOutline.parishes.map((d, i) => <path key={i} className="intro-parish" d={d} pathLength="1" style={{ animationDelay: `${brandStart + 400 + i * 15}ms` }} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />)}
             </svg>
             <div className="intro-name-lockup">
-
-              <span className={brandClassName}>Joa<span className="intro-first-n">n
-                <span className="intro-map-logo">
-              <svg className="intro-logo" viewBox={logoOutline.viewBox} aria-hidden="true">
-                <image className="intro-logo-colour" href="/brand/joanson-pillars-green-yellow-black.png" width="160" height="160" />
-                {logoOutline.paths.map((d, i) => <path key={i} d={d} fill="none" stroke="white" strokeWidth="1.5" strokeLinejoin="round" pathLength="1" />)}
-              </svg>
-                </span>
-              </span>son</span>
+              <span className="intro-map-logo">
+                <svg className="intro-logo" viewBox={logoOutline.viewBox} aria-hidden="true">
+                  <image className="intro-logo-colour" href="/brand/joanson-pillars-green-yellow-black.png" width="160" height="160" />
+                  {logoOutline.paths.map((d, i) => <path key={i} d={d} fill="none" stroke="white" strokeWidth="1.5" strokeLinejoin="round" pathLength="1" />)}
+                </svg>
+              </span>
+              <span className={brandClassName}>Joanson</span>
             </div>
           </div>
           <div className="intro-brand-signoff"><p className={`intro-loop-caption ${taglineClassName}`}><BrandTagline cycle intro /></p></div>

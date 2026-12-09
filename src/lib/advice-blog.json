@@ -1,5 +1,379 @@
 [
   {
+    "slug": "first-jamaican-payslip-explained",
+    "topic": "salary",
+    "title": "Your first salary landed. Why is it less than the offer?",
+    "seoTitle": "Your First Jamaican Payslip: PAYE, NIS, NHT Explained",
+    "description": "Understand deductions from your first Jamaican salary, check a worked payslip and decide what to do before the next payday.",
+    "image": "/images/blog/first-paycheck.webp",
+    "alt": "A Black professional reviewing documents beside a laptop",
+    "takeaway": "Build your budget around the amount that reaches your account. Check each deduction, then transfer your planned savings before everyday spending starts.",
+    "sharePrompt": "Starting a first job, or know someone who is? Send them this before their first payday.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The offer says J$200,000 a month. You have already thought about helping at home, replacing your phone and finally having money that belongs to you. Then payday comes, and the deposit is smaller. Before you decide payroll made a mistake, open the payslip."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Your offer usually states gross pay: the amount before deductions. Net pay is what remains after them. That is the figure your rent, transport and savings have to share. A first salary can also cover only part of a month if you started after the payroll period began."
+      },
+      {
+        "kind": "heading",
+        "text": "Start with the dates and the gross amount"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check your name, the period being paid and whether the amount matches the days you worked. Separate basic salary from overtime, allowances or a bonus. Ask whether the offer included benefits that are treated differently for payroll purposes. If a line is unfamiliar, ask payroll to explain it before treating the figure as an error."
+      },
+      {
+        "kind": "heading",
+        "text": "The deductions in plain English"
+      },
+      {
+        "kind": "paragraph",
+        "text": "NIS is the National Insurance Scheme, Jamaica’s state social security programme. NHT is the National Housing Trust contribution. Education Tax is another statutory deduction. PAYE means Pay As You Earn: income tax collected through payroll. These deductions serve different purposes. Paying no PAYE does not mean your gross salary will reach your account unchanged. (Sources 1–3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "For employees, the rates checked on 8 December 2026 are NIS at 3%, subject to the J$5 million annual earnings ceiling; NHT at 2%; and Education Tax at 2.25% after NIS and any qualifying approved pension contribution. These are employee deductions. Your employer also has contributions of its own. (Sources 1 and 3.)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "From 1 April 2026, the monthly income-tax threshold is J$158,530. The effective threshold for the whole 2026 calendar year is J$1,876,614 because the change happened in April. Above the applicable threshold, PAYE is generally 25%, with a 30% band above J$6 million annual chargeable income. (Source 2.)"
+      },
+      {
+        "kind": "heading",
+        "text": "What could happen to a J$200,000 monthly salary?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "This is a simplified monthly example using the threshold in force from April 2026. It assumes a Jamaican tax-resident employee below pension age, no approved pension contribution, no taxable benefits and no other deductions or income. A cumulative payroll calculation or an adjustment for earlier pay can give a different result."
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Payslip line",
+            "Illustrative calculation",
+            "J$"
+          ],
+          [
+            "Gross monthly salary",
+            "Before deductions",
+            "200,000.00"
+          ],
+          [
+            "NIS",
+            "3% × 200,000",
+            "6,000.00"
+          ],
+          [
+            "NHT",
+            "2% × 200,000",
+            "4,000.00"
+          ],
+          [
+            "Education Tax",
+            "2.25% × (200,000 − 6,000)",
+            "4,365.00"
+          ],
+          [
+            "PAYE",
+            "25% × (200,000 − 6,000 − 158,530)",
+            "8,867.50"
+          ],
+          [
+            "Total deductions",
+            "NIS + NHT + Education Tax + PAYE",
+            "23,232.50"
+          ],
+          [
+            "Illustrative take-home pay",
+            "200,000 − 23,232.50",
+            "176,767.50"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Those calculations use Sources 1–3. Your bank deposit may be lower again if payroll also deducts a pension contribution, health insurance, a staff loan or another authorised payment. Ask for the basis of each amount. Do not add the employer’s contributions to your own deductions."
+      },
+      {
+        "kind": "heading",
+        "text": "Decide what happens when the money arrives"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before the next payday, write down what must be paid before the payday after it. Include transport to work, food, your share of household bills and debt payments. A new work wardrobe or a phone bought on instalments belongs in that same calculation. The monthly payment is still a claim on money you have not earned yet."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scott Pape’s The Barefoot Investor makes a useful case for separating everyday spending from savings and arranging transfers in advance. You can use that approach with accounts available in Jamaica. Check minimum balances, account fees and transfer costs rather than copying the Australian products mentioned in the book."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Start with an amount you can repeat. An automatic transfer the day after payday can put emergency savings in a separate account before casual spending starts. Keep that money accessible when something genuinely goes wrong. Put planned expenses, such as annual fees or a trip, in another pot so they do not keep emptying the emergency account."
+      },
+      {
+        "kind": "heading",
+        "text": "Where can insurance fit into saving without touching it?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You may also want money set aside for a goal years away, with a regular commitment that helps you leave it alone. Certain life insurance plans combine insurance with a savings or cash-value feature. If you need the insurance and can sustain the payments, that structure may fit part of a longer-term plan."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The savings element depends on the policy. Term life insurance generally provides insurance for a stated period and does not build a savings balance. Health insurance helps with eligible medical costs; it is not a savings account. Ask what each proposed plan is actually designed to do."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For a plan that builds value, ask for a written illustration showing your payments, charges, insurance benefit and the value expected over time. Separate any guaranteed amounts from projections. Some of your payment may pay for insurance, taxes and administration. Committing to regular payments does not guarantee growth or that the eventual value will meet your goal."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The intention here is to leave the long-term money alone. Choose an affordable commitment alongside accessible emergency savings, and understand the consequences of stopping early. The amount available on early cancellation can be less than you paid. A separate automatic savings transfer is also worth comparing. Insurance acceptance and the policy terms apply. (Sources 4 and 5.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Your first month gives you information"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Morgan Housel’s The Psychology of Money argues for leaving room for things to go differently from the plan. Give yourself some unallocated cash while you learn what the job actually costs you. A budget that uses every dollar before the month begins has little space for an unexpected journey or a higher bill."
+      },
+      {
+        "kind": "paragraph",
+        "text": "After the first full month, compare your plan with what happened. Was transport higher? Did you buy lunch more often? Did a relative need help? Adjust the next month using those answers. You do not need to pretend the first attempt was perfect."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the deductions still do not add up, take the payslip to payroll. If the question is how to divide what remains, [let’s talk through your goals](/book). You can also [work through the J$150,000 salary example](/blog/budget-150000-salary-jamaica)."
+      }
+    ],
+    "sources": [
+      "1. PwC Worldwide Tax Summaries, Jamaica: Individual – Other taxes. Employee contribution rates and calculation bases. Reviewed 8 December 2026. Source: taxsummaries.pwc.com/jamaica/individual/other-taxes.",
+      "2. Jamaica Information Service / Tax Administration Jamaica, Increase in Income Tax Threshold Now in Effect; cross-checked against PwC, Jamaica: Individual – Taxes on personal income. April 2026 monthly threshold and effective calendar-year threshold. Reviewed 8 December 2026.",
+      "3. Ministry of Labour and Social Security, National Insurance Scheme; National Housing Trust, More than a Tax, it’s a Benefit. Reviewed 8 December 2026.",
+      "4. Sun Life, Shedding Light on Life Insurance: A Practical Guide, supplied reading. General explanation of permanent insurance and cash value; overseas tax treatment is not applied to Jamaica.",
+      "5. Sagicor Life Jamaica, Premium Saver product information and brochure. Local example checked for savings features and policy charges, not a recommendation or quote. Reviewed 8 December 2026.",
+      "Scott Pape, The Barefoot Investor, supplied reading: separating spending and savings and using automatic transfers. Morgan Housel, The Psychology of Money, supplied reading: allowing room for error."
+    ]
+  },
+  {
+    "slug": "budget-150000-salary-jamaica",
+    "topic": "salary",
+    "title": "J$150,000 a month. What can you actually put aside?",
+    "seoTitle": "A J$150,000 Salary Budget in Jamaica: Worked Example",
+    "description": "Work through a J$150,000 gross salary budget, from deductions to shared rent, commuting and savings you intend to leave alone.",
+    "image": "/images/blog/salary-budget.webp",
+    "alt": "A Black woman using a calculator and notebook to work through a budget",
+    "takeaway": "J$150,000 gross is about J$139,226.25 after the statutory deductions in this example. Housing and commuting choices change what is left to save.",
+    "sharePrompt": "Would this budget work with your rent and commute? Send it to someone you compare payday notes with.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "You earn J$150,000 a month. Someone tells you to save 20%. Someone else says you should already have a car. At home, there may be bills waiting for your contribution. Before following any of that advice, check how much reaches your account."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Let’s start there, then put a month on paper. This is an invented example of an employed graduate living in shared accommodation in Portmore and travelling to work in Kingston. The person, expenses and loan payment are illustrative. They are not a survey of Jamaican salaries, current rental listings, transport fares or an SLB repayment quote."
+      },
+      {
+        "kind": "heading",
+        "text": "First, is J$150,000 gross or take-home pay?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Here it is gross salary. The calculation assumes a Jamaican tax-resident employee below pension age, with no approved pension contribution, taxable benefits or other payroll deductions. Using the rates checked on 8 December 2026, it looks like this:"
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "Payslip line",
+            "J$ per month"
+          ],
+          [
+            "Gross salary",
+            "150,000.00"
+          ],
+          [
+            "NIS: 3% of gross",
+            "4,500.00"
+          ],
+          [
+            "NHT: 2% of gross",
+            "3,000.00"
+          ],
+          [
+            "Education Tax: 2.25% after NIS",
+            "3,273.75"
+          ],
+          [
+            "PAYE in this example",
+            "0.00"
+          ],
+          [
+            "Illustrative take-home pay",
+            "139,226.25"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The income remaining after NIS is below the applicable income-tax threshold in this example, so PAYE is zero. Other deductions can still reduce the deposit. If J$150,000 is already your take-home pay, do not deduct these amounts again. [The payslip guide explains the calculation](/blog/first-jamaican-payslip-explained). (Source 1.)"
+      },
+      {
+        "kind": "heading",
+        "text": "A month with shared housing and no car payment"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The rent below is one person’s share, not the cost of an entire apartment. Utilities are shared too. The example has no car loan, no dependant child and no separate health-insurance premium. Add those costs if they belong in your life. A lower rent does not make someone else’s budget possible for you."
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "What the money is for",
+            "Illustrative J$ per month"
+          ],
+          [
+            "Share of rent",
+            "42,000.00"
+          ],
+          [
+            "Share of electricity and water",
+            "6,000.00"
+          ],
+          [
+            "Phone and data",
+            "3,500.00"
+          ],
+          [
+            "Groceries and household supplies",
+            "20,000.00"
+          ],
+          [
+            "Travel to work and other journeys",
+            "14,000.00"
+          ],
+          [
+            "Lunches bought during the working week",
+            "7,000.00"
+          ],
+          [
+            "Student-loan payment: placeholder",
+            "10,000.00"
+          ],
+          [
+            "Help with family expenses",
+            "8,000.00"
+          ],
+          [
+            "Personal care and clothing",
+            "6,000.00"
+          ],
+          [
+            "Social spending",
+            "5,000.00"
+          ],
+          [
+            "Accessible emergency savings",
+            "8,000.00"
+          ],
+          [
+            "Long-term goal pot, before choosing a savings method",
+            "4,000.00"
+          ],
+          [
+            "Unallocated buffer",
+            "5,726.25"
+          ],
+          [
+            "Total take-home pay allocated",
+            "139,226.25"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "There is J$12,000 going towards savings here: J$8,000 for emergencies and J$4,000 towards a longer-term goal. That is about 8.6% of take-home pay. It is a starting allocation for this example, not a target everyone on this salary should meet. The J$4,000 is not an insurance premium or product quotation."
+      },
+      {
+        "kind": "heading",
+        "text": "What if your rent or commute costs more?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If living alone adds J$25,000 to this person’s housing costs, the budget runs short by J$19,273.75. Cancelling the J$5,000 social allocation would still leave a gap. The housing decision would need another look, or the person would need more reliable income. That is different from assuming the whole problem is a few unnecessary lunches."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Travel matters too. If the monthly transport cost is J$25,000 instead of J$14,000, this budget is short by J$5,273.75. Record what you actually spend travelling for two working weeks, including the extra taxi when work runs late. Use that record to estimate the month. Count the journeys, not just the fare you remember best."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Use your actual student-loan statement and repayment arrangement for that line. If the example understates your required payment, replace it before deciding what you can save. The same goes for support at home: agree an amount you can maintain and talk about what happens when an extra request comes."
+      },
+      {
+        "kind": "heading",
+        "text": "Separate emergency savings from planned expenses"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scott Pape’s The Barefoot Investor uses separate accounts and regular transfers to keep spending from consuming money intended for other purposes. For this budget, the emergency allocation could go to a separate savings account after payday. Compare the fees and how quickly you can get the money when needed. A transfer is useful only if it leaves enough in the paying account to meet your bills."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A course fee, annual renewal or holiday is a planned expense. Give it its own amount and date rather than calling it an emergency. If the trip is too expensive for the amount available, change the date or the trip. A savings target should give you a decision you can act on."
+      },
+      {
+        "kind": "heading",
+        "text": "Some money can be intended to stay untouched"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The long-term goal pot has a different purpose from next month’s bills. You might keep it in a separate savings account with an automatic transfer, or consider another suitable savings arrangement once the goal and timing are clear. Ask about minimum balances, fees, access and any risk to the money before choosing."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Certain life insurance plans also build a savings or cash value. For someone who needs the insurance and can afford a continuing commitment, a plan like that may help set money aside regularly with the intention of leaving it untouched for years. It is one option to discuss, alongside saving separately."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Start with what the goal will cost and when you need the money. Then ask whether the plan’s term, payment commitment and illustrated values fit. Your premium is a payment for the policy; it is not automatically an equal deposit into savings. Insurance costs and other charges matter, and projected growth may not happen as shown. Ordinary term life and health insurance do not provide that kind of savings pot."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The plan should be affordable without needing to draw on it for routine expenses. Keep emergency money accessible elsewhere. Ask what happens if your income falls and payments stop: ending a policy early may leave you with less than you paid. Applications must be accepted and policy conditions apply. (Source 2.)"
+      },
+      {
+        "kind": "heading",
+        "text": "Leave something for the month you did not predict"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Morgan Housel’s The Psychology of Money makes the case for keeping room for error. The J$5,726.25 buffer is doing that job here. A higher electricity bill or an extra journey can use it quickly. You do not need to commit the last available dollar to prove that you are serious about saving."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you finish a month with some of it left, decide where it goes then. If you repeatedly use all of it, check which line is too low. When a loan ends or your salary rises, decide what happens to the freed-up money before adding a new recurring payment."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Your version of this budget will look different. Put your take-home pay beside your actual bills and the goal you want to fund. If those figures will not fit together yet, [start a conversation](/book). We can work through the choices before you commit to a product."
+      }
+    ],
+    "sources": [
+      "1. Payroll assumptions cross-checked 8 December 2026 against PwC Worldwide Tax Summaries, Jamaica: Individual – Other taxes and Taxes on personal income; Jamaica Information Service / Tax Administration Jamaica, Increase in Income Tax Threshold Now in Effect. The expense table is an invented budget, not sourced market prices.",
+      "2. Sun Life, Shedding Light on Life Insurance: A Practical Guide, supplied reading; Sagicor Life Jamaica, Premium Saver product information and brochure, reviewed 8 December 2026. Used to distinguish insurance with savings features from other insurance and to check the role of policy charges. No premium or return is quoted.",
+      "Scott Pape, The Barefoot Investor, supplied reading: separating money by purpose and arranging regular transfers. Morgan Housel, The Psychology of Money, supplied reading: keeping room for error. Overseas account recommendations and tax rules from these books are not applied to Jamaica."
+    ]
+  },
+  {
     "slug": "split-bills-as-a-couple-jamaica",
     "topic": "couples",
     "title": "Two incomes. So why are you still short?",

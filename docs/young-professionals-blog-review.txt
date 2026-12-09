@@ -1,0 +1,36 @@
+FIRST TWO YOUNG-PROFESSIONAL BLOG ARTICLES: LOCAL REVIEW
+
+1. Your first salary landed. Why is it less than the offer?
+http://localhost:3264/blog/first-jamaican-payslip-explained
+About 1,000 words. Gross/net pay, deductions, worked J$200,000 example, savings arrangements and longer-term insurance with savings features.
+
+2. J$150,000 a month. What can you actually put aside?
+http://localhost:3264/blog/budget-150000-salary-jamaica
+About 1,090 words. Invented gross-salary budget; shared housing/commute assumptions stated. Expense amounts are illustrations, not current-market quotations. Arithmetic checked independently, including the alternative-rent and transport shortfalls.
+
+Owner correction applied
+Insurance is one savings arrangement discussed. Separate savings accounts, automatic transfers, emergency savings and planned-expense pots are included. Insurance is framed around regular payments for money intended to remain untouched over years. No encouragement to withdraw from insurance. Early-cancellation consequences and charges are explained so the commitment is understood. No premium quotation, promised return, automatic acceptance or claim that all insurance builds savings.
+
+Books used
+Scott Pape, The Barefoot Investor: separate money by purpose; arrange transfers in advance. Australian banking products and tax rules were not copied.
+Morgan Housel, The Psychology of Money: allow room for error in the budget.
+Sun Life, Shedding Light on Life Insurance: A Practical Guide: general cash-value/permanent insurance concepts; overseas tax statements excluded.
+Keenan, Gap Selling: begin with the reader’s present cash position and desired goal before discussing a product.
+Dale Carnegie, How to Win Friends and Influence People, and Brian Tracy, The Psychology of Selling: reader interests, plain explanation of purpose and benefits. No manufactured scarcity, social proof or testimonials.
+
+Local facts checked 8 December 2026
+https://jis.gov.jm/increase-in-income-tax-threshold-now-in-effect/
+https://taxsummaries.pwc.com/jamaica/individual/taxes-on-personal-income
+https://taxsummaries.pwc.com/jamaica/individual/other-taxes
+https://www.mlss.gov.jm/departments/national-insurance-scheme/
+https://www.nht.gov.jm/news-article/more-tax-its-benefit
+https://elife.sagicorjamaica.com/Product/PremiumSaver?selectedPlan=PremiumSaver
+https://www.sagicor.com/-/media/jamaica-pdfs/sagicor-life-premium-saver-brochure.pdf
+These references support the facts; they are not sales links on the website. Product-specific amounts were omitted. 2026 calendar threshold and April monthly threshold are distinguished. Figures should be checked again before publishing in a later tax year.
+
+Human Review: Cliché Check
+Cliché Check: No flags.
+Reviewed complete copy for filler, negative-parallel formulas, forced lists of three, inflated claims, manufactured anecdotes, decorative emphasis and banned words. Common financial terms are explained or attributed in context. No claim of an automated guarantee of perfect detection.
+
+Validation
+Six blog records total; original four retained. Unique slugs, valid images, title/description lengths checked. TypeScript passed. Browser reviewed both routes and salary-topic listing. Tables fit the narrow preview with no document overflow. New licensed real photographs each belong to one article. Share controls and internal conversation links retained. Nothing published live.

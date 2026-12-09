@@ -9,7 +9,7 @@ import { useWhatsAppLink } from "@/components/SiteSettingsProvider";
 // Hidden on >= sm, where the WhatsApp float button is shown instead.
 export default function MobileCtaBar() {
   const whatsappLink = useWhatsAppLink();
-  const message = "Hi, I would like help working through my financial priorities.";
+  const message = "Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.";
 
   return (
     <div className="mobile-cta-bar fixed inset-x-0 bottom-0 z-40 flex items-center gap-2 border-t border-slate-200 bg-white p-3 backdrop-blur sm:hidden">

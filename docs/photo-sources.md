@@ -84,3 +84,16 @@ Real photographs under the Pexels License, resized and encoded as WebP without g
 - `intro/pensions-couple.webp`: AlisaDyson, Pixabay 6962202, published January 25, 2022, Sony ILCE-7M4 photograph. https://pixabay.com/photos/couple-seniors-happy-smile-elderly-6962202/ . Pixabay Content License: https://pixabay.com/service/license-summary/ .
 - `intro/group.webp`: Tima Miroshnichenko, Pexels 6196677, three cleaners in matching work uniforms. https://www.pexels.com/photo/cleaners-walking-while-holding-cleaning-equipment-6196677/ . Pexels License.
 - Both dedicated to the intro, with no generative edits. Previous single-man pension intro asset retained unused for rollback. Map attribution moved to /credits, linked from the footer.
+
+- `intro/group-security-guards.webp`: Olaseni Omoare, Pexels 33797919. Real black-and-white photograph of two Black security guards at an entrance. https://www.pexels.com/photo/black-and-white-security-gate-scene-outdoors-33797919/ . Pexels License. Replaces the cleaners in the intro; not used elsewhere.
+
+- `intro/group-guard-facing-camera.webp`: Jean Marc Bonnel, Pexels 25752074, real photograph of a smiling Black security guard facing the camera. https://www.pexels.com/photo/policeman-sitting-on-blue-chair-25752074/ . Pexels License. Replaces rear-view guards; portrait crop anchored at 12% to retain face.
+
+- LOCAL REVIEW ONLY: `intro/group-security-team-facing.webp`, real FLOE Security LLC team photo, https://www.floesecurity.com/about-us . Camera-facing group in matching uniforms. No reuse license confirmed; obtain permission or replace with cleared equivalent before production. WebP conversion and display crop only.
+
+- `stock/family-walking-dressed.webp`: Charles Wilson, Pexels 4299288. Real Black family walking together; parents and both children fully dressed. https://www.pexels.com/photo/positive-black-family-holding-hands-and-strolling-on-street-4299288/ . Pexels License. New insurance-selector hero only, unique placement.
+
+### Young-professional launch articles
+- `blog/first-paycheck.webp`: RDNE Stock project, Pexels 10376256, Black professional reviewing paperwork, real photo. https://www.pexels.com/photo/man-writing-on-documents-while-sitting-at-his-desk-10376256/ . Pexels License.
+- `blog/salary-budget.webp`: RDNE Stock project, Pexels 7491011, Black woman using a calculator and notebook, real photo. https://www.pexels.com/photo/woman-uses-calculator-7491011/ . Pexels License.
+- New photos dedicated to these articles; no reuse of existing website photographs. The subjects are stock models and are not the invented people discussed in the articles.

@@ -7,7 +7,7 @@ import { useWhatsAppLink } from "@/components/SiteSettingsProvider";
 // Persistent WhatsApp float button on every page (spec.md §8).
 export default function WhatsAppFloat() {
   const whatsappLink = useWhatsAppLink();
-  const message = "Hi, I would like help working through my financial priorities.";
+  const message = "Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.";
 
   return (
     <a

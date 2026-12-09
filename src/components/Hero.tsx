@@ -1,7 +1,5 @@
 "use client";
 
-import { plainInsuranceText } from "@/lib/plain-insurance-text";
-
 import { finderDestination } from "@/lib/insurance-landings";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
@@ -9,14 +7,26 @@ import Image from "next/image";
 import Link from "next/link";
 import { ageRanges, coverageGoals } from "@/lib/insurance-enquiry";
 
+const goalLabels: Record<(typeof coverageGoals)[number], string> = {
+  "Life insurance": "Provide for my family when I’m gone",
+  "Term insurance": "Help my family repay a mortgage or other loan when I’m gone",
+  "Health insurance": "Get help with medical bills (a health card)",
+  "Critical illness cover": "Prepare financially for a serious illness",
+  "Personal accident": "Protect against the financial impact of an accident or injury",
+  "Retirement planning": "Plan for life after work",
+  "Investments": "Save and invest for the future",
+  "Group coverage": "Arrange benefits for my team",
+  "Help choosing coverage": "Work out where to start",
+};
+
 const featured = [
+  { label: "Insurance finder", photo: "family-walking-dressed" },
   { label: "Financial guidance", photo: "family-garden", kind: "guidance" },
-  { label: "Insurance finder", photo: "pexels-8236397" },
-  { label: "Critical illness insurance", heading: "The health what-ifs.", photo: "clinic-conversation", copySide: "right", href: "/protect/critical-illness", action: "Let’s talk about the what-ifs", description: "It’s easy to put off the “what-ifs” of health. It’s about time you thought about yours. Let’s work out what a serious illness could mean for your bills and time away from work." },
+  { label: "Critical illness insurance", heading: "Nobody ever plans to get sick, let alone sick sick.", photo: "clinic-conversation", copySide: "right", href: "/protect/critical-illness", action: "Let’s talk about being prepared", description: "A serious illness can change more than your health. Let’s work out how you would manage your bills and time away from work, and where critical illness insurance could help." },
   { label: "Life insurance", heading: "Life goes on. So do the bills.", photo: "family-dinner", href: "/protect/life-insurance", action: "Think through my responsibilities", description: "You’ve heard it before. But what happens to your responsibilities when you’re gone? Let’s work out what you’d want in place for the people who count on you." },
-  { label: "Health Insurance", heading: "When the doctor hands you the bill.", photo: "health-checkup", href: "/protect/health", action: "Understand what I’d pay", description: "A health card isn’t the whole answer. What does it pay, what do you pay, and who in your family is included? Let’s make that clear." },
+  { label: "Health Insurance", heading: "Doctor fees ✓ Prescriptions ✓ Health card?", photo: "health-checkup", href: "/protect/health", action: "Understand what I’d pay", description: "Let’s look at how health insurance could help with doctor fees and prescriptions, what you would pay yourself, and who in your family can be included." },
   { label: "Plan for retirement", heading: "Life after the payslip.", photo: "retirement-bench", href: "/grow", action: "Work out my retirement options", description: "Work won’t always be the plan. The bills still need one. Let’s look at the life you want after work and what it would take to fund it." },
-  { label: "Group insurance", heading: "Your people show up for you.", photo: "team-at-work", href: "/business", action: "Let’s talk about my team", description: "What are you putting in place for them? Let’s talk about health and life benefits that make sense for your team and your business." },
+  { label: "Group insurance", heading: "Give good people a reason to stay.", photo: "team-at-work", href: "/business", action: "Let’s talk about benefits for my team", description: "Health insurance can make your company a more attractive place to work and give staff another reason to stay. Let’s look at benefits that show you value your team and fit what your business can afford." },
 ];
 
 export default function Hero({ headline, description }: { headline: string; description: string }) {
@@ -45,7 +55,7 @@ export default function Hero({ headline, description }: { headline: string; desc
           <h1 className="sr-only">{headline}</h1>
           {guidance ? (
             <>
-              <p className="hero-guidance-eyebrow">Financial guidance · Jamaica</p>
+
               <h2>Let’s work out what your money needs to do.</h2>
               <p className="hero-description">A practical conversation about the bills you pay and the plans you want to make. We can look at what comes in, what goes out and what deserves attention first.</p>
               <form className="hero-finder hero-guidance-finder" aria-label="Choose your starting point" onSubmit={event=>{event.preventDefault();const data=new FormData(event.currentTarget);const destination=String(data.get("startingPoint")||"");if(destination)router.push(destination);}}>
@@ -74,10 +84,10 @@ export default function Hero({ headline, description }: { headline: string; desc
                     {ageRanges.map(age => <option key={age}>{age}</option>)}
                   </select>
                 </label>
-                <label>Looking for
+                <label>I want to
                   <select name="goal" defaultValue="" required>
-                    <option value="" disabled>Choose a type of insurance</option>
-                    {coverageGoals.map(goal => <option key={goal} value={goal}>{plainInsuranceText(goal)}</option>)}
+                    <option value="" disabled>Choose a Goal</option>
+                    {coverageGoals.map(goal => <option key={goal} value={goal}>{goalLabels[goal]}</option>)}
                   </select>
                 </label>
                 <button type="submit" className="hero-slide-link">Let&apos;s go <span aria-hidden>→</span></button>

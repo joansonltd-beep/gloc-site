@@ -1,3 +1,4 @@
+import WhatsAppAttribution from "@/components/WhatsAppAttribution";
 import BrandTagline from "@/components/BrandTagline";
 import WelcomeIntro from "@/components/WelcomeIntro";
 import PublicPageImage from "@/components/PublicPageImage";
@@ -17,7 +18,7 @@ import { SiteSettingsProvider } from "@/components/SiteSettingsProvider";
 import { getSiteSettings } from "@/lib/siteData";
 import { SITE_URL } from "@/lib/siteUrl";
 
-const introTaglineFont = localFont({ src: [{ path: "./fonts/outfit-latin.woff2", weight: "100 900" }, { path: "./fonts/outfit-latin-ext.woff2", weight: "100 900" }], display: "swap" });
+const introTaglineFont = localFont({ variable: "--font-blog-title", src: [{ path: "./fonts/outfit-latin.woff2", weight: "100 900" }, { path: "./fonts/outfit-latin-ext.woff2", weight: "100 900" }], display: "swap" });
 const introLifeFont = Dancing_Script({ weight: "600", subsets: ["latin"], display: "swap" });
 
 const wordmarkFont = Syne({ weight: "700", subsets: ["latin"], display: "swap" });
@@ -86,7 +87,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <div className={`site-shell ${siteFont.variable} ${headingFont.variable}`}>
+      <div className={`site-shell ${siteFont.variable} ${headingFont.variable} ${introTaglineFont.variable}`}>
         <header className="site-header">
           <div className="header-inner">
             <Link href="/" className="header-brand" aria-label={`${settings.agentName}, home`}>
@@ -95,7 +96,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
               <div className="header-brand-copy">
                 <span className={`brand-name ${wordmarkFont.className}`}>Joanson</span>
                 <span className={`header-brand-tagline ${taglineFont.className}`}>
-                  <BrandTagline />
+                  <BrandTagline cycle />
                 </span>
               </div>
             </Link>
@@ -112,7 +113,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
                 Joanson “Joey” Baptiste James
               </Link>
               <p>
-                <BrandTagline />
+                <BrandTagline cycle />
               </p>
             </div>
             <div className="footer-links">
@@ -126,7 +127,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
               <Link href="/book">Start a conversation</Link>
               <Link href="/tools">Tools &amp; resources</Link>
               <Link href="/contact">Get in touch</Link>
-              <a href={buildWhatsAppLink(settings.whatsappNumber, "Hi, I would like help working through my financial priorities.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+              <a href={buildWhatsAppLink(settings.whatsappNumber, "Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
               <Link href="/privacy">Privacy policy</Link>
               <Link href="/credits">Image &amp; map credits</Link>
               <SocialLinks settings={settings} />
@@ -139,6 +140,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
             </span>
           </div>
         </footer>
+        <WhatsAppAttribution number={settings.whatsappNumber} />
         <WhatsAppFloat />
         <MobileCtaBar />
       </div>

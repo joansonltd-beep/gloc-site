@@ -4,7 +4,8 @@
 .site-header .header-inner{max-width:none;padding-inline:clamp(20px,4vw,76px);gap:40px}
 .site-header .site-nav-items{gap:26px}
 .site-header .header-brand{flex-shrink:0}
-.site-header .header-brand-tagline{text-align:center}
+.site-header .header-brand-copy{justify-items:start;align-items:flex-start}
+.site-header .header-brand-tagline{text-align:left}
 .advice-page-width{width:min(1320px,92%);margin:auto}
 .advice-hero{display:grid;grid-template-columns:1fr 1fr;max-width:1600px;margin:0 auto;min-height:620px}
 .advice-hero-copy{padding:clamp(38px,5.8vw,96px) clamp(24px,5vw,78px);align-self:center}
@@ -127,3 +128,20 @@
 .article-share button{border:1px solid #555;padding:10px 15px;font-size:13px;cursor:pointer}
 .article-share button:hover{background:#f5f5f3}
 .article-share button:focus-visible{outline:2px solid #f17735;outline-offset:3px}
+
+/* Editorial titles: geometric sans, normal case and spacing, inspired by Cup of Jo. */
+.site-shell .site-main .advice-blog h1,
+.site-shell .site-main .advice-blog h2,
+.site-shell .site-main .advice-article-header h1,
+.site-shell .site-main .advice-home .advice-feature h2 {
+  font-family:var(--font-blog-title),Arial,sans-serif;
+  font-weight:500;
+  letter-spacing:normal;
+  text-transform:none;
+  line-height:1.18;
+  text-wrap:balance;
+  color:#111;
+}
+.site-shell .site-main .advice-blog-feature h2{font-size:clamp(28px,3vw,38px)}
+.site-shell .site-main .advice-reading-row h2{font-size:clamp(25px,2.4vw,31px)}
+.site-shell .site-main .advice-article-header h1{font-size:clamp(34px,4vw,52px);max-width:760px}
