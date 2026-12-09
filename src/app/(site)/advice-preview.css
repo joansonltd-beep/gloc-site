@@ -101,3 +101,19 @@
 @media(max-width:760px){.advice-hero{grid-template-columns:1fr;min-height:0}.advice-hero-copy{padding:38px 24px}.advice-hero-photo{min-height:330px;max-height:420px}.advice-page-width{width:calc(100% - 40px)}.advice-starting-point{grid-template-columns:1fr;gap:16px;padding:30px 0}.advice-starting-point>div{flex-direction:column}.advice-topics{padding:45px 0}.advice-topic-grid{gap:22px}.site-shell .site-main .advice-topic h3{font-size:19px}.advice-topic .advice-text-link{font-size:12px}.advice-index{margin-bottom:20px!important}.advice-feature,.advice-approach,.advice-resources,.advice-two-column,.advice-about-hero,.advice-blog-feature{grid-template-columns:1fr;gap:28px;padding-block:35px}.advice-feature-image{min-height:300px}.advice-invitation{align-items:flex-start;flex-direction:column;padding:30px 0;margin:25px 0 45px}.advice-about-hero{padding-top:0}.advice-portrait{width:min(100%,360px);justify-self:center}.advice-two-column h2{max-width:100%}.advice-book-subjects{grid-template-columns:1fr}.advice-reading-list{grid-template-columns:1fr}.site-shell .site-main .advice-home h2{font-size:28px}.advice-blog-topics{gap:8px}.advice-blog-topics a{font-size:12px;padding:7px 10px}.advice-article-body p{font-size:15px!important}.advice-article-body th,.advice-article-body td{padding:8px;font-size:12px}}
 
 .advice-reading-row{padding:30px 0;border-top:1px solid #d6d6d2}.advice-reading-row p{margin:15px 0}.advice-reading-row h2 a{text-decoration:none}
+
+/* Fused homepage keeps the existing full-width carousel and its controls. */
+.site-shell .site-main .advice-home .home-hero h2{font-size:clamp(34px,4.2vw,60px);line-height:1.08;font-weight:650;letter-spacing:normal;color:#fff}
+.site-shell .site-main .advice-home .home-hero[data-slide-kind="guidance"] h2{font-size:clamp(32px,3.5vw,52px);max-width:590px}
+.home-hero[data-slide-kind="guidance"] .hero-copy{width:min(48%,560px)}
+.home-hero .hero-guidance-eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:15px;color:#fff}
+.home-hero .hero-guidance-note{font-size:12px;line-height:1.5;margin-top:16px;color:#fff}
+.hero-guidance-finder{gap:12px;margin-top:20px}
+.advice-insurance-section{border-top:1px solid #d6d6d2;padding:45px 0 70px}
+.advice-insurance-section .home-section{margin:0}
+.advice-insurance-section .planning-grid{max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.site-shell .site-main .advice-insurance-section h3{font-size:22px}
+.advice-home .process-section{margin:0;padding:40px 0 55px;border-top:1px solid #d6d6d2}
+.advice-quote-section{margin:0 0 65px;border-top:1px solid #ccc;border-bottom:1px solid #ccc;padding:25px 0}
+.advice-quote-section>summary{font-size:18px;font-weight:600;cursor:pointer}
+@media(max-width:760px){.home-hero[data-slide-kind="guidance"] .hero-copy{width:100%}.home-hero[data-slide-kind="guidance"] .hero-frame{padding-top:170px}.home-hero[data-slide-kind="guidance"]{min-height:650px}.site-shell .site-main .advice-home .home-hero h2{font-size:34px}.site-shell .site-main .advice-home .home-hero[data-slide-kind="guidance"] h2{font-size:32px}.advice-insurance-section .planning-grid{grid-template-columns:1fr}.advice-insurance-section{padding-block:30px}.home-hero[data-slide-kind="guidance"] .hero-photo::after{background:linear-gradient(to bottom,transparent 5%,rgb(7 22 30 / 65%) 28%,rgb(7 22 30 / 95%) 70%,#0c202b)}}
