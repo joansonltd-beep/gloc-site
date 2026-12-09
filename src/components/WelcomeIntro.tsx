@@ -120,7 +120,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
         <span>Soft dissolve</span>
         <button type="button" className="intro-play" disabled={reduced} onClick={() => { setRun(value => value + 1); setPlaying(true); }}>Play intro</button>
         <button type="button" onClick={() => setVisible(false)}>Close preview</button>
-      </nav> : <button type="button" className="intro-skip" onClick={() => setVisible(false)}>Skip intro</button>}
+      </nav> : null}
     </aside>
   );
 }

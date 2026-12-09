@@ -10,14 +10,26 @@ export default function BrandTagline({ cycle = false, intro = false }: { cycle?:
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     let timer: ReturnType<typeof setTimeout>;
     let index = 0;
+    let order = services.map((_, index) => index);
     function advance() {
-      setActive(index);
-      timer = setTimeout(() => { index = (index + 1) % services.length; advance(); }, index === 5 ? (intro ? 1800 : 4000) : (intro ? 800 : 1600));
+      const serviceIndex = order[index];
+      setActive(serviceIndex);
+      timer = setTimeout(() => { index = (index + 1) % order.length; advance(); }, services[serviceIndex] === "Life" ? (intro ? 1800 : 4000) : (intro ? 800 : 1600));
     }
     function restart() {
       clearTimeout(timer);
       if (media.matches) setActive(5);
-      else { index = 0; advance(); }
+      else {
+        order = services.map((_, index) => index);
+        if (intro) {
+          for (let i = order.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [order[i], order[j]] = [order[j], order[i]];
+          }
+        }
+        index = 0;
+        advance();
+      }
     }
     restart();
     media.addEventListener("change", restart);
