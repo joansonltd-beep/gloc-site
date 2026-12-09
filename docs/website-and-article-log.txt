@@ -1,0 +1,260 @@
+JOANSON WEBSITE AND ARTICLE RECORD
+Updated: 9 December 2026, Jamaica time
+
+READ BEFORE WRITING AN ARTICLE
+Read this file and the current src/lib/advice-blog.json before suggesting or writing an article. Compare the reader problem, argument, examples and headings, not only titles. Check unfinished drafts too. Update this file and the repository copy after articles are accepted or published. This is a summary, not a verbatim transcript. It excludes credentials and private leads.
+
+PUBLICATION STATUS
+Website: https://www.joansonbjames.com
+Blog: https://www.joansonbjames.com/blog
+All 10 articles listed below are live. Six were added in the recent young-professional series; four earlier articles were retained and reframed.
+Latest verified website release: 043cd42dae9b178a1292e5e662de5a7e86bf96ad. Vercel deployment succeeded. Production build passed with 118 pages, including all 63 insurance landing pages and 10 articles. TypeScript and targeted ESLint passed. Live checks confirmed all six new articles, the insurance-first homepage, /book, /BulwarkHealth, /bulwarkGIP, an example landing page and the labelled security-team asset. The sitemap includes all 10 articles and excludes selector landing pages. No real leads were submitted during these release checks.
+
+WEBSITE CHANGES COMPLETED
+- Fused the original full-width homepage slider with the financial-guidance design. The insurance selector is first. Financial guidance has a starting-point selector. Coverage cards, process, resources, blog teasers and the expandable quote form remain.
+- Retained all 63 age-and-goal insurance landing pages and their product information and forms. They are normally discovered through the selector, remain noindex and are excluded from the public sitemap.
+- Selector labels now read I am / I want to and Choose a Goal. Goals describe family responsibilities, medical bills, serious illness, accidents, retirement, savings, team benefits and help choosing. Underlying routing values were preserved.
+- Reframed service headings around the reader's responsibilities. Critical illness: Nobody ever plans to get sick, let alone sick sick. Life: Life goes on. So do the bills. Health: Doctor fees / Prescriptions / Health card? Retirement: Life after the payslip. Group: Give good people a reason to stay.
+- Large header logo and Joanson name retained. The name stays fixed; only the final tagline phrase cycles. The J and Your Y align. Financial Advisor uses Bulwark orange. Added Savings, Vacations, Education, Family Goals, Home Ownership and Retirement to existing insurance phrases. Life has a longer dwell; reduced-motion behavior remains.
+- Photo intro uses soft dissolves, with homepage photo slides about 0.8 seconds each before the Jamaica drawing. External /book entry uses the brand intro; internal booking navigation skips it. Selector navigation plays the brand intro before its landing page.
+- Final drawing has no parish lines or flag fill. The animated logo sits left of Joanson, with the pair centered within the map and raised slightly. White coastline on black remains.
+- Group intro uses the owner-approved fictional Jamaican security team, centered, with SECURITY on pocket flaps. It is AI-generated and documented as such. Health uses a real Black doctor. Photo sources/licenses are in docs/photo-sources.md. Unused, uncleared review photographs were excluded from publication.
+- Added a filterable blog hub, article images, takeaways, source notes, WhatsApp sharing and copy-link controls. Titles use Outfit 500, sentence case and normal spacing. Removed small uppercase editorial labels across the site. Sharing opens a composer and does not send automatically.
+- General WhatsApp message: Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.
+- Website WhatsApp links currently use 18763120015. Session attribution captures supplied utm_source, utm_campaign, utm_content and ad_id. Contextual messages and article sharing remain. Ad accounts were not changed; ad URLs must supply those parameters.
+- About integrates Bulwark employment naturally. Exam/registration details distinguish owner confirmation from independent checks in the project checkpoint. Joanson is an advisor/agent, not an agency.
+- General copy uses Bills/Expenses; mortgages can remain with other liabilities or relevant term-insurance explanations. Removed promises of acceptance or returns. Start a conversation replaces unwanted free financial assessment booking terminology.
+
+EARLIER FORM WORK RECORDED IN PROJECT HISTORY
+These integrations predate the recent blog release. The recent release did not change their APIs.
+- Booking submissions use signed server/Google Apps Script requests to a private Joanson Leads spreadsheet. Separate tabs support booking leads, brochure requests and quote requests.
+- Booking conversion fires after successful submission with an identifier for deduplication, rather than on page load. The main Google tag remains sitewide.
+- Optional fields and contact permissions were clarified. Phone number and WhatsApp permission are separate. Sabbath hours mean sunset Friday to sunset Saturday.
+- /BulwarkHealth and /bulwarkGIP create private enrollment PDFs in the authorized Google Drive. Multiple applicants become one PDF with company/applicant cover details and a company plus employee-count filename.
+- Earlier enrollment signature/Unicode fix was verified with live test PDFs and duplicate retry checks. Page availability alone is not a new end-to-end submission test.
+- Public rate-sheet images were restored for QR use during earlier work. Health copy links individual and salary-deduction choices; current terms need verification before future changes.
+- The separate WhatsApp assistant investigation required Meta account confirmation. This blog release does not establish that the assistant problem was resolved.
+
+BOOKS AND EDITORIAL RULES
+Audience: Jamaican young professionals and recent graduates. Use familiar decisions and plain language. Invented budget examples must be clearly labelled; never present them as actual client stories or market quotes.
+Finance books: C:\Users\joeyb\Downloads\Finance Books
+Selling books: C:\Users\joeyb\Downloads\Selling Books
+Scott Pape, The Barefoot Investor: separate spending/savings, scheduled transfers, debt inventory. Do not import Australian rules.
+Morgan Housel, The Psychology of Money: room for uncertain expenses and financial flexibility.
+David Bach, Smart Couples Finish Rich: shared values, goals and responsibilities.
+Sun Life, Shedding Light on Life Insurance: general cash-value distinctions; foreign tax rules are not Jamaican guidance.
+Keenan, Gap Selling; Ackers/Smith/Taylor, Problem Prospecting: begin with the reader's problem before products. Carnegie, Tracy and Cialdini informed earlier framing. No invented urgency, testimonials or authority. Sales Ammo was a download advertisement, excluded as a substantive source.
+
+Insurance is ONE possible long-term savings method. Mention bank savings and other appropriate methods too. Suitable cash-value life plans may support money intended to remain untouched for long-term goals. Do not promote withdrawals. Term and health insurance are not ordinary savings accounts. Explain charges, ongoing commitments, access restrictions, acceptance requirements and projected versus guaranteed values when relevant. No invented premiums, yields or approval promises.
+Verify changing Jamaican rules and facts through current authoritative sources. Record dates and links. Check arithmetic. Preserve the owner's product scope; do not turn general education into individualized securities recommendations.
+
+The cliché review applies to website copy, not ordinary chat replies. Review complete drafts, not only banned words. Avoid inflated filler, vague authority, forced lists, mechanical conclusions, decorative emphasis, hype and repeated negative-parallel formulas. Flag a potentially useful familiar phrase for owner decision rather than silently deleting it. Recent six articles passed review. Earlier notes flag Life goes on. So do the bills. as a deliberate familiar phrase for review.
+
+ARTICLE INVENTORY
+Metadata, section headings and sources below come from the current website data. Use these to avoid repeated angles.
+
+
+1. Before you apply for the loan, read your credit report.
+URL: https://www.joansonbjames.com/blog/check-credit-report-jamaica
+Topic: salary
+Summary: Request your Jamaican credit report, check the details and find out how to dispute an error before applying for a loan.
+Central point: Read the accounts and payment history behind the score. Question anything inaccurate before relying on the report for your next borrowing decision.
+Angles already covered:
+  - Start with a licensed Jamaican credit bureau
+  - Check the account details before judging the number
+  - Put an error into a written dispute
+  - A score is part of a lending decision
+  - Make the next payment easier to manage
+  - Improving the report and choosing the loan are different decisions
+Sources recorded with article:
+  1. Bank of Jamaica, Credit Reporting and licensed-bureau directory. Checked 9 December 2026. Source: boj.org.jm/core-functions/financial-system/credit-reporting/.
+  2. Bank of Jamaica, FAQs: credit-report access, free annual report and complaints about inaccurate or incomplete information. Checked 9 December 2026. Source: boj.org.jm/about-boj/faq/.
+  3. EveryData Jamaica, Consumer Credit Report and Credit Report Options: current request and dispute processes. Checked 9 December 2026. Sources: jm.everydata.com and jm.everydata.com/credit-report-options. Promotional offers are not treated as permanent entitlements.
+  4. CRIF Information Bureau Jamaica, Jamaica Consumers: report-request requirements and dispute forms. Checked 9 December 2026. Source: crifcaribbean.com/consumers/jamaica-consumers/.
+  Scott Pape, The Barefoot Investor, supplied reading: organising debts and payment records. Morgan Housel, The Psychology of Money, supplied reading: allowing for unexpected costs. No overseas credit-score scale or reporting procedure is applied to Jamaica.
+
+2. You got the partner draw. How much of it is yours to spend?
+URL: https://www.joansonbjames.com/blog/throwing-partner-vs-saving-jamaica
+Topic: salary
+Summary: Compare an early partner draw, a late draw and automatic savings. Work out the payments still due before deciding what suits your goal.
+Central point: Receiving an early draw does not end your contributions. Check the full commitment, when you need the money and what happens if a member stops paying.
+Angles already covered:
+  - An early draw and a late draw do different jobs
+  - Know what happens if a payment is missed
+  - Could an automatic transfer do the saving job?
+  - Where does a money-market fund fit?
+  - Match the arrangement to when you need the money
+  - Some savings are meant to stay untouched for years
+Sources recorded with article:
+  1. General description of the Jamaican partner arrangement cross-checked against Jamaica Observer, What happen to the partner money?, 15 March 2022. The ten-person round and all calculations are invented examples, not a claim about any organiser.
+  2. Jamaica Deposit Insurance Corporation, Deposit Insurance Scheme and depositor FAQs. Scope, limits and exclusions checked 9 December 2026. Source: jdic.org/deposit-insurance-scheme/. Verify that the institution and account qualify; an informal partner contribution is not an individual insured account.
+  3. Financial Services Commission Jamaica, Securities industry and unit-trust disclosure guidance; NCB, Unit Trust Campaign product education. Reviewed 9 December 2026 for pooled-fund structure and investment risk. No fund, yield or investment allocation is recommended.
+  Scott Pape, The Barefoot Investor, supplied reading: separate accounts and scheduled savings. Morgan Housel, The Psychology of Money, supplied reading: retaining savings for unexpected needs.
+  Sun Life, Shedding Light on Life Insurance: A Practical Guide, supplied reading, and the local insurance-source checks in the linked first-paycheck guide support the distinction between policies with savings features and other insurance. No insurance premium or return is quoted.
+
+3. You finished university. Your SLB loan is still here.
+URL: https://www.joansonbjames.com/blog/manage-slb-loan-repayment-jamaica
+Topic: salary
+Summary: Find your repayment date, organise SLB payments and understand what to ask if you are still studying or struggling to pay.
+Central point: Get your actual repayment date and required payment in writing. Put that amount into your budget, then check that payments reach the right loan account.
+Angles already covered:
+  - Find the repayment date before planning around it
+  - A moratorium is a payment pause with conditions
+  - Make the payment easy to trace
+  - Put the actual instalment into your month
+  - What about guarantors on older loans?
+  - If you want to pay extra, give the payment instructions
+  - Saving can continue alongside a repayment plan
+Sources recorded with article:
+  1. Students’ Loan Bureau, Frequently Asked Questions. Repayment timing, Graduation Date Extension and product distinctions. Checked 8 December 2026. Source: slbja.com/frequently-asked-questions/.
+  2. Students’ Loan Bureau, Your Repayment Begins Here. 2026 repayment notice, payment methods, credit reporting and Principal Payment Request. Checked 8 December 2026. Source: slbja.com/loan-repayment-options/.
+  3. Students’ Loan Bureau, loan product information: loans.slbja.com. Product differences, moratorium interest and removal of the guarantor requirement for new applications from April 2024. Checked 8 December 2026.
+  Scott Pape, The Barefoot Investor, supplied reading: organising debts and payments. Morgan Housel, The Psychology of Money, supplied reading: allowing room for unexpected expenses. Australian student-loan and tax rules are not applied to Jamaica.
+  All budget amounts are illustrative. Account decisions, extensions and repayment changes must be confirmed by the SLB.
+
+4. You can make the car payment. Can you keep the car?
+URL: https://www.joansonbjames.com/blog/car-vs-public-transport-cost-jamaica
+Topic: salary
+Summary: Compare a car payment with the full monthly cost of driving, route taxis and buses. Use a worked example and replace it with your own fares.
+Central point: Compare the full monthly cost of each commute. Include annual renewals and repairs, then check what remains for bills and savings before signing a loan.
+Angles already covered:
+  - Record the commute you have now
+  - Compare the same month on each side
+  - Monthly reserves make annual bills visible
+  - Ask more than what the monthly payment will be
+  - Try the payment before taking on the loan
+  - Decide where any money saved will go
+Sources recorded with article:
+  1. Transport Authority, Fare Tables and 2026 fare notices, ta.org.jm/fare-table. Checked 8 December 2026. No actual route or coach fare is quoted in the example.
+  2. Jamaica Road Traffic Act 2018, section 7, and Road Traffic Regulations 2022, regulation 10: insurance, fitness and licensing requirements. Checked 8 December 2026. Annual amounts shown are budget placeholders, not statutory fees or insurance quotations.
+  Scott Pape, The Barefoot Investor, supplied reading: considering debt on vehicles and organising regular savings. Morgan Housel, The Psychology of Money, supplied reading: retaining room for unexpected costs.
+  All transport, running-cost and financing amounts in the tables are invented illustrations. Obtain current route fares, vehicle-specific quotations and loan terms before deciding.
+
+5. Your first salary landed. Why is it less than the offer?
+URL: https://www.joansonbjames.com/blog/first-jamaican-payslip-explained
+Topic: salary
+Summary: Understand deductions from your first Jamaican salary, check a worked payslip and decide what to do before the next payday.
+Central point: Build your budget around the amount that reaches your account. Check each deduction, then transfer your planned savings before everyday spending starts.
+Angles already covered:
+  - Start with the dates and the gross amount
+  - The deductions in plain English
+  - What could happen to a J$200,000 monthly salary?
+  - Decide what happens when the money arrives
+  - Where can insurance fit into saving without touching it?
+  - Your first month gives you information
+Sources recorded with article:
+  1. PwC Worldwide Tax Summaries, Jamaica: Individual – Other taxes. Employee contribution rates and calculation bases. Reviewed 8 December 2026. Source: taxsummaries.pwc.com/jamaica/individual/other-taxes.
+  2. Jamaica Information Service / Tax Administration Jamaica, Increase in Income Tax Threshold Now in Effect; cross-checked against PwC, Jamaica: Individual – Taxes on personal income. April 2026 monthly threshold and effective calendar-year threshold. Reviewed 8 December 2026.
+  3. Ministry of Labour and Social Security, National Insurance Scheme; National Housing Trust, More than a Tax, it’s a Benefit. Reviewed 8 December 2026.
+  4. Sun Life, Shedding Light on Life Insurance: A Practical Guide, supplied reading. General explanation of permanent insurance and cash value; overseas tax treatment is not applied to Jamaica.
+  5. Sagicor Life Jamaica, Premium Saver product information and brochure. Local example checked for savings features and policy charges, not a recommendation or quote. Reviewed 8 December 2026.
+  Scott Pape, The Barefoot Investor, supplied reading: separating spending and savings and using automatic transfers. Morgan Housel, The Psychology of Money, supplied reading: allowing room for error.
+
+6. J$150,000 a month. What can you actually put aside?
+URL: https://www.joansonbjames.com/blog/budget-150000-salary-jamaica
+Topic: salary
+Summary: Work through a J$150,000 gross salary budget, from deductions to shared rent, commuting and savings you intend to leave alone.
+Central point: J$150,000 gross is about J$139,226.25 after the statutory deductions in this example. Housing and commuting choices change what is left to save.
+Angles already covered:
+  - First, is J$150,000 gross or take-home pay?
+  - A month with shared housing and no car payment
+  - What if your rent or commute costs more?
+  - Separate emergency savings from planned expenses
+  - Some money can be intended to stay untouched
+  - Leave something for the month you did not predict
+Sources recorded with article:
+  1. Payroll assumptions cross-checked 8 December 2026 against PwC Worldwide Tax Summaries, Jamaica: Individual – Other taxes and Taxes on personal income; Jamaica Information Service / Tax Administration Jamaica, Increase in Income Tax Threshold Now in Effect. The expense table is an invented budget, not sourced market prices.
+  2. Sun Life, Shedding Light on Life Insurance: A Practical Guide, supplied reading; Sagicor Life Jamaica, Premium Saver product information and brochure, reviewed 8 December 2026. Used to distinguish insurance with savings features from other insurance and to check the role of policy charges. No premium or return is quoted.
+  Scott Pape, The Barefoot Investor, supplied reading: separating money by purpose and arranging regular transfers. Morgan Housel, The Psychology of Money, supplied reading: keeping room for error. Overseas account recommendations and tax rules from these books are not applied to Jamaica.
+
+7. Two incomes. So why are you still short?
+URL: https://www.joansonbjames.com/blog/split-bills-as-a-couple-jamaica
+Topic: couples
+Summary: You both pay bills, but one of you still feels stretched. Work through a Jamaican couple’s example and decide how to split the load.
+Central point: A fair split starts with what each of you earns and what the household needs to pay. Agree on that before deciding whether to combine accounts.
+Angles already covered:
+  - Agree on what the money is meant to do
+  - 1. Put the actual household numbers on one page
+  - 2. Agree on a split both of you can sustain
+  - 3. Give the remaining money a purpose
+  - Check the arrangements already attached to your job
+  - When it helps to work through this with someone
+Sources recorded with article:
+  Smart Couples Finish Rich, David Bach.
+  I Will Teach You to Be Rich, Ramit Sethi.
+  The Psychology of Money, Morgan Housel.
+
+8. The baby budget is more than the shopping list.
+URL: https://www.joansonbjames.com/blog/budget-for-a-baby-jamaica
+Topic: parents
+Summary: You can price a cot and still miss the biggest change in the budget: what happens to your household income.
+Central point: Put expected income, childcare and the benefits attached to your job on one page. The shopping list is only part of what will change.
+Angles already covered:
+  - Start with what may change
+  - Ask about your pay and benefits
+  - Give recurring costs a place
+  - Keep some money accessible
+  - Work through the choices together
+Sources recorded with article:
+  The Psychology of Money, Morgan Housel.
+  Life Insurance Made Simple, Anita Muecke. General benefit and policy questions adapted to Jamaica.
+
+9. Your pay went up. Where did the extra money go?
+URL: https://www.joansonbjames.com/blog/make-your-salary-work-jamaica
+Topic: salary
+Summary: A higher salary can disappear into a more expensive routine. Here’s how to see what changed between paydays.
+Central point: Compare what reaches your account with the commitments you now have. Then decide what you want the increase to do.
+Angles already covered:
+  - Follow the money that actually arrives
+  - Include the commitments you already made
+  - Check what changed with your salary
+  - Choose where the difference goes
+  - Put a decision on the page
+Sources recorded with article:
+  Financial Intelligence, Karen Berman and Joe Knight with John Case. Cash-flow principles adapted to household decisions.
+  I Will Teach You to Be Rich, Ramit Sethi.
+
+10. You have a work health card. What do you still pay?
+URL: https://www.joansonbjames.com/blog/understand-work-insurance-jamaica
+Topic: protection
+Summary: Having a card and knowing what it pays are different things. These are the questions to ask before a bill arrives.
+Central point: Check the current benefits, who is included and what you must pay yourself. Ask what changes if you leave the job.
+Angles already covered:
+  - Read the benefit information
+  - Ask what happens when work changes
+  - Give each policy a purpose
+  - Look at what remains your responsibility
+  - Bring the documents and your questions
+Sources recorded with article:
+  Shedding Light on Life Insurance, Sun Life. General principles only.
+  Insurance Handbook, Insurance Information Institute. General definitions only.
+
+EXAMPLE AND FACT CHECK REGISTER FOR SIX RECENT ARTICLES
+Payslip: illustrative gross J$200,000, net J$176,767.50. Employee NIS 3% subject to annual ceiling, NHT 2%, Education Tax 2.25% after applicable deductions. April 2026 monthly tax threshold distinguished from full-year effective threshold. Facts checked 8 December 2026.
+Salary budget: illustrative gross J$150,000, net J$139,226.25; shared housing and commuting example reconciles, including emergency savings, long-term goal and buffer. Not a claim about prevailing rents or living costs.
+SLB: account due date controls; distinguishes published moratorium/September guidance, interest, extensions, new versus older guarantor agreements, shortfalls and principal payments. Facts checked 8 December 2026.
+Commuting: invented monthly public transport J$23,200 versus financed car J$81,500; difference J$58,300; paid-off running costs J$45,500. Upfront costs and depreciation distinguished. No current fare or insurance quote.
+Credit report: report versus score, EveryData formerly Creditinfo, free annual reports, request channels, disputes and affordability. No universal score or guaranteed loan approval. Facts checked 9 December 2026.
+Partner: 10 participants at J$5,000 weekly over 10 weeks, J$50,000 draw. Week one still owes J$45,000; week five J$25,000; week ten nothing further in that round. Distinguishes informal partner, bank savings, money-market funds and appropriate untouched long-term insurance. JDIC scope/limit checked 9 December 2026; no fund yield or individual pass-through deposit protection assumed.
+
+NEXT ARTICLE PROCESS
+Read this record and current data; choose a distinct problem; consult books; verify Jamaican facts; draft plainly; check arithmetic, sources and image rights; review clichés and promises; follow current publishing instructions; update both records with angle, examples, sources and release result.
+
+REMINDER
+Active: Write the next blog article.
+Every four days at 9:00 AM local Jamaica time, attached to this chat.
+Automation ID: 998dc323-24cc-4e29-baf3-5d867237d645.
+Find it in Scheduled on this device. It reminds the owner to write and instructs the assistant to check this record. It does not authorize automatic publication.
+
+REFERENCE AND RESTORE
+Repository: https://github.com/joansonltd-beep/gloc-site
+Article data: src/lib/advice-blog.json
+Chronological checkpoint: docs/landing-pages/CHECKPOINT.md
+Article review: docs/young-professionals-blog-review.txt
+Earlier framing: docs/service-and-blog-framing-review.txt
+Photo sources: docs/photo-sources.md
+Dated rollback ZIP: C:\Users\joeyb\Documents\Codex\2026-10-10\referenced-chatgpt-conversation-this-is-an\backups\Joanson-website-checkpoint-2026-12-08_23-07-38.zip
+The ZIP is an earlier checkpoint, not the latest release. It excludes secrets, dependencies and external Sheets/Drive/Vercel settings. Git history holds subsequent releases.
+
+CONTINUITY LIMIT
+This is instruction-driven continuity, not automatic lossless memory. AGENTS.md directs future article work to read this file. If the local Documents file is unavailable, use docs/website-and-article-log.txt and disclose that limitation.
