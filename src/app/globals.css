@@ -1292,7 +1292,7 @@ html:has(.welcome-intro) { overflow:hidden; }
 
 /* Keep the group label above the guards rather than across their faces. */
 .welcome-intro .intro-slide-group .intro-slide-label { position:absolute; top:auto; bottom:8%; left:5%; transform:none; text-align:left; font-size:clamp(32px,5vw,80px); }
-.welcome-intro .intro-slide-group .intro-image img { object-position:50% 12%; }
+.welcome-intro .intro-slide-group .intro-image img { object-position:50% 40%; }
 
 @media(max-width:640px){.welcome-intro .intro-slide-group .intro-image img{object-fit:contain;object-position:center}.welcome-intro .intro-slide-group .intro-slide-label{bottom:12%;}}
 

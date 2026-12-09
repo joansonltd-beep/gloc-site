@@ -97,3 +97,9 @@ Real photographs under the Pexels License, resized and encoded as WebP without g
 - `blog/first-paycheck.webp`: RDNE Stock project, Pexels 10376256, Black professional reviewing paperwork, real photo. https://www.pexels.com/photo/man-writing-on-documents-while-sitting-at-his-desk-10376256/ . Pexels License.
 - `blog/salary-budget.webp`: RDNE Stock project, Pexels 7491011, Black woman using a calculator and notebook, real photo. https://www.pexels.com/photo/woman-uses-calculator-7491011/ . Pexels License.
 - New photos dedicated to these articles; no reuse of existing website photographs. The subjects are stock models and are not the invented people discussed in the articles.
+
+- `blog/slb-repayment.webp`: SHVETS production, Pexels 7191753, real photo of a Black man reading at home. https://www.pexels.com/photo/thoughtful-black-student-with-copybook-studying-on-bed-7191753/ . Pexels License.
+- `blog/commuting-cost.webp`: Muhammad-Taha Ibrahim, Pexels 4625057, real photo of a young Black man seated in a car. https://www.pexels.com/photo/confident-black-guy-driving-car-and-looking-at-camera-4625057/ . Pexels License.
+- Images illustrate the topics; neither photograph is represented as documenting a Jamaican borrower or the invented commute budget.
+
+- `intro/jamaican-security-team.webp`: AI-generated with built-in image generation, expressly requested and approved by owner. Fictional Jamaican officers in generic white/navy uniforms, inspired by locally familiar uniform styling (Atlas reference), no copied company marks. Final centered image exec-46e11396-1859-41ee-b0ce-ec0739dd94d2.png. Replaces review-only company photo and cleared single-guard placeholder.

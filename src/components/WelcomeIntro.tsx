@@ -13,7 +13,7 @@ const slides = [
   { word: "Health", photo: "health-doctor", alt: "A Black healthcare professional in a white coat consulting with a Black patient" },
   { word: "Critical Illness", photo: "critical-illness-care", alt: "A healthcare professional caring for a patient in a hospital bed" },
   { word: "Pension and Retirement Plans", photo: "pensions-couple", alt: "An older Black couple smiling together outdoors" },
-  { word: "Group Coverage", photo: "group", alt: "A Black security guard in uniform smiling at the camera" },
+  { word: "Group Coverage", photo: "group", alt: "An AI-generated illustration of four Jamaican security officers facing the camera" },
 ];
 const words = [...slides.map(slide => slide.word), "Joanson"];
 
@@ -90,7 +90,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
       <div key={run} className="intro-frames" aria-hidden="true">
         {!brandOnly && slides.map((slide, index) => (
           <div key={slide.word} className={"intro-slide intro-slide-" + slide.photo} style={{animationDelay:`${index*800}ms`}}>
-            <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + (slide.photo === "group" ? "group-guard-facing-camera" : slide.photo) + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
+            <div className="intro-image" style={{animationDelay:`${index*800}ms`}}><Image src={"/images/intro/" + (slide.photo === "group" ? "jamaican-security-team" : slide.photo) + ".webp"} alt={slide.alt} fill sizes="100vw" loading="eager" /></div>
             <span className={`intro-slide-label ${taglineClassName}`}><span className={`intro-product intro-product-${slide.photo}`}>{slide.photo === "group" ? <>Group<br />Coverage</> : slide.photo === "critical-illness-care" ? <>Critical<br />Illness</> : slide.photo === "pensions-couple" ? <>Pension and<br />Retirement Plans</> : slide.word}</span></span>
           </div>
         ))}
