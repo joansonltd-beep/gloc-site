@@ -1,4 +1,4 @@
 import data from "./advice-blog.json";
 type Block={kind:"heading"|"paragraph";text:string}|{kind:"table";rows:string[][]};
-export const blogArticles=data as {slug:string;topic:string;title:string;seoTitle:string;description:string;takeaway:string;sharePrompt:string;image:string;alt:string;blocks:Block[];sources:string[]}[];
+export const blogArticles=data as {slug:string;topic:string;title:string;seoTitle:string;description:string;takeaway:string;sharePrompt:string;image:string;alt:string;imageFit?:"contain"|"cover";blocks:Block[];sources:string[]}[];
 export const blogTopics=[{id:"couples",label:"Money as a couple",description:"Shared bills and the decisions you want to make together."},{id:"parents",label:"Preparing for a baby",description:"Changes in income, childcare and the responsibilities of a growing family."},{id:"salary",label:"Making your salary work",description:"Understand your pay, the commitments you keep and what remains."},{id:"protection",label:"Protecting what you have built",description:"Understand the arrangements you have before deciding what else you need."}];

@@ -108,3 +108,5 @@ Real photographs under the Pexels License, resized and encoded as WebP without g
 
 - `blog/credit-report.webp`: Jep Gambardella, Pexels 7690151, real Black woman checking documents and a laptop. https://www.pexels.com/photo/focused-black-woman-with-laptop-examining-documents-7690151/ . Pexels License.
 - `blog/partner-saving.webp`: Tima Miroshnichenko, Pexels 6693643, real Black man counting cash at his desk. https://www.pexels.com/photo/man-in-black-dress-shirt-sitting-counting-dollar-bills-6693643/ . Pexels License. Illustrative photograph; currency and people are not presented as the Jamaican example.
+
+- Rainy-day article: Mikhail Nilov, Pexels6964335, real Canon EOS6D photograph taken24February2021. https://www.pexels.com/photo/couple-people-relaxation-smartphone-6964335/ . Pexels License https://www.pexels.com/license/ . Local rainy-day-savings.jpg resized/compressed without generative changes. Phone screen not visible; subject not presented as a client.

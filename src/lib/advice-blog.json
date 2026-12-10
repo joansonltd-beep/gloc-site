@@ -1,5 +1,171 @@
 [
   {
+    "slug": "save-when-theres-more-month-than-money",
+    "topic": "salary",
+    "title": "How to Save When There’s More Month at the End of Your Money",
+    "seoTitle": "How to Save When There’s More Month at the End of Your Money",
+    "description": "How to start saving when bills already take most of your pay, deal with unexpected expenses and rebuild after using the money you put aside.",
+    "image": "/images/blog/rainy-day-savings.jpg",
+    "alt": "A woman reviewing her smartphone beside a laptop and paper bills at home",
+    "imageFit": "contain",
+    "takeaway": "Start with an amount you can leave aside without missing a basic bill. If you need to use it for an emergency, rebuild when you can afford to.",
+    "sharePrompt": "Know someone trying to save while dealing with bills? Send them this article.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Everyone tells you to save for a rainy day. But how do you do that when it’s already raining?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You get paid, buy groceries and pay the light bill. Before you can save anything, somebody needs medicine. Next week, your phone stops working. You need it for work, so replacing it cannot wait."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Then someone tells you to save six months of expenses."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You would settle for reaching the next payday without asking anyone for money."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before deciding how much to save, check what you can afford now. Setting aside more than you can spare may leave you borrowing to pay a bill."
+      },
+      {
+        "kind": "heading",
+        "text": "Paying today's bills comes first"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Write down how much money you have and what needs paying before you get paid again. Include the costs that allow you to keep earning, such as travelling to work."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check when each payment is due. Having enough for the month does not necessarily mean you have enough on the day a bill arrives."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Suppose you move J$1,000 into savings, then borrow the same amount two days later for food. You still owe J$1,000, possibly with interest. That transfer has not made you better off."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you cannot make a payment, contact the company or person you owe. Ask whether you can agree on a different date or smaller payments. Find out about any extra charges and get the agreement in writing. Until they agree, your original payment is still due."
+      },
+      {
+        "kind": "heading",
+        "text": "Choose a first amount you can work towards"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Think about the last unexpected expense that made you borrow. How much would have helped?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Use that figure as a starting point. Your first goal might be enough for an urgent doctor's visit or a phone repair. It does not have to pay for every possible emergency."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The [Consumer Financial Protection Bureau's guidance](https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/) suggests looking at previous unexpected expenses when deciding how much to save. Small amounts can be useful, even while you are working towards something larger."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Choose what you can leave aside without missing a basic bill. If that is J$200 this week, start there. If you cannot spare anything this week, check again when you are paid. Avoid promising yourself an amount that only works if everything goes perfectly."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If your pay changes each week, decide what to save after checking that week's bills. You can put aside more after a better week and less after a difficult one. Keep a note so you can see what you have saved."
+      },
+      {
+        "kind": "heading",
+        "text": "You can help people without promising everything"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Putting money aside can feel uncomfortable when someone you love needs help. You might feel selfish saying you cannot send as much as they asked for."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before answering, check what that money must pay for at home. Can you give it without borrowing for your own food or missing rent?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you regularly help a relative, discuss what you can afford before the next request. Be specific about whether you can help once or every month. They may need more than you can give. Agreeing to an amount you cannot maintain makes things harder for both of you."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check what you would have left if you needed medicine or an urgent repair yourself."
+      },
+      {
+        "kind": "heading",
+        "text": "Keep the money somewhere you can use it"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A separate savings account can make it easier to see what you have put aside. Check the fees first. Ask whether you must leave a certain amount in the account and how quickly you can get your money."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Your bank might let you separate savings within an account you already have. Check the costs and rules before opening another account."
+      },
+      {
+        "kind": "paragraph",
+        "text": "In Jamaica, ask whether your bank savings are insured if the bank fails. [JDIC explains which savings it insures](https://www.jdic.org/faqs/). Insurance policies and investment accounts do not automatically receive the protection given to qualifying bank savings."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Keep expected expenses in mind too. School costs and annual renewals will return. Write down when they are due, then put money towards them when you can. Otherwise, you may repeatedly spend your emergency savings on bills you knew were coming."
+      },
+      {
+        "kind": "heading",
+        "text": "You are allowed to spend emergency savings"
+      },
+      {
+        "kind": "paragraph",
+        "text": "In this invented example, you put aside J$500 a week for four weeks. You now have J$2,000. An urgent J$1,500 expense arrives, leaving you with J$500 after paying it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You paid the expense without having to borrow that J$1,500."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Seeing less money in the account can be discouraging. You put it aside so you could pay for an unexpected expense. Using it for that purpose gives you no reason to feel guilty."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you later manage another four payments of J$500 into savings, you would have J$2,500, before any charges or further spending. You can rebuild at a pace you can afford. There is no need to replace everything immediately if doing so would leave another bill unpaid."
+      },
+      {
+        "kind": "heading",
+        "text": "What if there is nothing to save?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check whether anything you pay for regularly can change. Cancel a subscription you no longer use. Discuss shared household costs. If you consider extra work, subtract what it would cost you to do it before counting the earnings."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Sometimes your income simply does not meet your basic expenses. Cutting another small purchase will not solve that. You may need help with current bills before saving regularly becomes possible."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Insurance needs to fit what you can afford. It may help pay certain expenses when the insurance company approves a request under the plan's rules. Some life insurance plans include savings intended to stay untouched for years. Understand the charges and required payments first. You must be accepted for insurance; buying it is not automatic."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Keep money for urgent expenses accessible. Ask questions before agreeing to payments that could leave you struggling with everyday bills."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you would like help deciding what is affordable, [let's talk](https://www.joansonbjames.com/book). We can look at what you earn, the bills already due and what you want to save for."
+      }
+    ],
+    "sources": [
+      "Consumer Financial Protection Bureau, guide to building an emergency fund. General guidance on small starting amounts and choosing a goal based on previous unexpected expenses. Reviewed 10 December 2026. https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "Jamaica Deposit Insurance Corporation, FAQs: eligible bank deposits and institutions, and products outside the scheme. Reviewed 10 December 2026. https://www.jdic.org/faqs/"
+    ]
+  },
+  {
     "slug": "check-credit-report-jamaica",
     "topic": "salary",
     "title": "Before you apply for the loan, read your credit report.",
