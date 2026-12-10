@@ -41,9 +41,7 @@ export default function ClusterHub({
           <p className="mt-1 flex-1 text-sm text-slate-600">{line.blurb}</p>
           <span className="mt-3 text-sm font-medium text-brand">
             Understand this option{" "}
-            <span className="inline-block" aria-hidden>
-              →
-            </span>
+
           </span>
         </Link>
       ))}
