@@ -53,6 +53,12 @@ export const whatsappHelp:[string,string,string][]=[
 ];
 export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
 const INTRO='Hi, thanks for reaching out and taking this first step 😊. In order to better assist you, I’m going to ask you a few questions, is that okay?';
+const gip=(a:Record<string,string>)=>a.enquiry==='GIP';
+export const GIP_INTEREST='Guards Income Protector (GIP)';
+export const gipFields=['securityCompany','workParish','salaryDeduction','premiumReadiness'] as const;
+export function gipSummary(a:Record<string,string>){
+  return `${GIP_INTEREST}\nSecurity company: ${a.securityCompany}\nWork parish: ${a.workParish}\nSalary deduction: ${a.salaryDeduction}\nComfortable considering J$1,700 per fortnight: ${a.premiumReadiness}`;
+}
 // The order here is the order of the conversation.
 const QUESTIONS:Question[]=[
   {key:'okay',prompt:INTRO,choices:[{value:'Yes',title:'Yes, that’s fine'},{value:'No',title:'No thanks'}]},
@@ -61,13 +67,17 @@ const QUESTIONS:Question[]=[
   {key:'maritalStatus',list:true,prompt:'What is your marital status?',choices:opts(quoteMarital,quoteMarital)},
   {key:'smokingStatus',prompt:'Do you smoke?',choices:opts(quoteSmoking,['No, I don’t smoke','Yes, I smoke'])},
   {key:'employment',list:true,prompt:'Are you employed?',choices:opts(quoteEmployment,['Yes, employed','Not employed','Self employed','Retired','Student'])},
-  {key:'occupation',prompt:'What is your occupation?',check:length(2,100,'Please type your occupation.')},
+  {key:'occupation',when:a=>!gip(a),prompt:'What is your occupation?',check:length(2,100,'Please type your occupation.')},
+  {key:'securityCompany',when:gip,prompt:'Which security company do you currently work with? If you are between jobs, please say so.',check:length(2,100,'Please send the security company’s name, or say that you are between jobs.')},
+  {key:'workParish',when:gip,prompt:'Which parish do you work in?',check:length(2,100,'Please send the parish where you work.')},
+  {key:'salaryDeduction',when:gip,prompt:'Can your employer arrange salary deductions for insurance?',choices:opts(['Yes','No','Not sure'],['Yes','No','Not sure'])},
+  {key:'premiumReadiness',when:gip,prompt:'GIP plans start at J$1,700 per fortnight. Are you comfortable considering that cost? Benefits depend on the plan selected.',choices:opts(['Yes','Need more details','Not at the moment'],['Yes','Need more details','Not at the moment'])},
   {key:'payerName',when:needsPayer,prompt:'Because you’re a student or not employed, I also need some details for the person who would pay for the cover. They must be 18 or older.\n\nWhat is the payer’s full name?',check:length(2,100,'Please send the payer’s full name.')},
   {key:'payerDateOfBirth',when:needsPayer,prompt:'What is the payer’s date of birth? Please send it as DD/MM/YYYY.',check:t=>birthDate(t,18)},
   {key:'payerEmployment',when:needsPayer,prompt:'Is the payer employed?',choices:opts(quotePayerEmployment,['Employed','Self employed','Retired'])},
   {key:'payerOccupation',when:needsPayer,prompt:'What is the payer’s occupation?',check:length(2,100,'Please type the payer’s occupation.')},
   {key:'payerPhone',when:needsPayer,prompt:'What is the payer’s phone number? Include the area code.',check:t=>/^[+\d\s()-]+$/.test(t)&&t.replace(/\D/g,'').length>=7&&t.replace(/\D/g,'').length<=15?t:{error:'Please send a phone number with the area code, for example 876 555 0100.'}},
-  {key:'interest',list:true,prompt:'What would you like help with?',choices:whatsappHelp.map(([title,description,product])=>({value:`${title} (${product})`,title,description}))},
+  {key:'interest',when:a=>!gip(a),list:true,prompt:'What would you like help with?',choices:whatsappHelp.map(([title,description,product])=>({value:`${title} (${product})`,title,description}))},
 ];
 
 function nextQuestion(a:Record<string,string>){return QUESTIONS.find(q=>(q.when?.(a)??true)&&!(q.key in a));}
@@ -106,11 +116,19 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   const text=(input.text??'').trim(),idle=previous?now-previous.updatedAt:Infinity;
   const seen=previous?.seen??[];
   const start=():FlowResult=>{
-    return {session:{step:'questions',answers:source(input.referral),updatedAt:now,seen},replies:[ask(QUESTIONS[0])]};
+    const isGip=/\bGIP\b|guards income protector/i.test(text+' '+(input.referral?.headline??''));
+    const answers={...source(input.referral),...(isGip?{enquiry:'GIP',occupation:'Security guard',interest:GIP_INTEREST}:{})};
+    return {session:{step:'questions',answers,updatedAt:now,seen},replies:[isGip?{...ask(QUESTIONS[0]),body:'Thanks for your interest in the Guards Income Protector. May I ask a few questions so Joanson can help with the plan details and options?'}:ask(QUESTIONS[0])]};
   };
   // A first message, a conversation left for a week, or a finished one after a month starts the questions.
   if(!previous||(previous.step==='questions'?idle>7*DAY:idle>30*DAY))return start();
-  if(/^(restart|start over)$/i.test(text))return start();
+  if(/^(restart|start over)$/i.test(text)){
+    const restarted=start();
+    if(gip(previous.answers))return handle(null,{text:'GIP',referral:input.referral},now);
+    return restarted;
+  }
+  // An explicit new GIP enquiry can switch a general questionnaire, but never interrupts a human handoff.
+  if(previous.step==='questions'&&!gip(previous.answers)&&/\bGIP\b|guards income protector/i.test(text))return start();
   if(/^(agent|human|talk to joanson)$/i.test(text))return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[handoff]};
   // While Joanson is handling a chat, or after the questions are done, the assistant stays quiet.
   if(previous.step!=='questions')return {session:{...previous,updatedAt:now},replies:[]};

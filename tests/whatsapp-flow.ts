@@ -60,4 +60,12 @@ session=null;type('Hi, I saw your ad',{sourceType:'ad',headline:'Protect your fa
 const declined=parseWhatsAppLead(lead!,'18765550100',randomUUID(),today,'Keisha B');
 assert.deepEqual({...declined,requestId:''},{entry:'WhatsApp lead',requestId:'',declined:'Yes',name:'Keisha B',whatsapp:'+18765550100',cameFrom:'Facebook or Instagram ad',adOrPost:'Protect your family',sourceUrl:'https://fb.me/abc'});
 assert.equal(parseWhatsAppLead({declined:'Yes'},'18765550100',randomUUID(),today)!.name,'','no profile name is fine');
-console.log('WhatsApp flow passed: opening question (yes, no, typed or tapped, and a no still saved as a lead), marital and smoker questions, ad source, payer questions for students, date and payer-age checks, restart, agent, Joanson replying, expiry and WhatsApp size limits.');
+// GIP advert starts its own questionnaire and persists every specialist answer in the existing Help with column.
+session=null;type('Hi, I am a security and I am interested in the GIP',{sourceType:'ad',headline:'Guards Income Protector',sourceUrl:'https://fb.me/gip'});
+assert.match(body(),/Guards Income Protector/);pick('Yes, that’s fine');type('GIP Test');type('14/02/1991');pick('Married');pick('No, I don’t smoke');pick('Yes, employed');
+assert.match(body(),/security company/);type('Example Security');type('Kingston');pick('Not sure');pick('Need more details');
+assert.equal(session!.step,'done');saved=parseWhatsAppLead(lead!,'18765550100',randomUUID(),today) as Record<string,unknown>|null;
+assert.ok(saved);assert.match(String(saved!.interest),/Example Security/);assert.match(String(saved!.interest),/Work parish: Kingston/);assert.match(String(saved!.interest),/Salary deduction: Not sure/);assert.match(String(saved!.interest),/Need more details/);assert.equal(saved!.adOrPost,'Guards Income Protector');
+assert.equal(parseWhatsAppLead({...lead!,securityCompany:''},'18765550100',randomUUID(),today),null);
+session=null;type('hello',{sourceType:'ad',headline:'Guards Income Protector'});assert.match(body(),/Guards Income Protector/);type('restart');assert.match(body(),/Guards Income Protector/);type('agent');type('GIP');assert.equal(last.length,0,'does not interrupt a human handoff');
+console.log('WhatsApp flow passed, including GIP routing, complete answer persistence, referral routing, restart, human handoff and message limits.');
