@@ -90,7 +90,7 @@ export default function SiteNav() {
           <li><Link href="/contact" aria-current={pathname === "/contact" ? "page" : undefined} onClick={close}>Contact</Link></li>
           <li><Link href="/about" aria-current={pathname === "/about" ? "page" : undefined} onClick={close}>About Joanson</Link></li>
         </ul>
-        <Link href="/book" className="nav-book" onClick={close}>Start a conversation <span aria-hidden>↗</span></Link>
+        <Link href="/book" className="nav-book" onClick={close}>Start a conversation </Link>
       </nav>
     </div>
   );

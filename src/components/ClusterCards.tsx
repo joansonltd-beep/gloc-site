@@ -34,7 +34,7 @@ export default function ClusterCards({
             </div>
             <h3>{framing[c.key]?.title ?? c.title}</h3>
             <p>{framing[c.key]?.body ?? c.intent}</p>
-            <span className="planning-card-link">Let’s work through the options <span aria-hidden>→</span></span>
+            <span className="planning-card-link">Let’s work through the options </span>
           </Link>
         ))}
       </div>

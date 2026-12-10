@@ -66,7 +66,7 @@ export default async function ContactPage() {
         ))}
       </div>
       <Link href="/book" className="button-primary">
-        Start a conversation <span aria-hidden>↗</span>
+        Start a conversation
       </Link>
     </div>
   );

@@ -19,7 +19,7 @@ export default async function BusinessPage() {
   return (
     <ClusterHub cluster={cluster} lines={lines}>
       <div className="flex flex-wrap gap-x-6 gap-y-2">
-        <Link className="button-text" href="/tools#group-benefits">Group benefits enquiry <span aria-hidden>→</span></Link>
+        <Link className="button-text" href="/tools#group-benefits">Group benefits enquiry </Link>
       </div>
     </ClusterHub>
   );

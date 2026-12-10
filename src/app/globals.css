@@ -93,7 +93,7 @@ html[data-joanson-intro-pending]::before { content: ""; position: fixed; inset: 
   --color-flame: #c5544b;
   --color-sun: #edf1ef;
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-mono: Arial, Helvetica, sans-serif;
 }
 :root {
   --paper: #f8f9fc;
@@ -166,7 +166,7 @@ textarea {
 }
 .site-shell :where(h1, h2, h3, h4) {
   font-family: var(--font-public-heading), Arial, sans-serif;
-  letter-spacing: normal;
+  letter-spacing:normal;
 }
 .site-header {
   position: sticky;
@@ -282,7 +282,7 @@ textarea {
   transform: translateX(-50%);
   border-top: 3px solid var(--color-brand);
   background: white;
-  box-shadow: 0 12px 32px #20242b22;
+
 }
 .site-nav-group p {
   margin-bottom: 6px;
@@ -793,7 +793,7 @@ textarea {
     padding: 25px 30px;
     background: #f8f9fc;
     border-bottom: 1px solid #c5dce7;
-    box-shadow: 0 20px 30px #20242b10;
+
   }
   .site-nav.is-open {
     display: flex;
@@ -831,7 +831,7 @@ textarea {
     transform: none;
     border-top: 0;
     border-left: 2px solid var(--line);
-    box-shadow: none;
+
   }
 }
 @media (max-width: 900px) {
@@ -1068,7 +1068,7 @@ textarea {
   line-height: 1.65;
 }
 .site-shell .site-main :is(h1,h2,h3,h4,p,li,dt,dd,summary,label,legend,small,output,a,button,span):not(.home-hero, .home-hero *, .home-invitation, .home-invitation *) { color: #000; }
-.site-shell .site-main :is(h1,h2,h3,h4):not(.home-hero *, .home-invitation *) { font-family: Arial, Helvetica, sans-serif; font-weight: 600; letter-spacing: normal; line-height: 1.25; }
+.site-shell .site-main :is(h1,h2,h3,h4):not(.home-hero *, .home-invitation *) { font-family: Arial, Helvetica, sans-serif; font-weight: 600; letter-spacing:normal; line-height: 1.25; }
 .site-shell .site-main h1:not(.home-hero *, .home-invitation *) { font-size: 30px; }
 .site-shell .site-main h2:not(.home-hero *, .home-invitation *) { font-size: 24px; }
 .site-shell .site-main h3:not(.home-hero *, .home-invitation *) { font-size: 19px; }
@@ -1306,31 +1306,31 @@ html:has(.welcome-intro) { overflow:hidden; }
 .gip-enrollment-layout{max-width:960px;margin:0 auto}
 .gip-welcoming-form{font-family:Arial,Helvetica,sans-serif;font-size:15px;padding:20px 0 100px}
 .gip-welcoming-form>header{border-top:4px solid #e97634;border-bottom:1px solid #dedede;padding:28px 0 24px;margin-bottom:36px}
-.site-shell .site-main .gip-welcoming-form h1{font-size:clamp(27px,3vw,36px);letter-spacing:-.7px;line-height:1.15;margin:0 0 18px}
+.site-shell .site-main .gip-welcoming-form h1{font-size:clamp(27px,3vw,36px);letter-spacing:normal;line-height:1.15;margin:0 0 18px}
 .gip-welcoming-form>header p{max-width:720px}
-.gip-welcoming-form .gip-section{border:1px solid #d4d9d6;border-radius:10px;padding:26px 28px 30px;margin:30px 0;background:#fff}
-.gip-welcoming-form .gip-section legend{font-size:19px;font-weight:600;padding:0 10px;letter-spacing:-.25px}
+.gip-welcoming-form .gip-section{border:1px solid #d4d9d6;border-radius:2px;padding:26px 28px 30px;margin:30px 0;background:#fff}
+.gip-welcoming-form .gip-section legend{font-size:19px;font-weight:600;padding:0 10px;letter-spacing:normal;}
 .gip-welcoming-form .gip-grid{gap:22px 24px}
 .gip-welcoming-form .gip-grid label{font-size:14px;font-weight:600;gap:9px;line-height:1.45}
-.gip-welcoming-form .gip-grid :is(input,select,textarea){border:1px solid #aeb7b1;border-radius:5px;padding:12px 13px;font:400 16px/1.4 Arial,Helvetica,sans-serif;min-height:48px;transition:border-color .15s}
+.gip-welcoming-form .gip-grid :is(input,select,textarea){border:1px solid #aeb7b1;border-radius:2px;padding:12px 13px;font:400 16px/1.4 Arial,Helvetica,sans-serif;min-height:48px;transition:border-color .15s}
 .gip-welcoming-form .gip-grid :is(input,select,textarea):hover{border-color:#52665b}
 .gip-welcoming-form .gip-grid label>span{font-weight:400}
-.gip-welcoming-form .gip-check{padding:16px 18px;border:1px solid #d4d9d6;border-radius:6px;font-size:14px}
+.gip-welcoming-form .gip-check{padding:16px 18px;border:1px solid #d4d9d6;border-radius:2px;font-size:14px}
 .gip-welcoming-form .gip-total{padding:16px 18px;border-left:3px solid #087647;font-size:16px;line-height:1.5}
-.gip-welcoming-form .gip-health-choice button{border-radius:5px;min-height:48px}
+.gip-welcoming-form .gip-health-choice button{border-radius:2px;min-height:48px}
 .gip-welcoming-form .gip-health-choice button[aria-pressed=true]{background:#155d43;border-color:#155d43}
-.gip-welcoming-form .gip-actions .button-text{border:1px solid #aeb7b1;border-radius:5px;padding:10px 16px;min-height:44px}
-.gip-welcoming-form>button[type=submit]{border-radius:5px;background:#155d43;color:#fff;min-height:52px;padding:14px 28px}
+.gip-welcoming-form .gip-actions .button-text{border:1px solid #aeb7b1;border-radius:2px;padding:10px 16px;min-height:44px}
+.gip-welcoming-form>button[type=submit]{border-radius:2px;background:#155d43;color:#fff;min-height:52px;padding:14px 28px}
 @media(max-width:640px){.gip-welcoming-form>header{padding:22px 0}.gip-welcoming-form .gip-section{padding:20px 16px 24px;margin:24px 0}.gip-welcoming-form .gip-grid{gap:20px}.gip-welcoming-form>button[type=submit]{width:100%}}
 
 /* A more distinctive, editorial opening for the GIP application. */
 .gip-enrollment-layout{max-width:1100px}
 .gip-welcoming-form{max-width:none;counter-reset:gip-section}
 .gip-welcoming-form>header{display:grid;grid-template-columns:1.25fr 1fr;gap:42px;background:#fff;border:0;border-bottom:2px solid #111;padding:12px 0 38px;margin-bottom:42px}
-.site-shell .site-main .gip-welcoming-form h1{font-size:clamp(40px,5vw,64px);line-height:1.03;letter-spacing:-2px;font-weight:700;margin-bottom:20px}
+.site-shell .site-main .gip-welcoming-form h1{font-size:clamp(40px,5vw,64px);line-height:1.03;letter-spacing:normal;font-weight:700;margin-bottom:20px}
 .gip-welcoming-form .gip-program-name{font-weight:700;font-size:18px;margin:0 0 14px;border-left:4px solid #e97634;padding-left:12px}
 .gip-intro-guide{align-self:stretch;background:#fce9dc;border-top:6px solid #e97634;padding:30px 28px;display:flex;flex-direction:column;justify-content:center}
-.gip-guide-title{font-size:20px;font-weight:700;letter-spacing:-.4px}
+.gip-guide-title{font-size:20px;font-weight:700;letter-spacing:normal;}
 .gip-intro-guide ol{list-style:none;margin:24px 0 0;padding:0}
 .gip-intro-guide li{display:flex;gap:16px;padding:16px 0;border-top:1px solid #d8b8a1;font-size:16px;font-weight:600}
 .gip-intro-guide li>span{font-size:13px;padding-top:3px;font-weight:400}
@@ -1343,4 +1343,4 @@ html:has(.welcome-intro) { overflow:hidden; }
 .gip-welcoming-form .gip-grid :is(input,select,textarea):focus{border-color:#155d43}
 .gip-welcoming-form .gip-total{background:#edf5f0;border-left:4px solid #155d43;padding:18px 20px}
 .gip-welcoming-form>.gip-total{font-size:19px;padding:24px}
-@media(max-width:700px){.gip-welcoming-form>header{grid-template-columns:1fr;gap:24px;padding:10px 0 28px}.gip-intro-guide{padding:22px}.gip-intro-guide li{padding:12px 0}.gip-welcoming-form .gip-section{padding:22px 16px}.gip-welcoming-form .gip-section legend{font-size:18px;max-width:100%;line-height:1.3}.site-shell .site-main .gip-welcoming-form h1{font-size:44px;letter-spacing:-1.5px}}
+@media(max-width:700px){.gip-welcoming-form>header{grid-template-columns:1fr;gap:24px;padding:10px 0 28px}.gip-intro-guide{padding:22px}.gip-intro-guide li{padding:12px 0}.gip-welcoming-form .gip-section{padding:22px 16px}.gip-welcoming-form .gip-section legend{font-size:18px;max-width:100%;line-height:1.3}.site-shell .site-main .gip-welcoming-form h1{font-size:44px;letter-spacing:normal;}}

@@ -72,7 +72,7 @@ export default function NeedsRouter() {
                   {card.subtitle}
                 </span>
                 <span className="mt-3 text-sm font-medium text-accent-dark">
-                  Answer three questions →
+                  Answer three questions
                 </span>
               </button>
             ) : (
@@ -192,7 +192,7 @@ function Results({
                 href={r.href}
                 className="shrink-0 text-sm font-medium text-brand-light hover:underline"
               >
-                Learn more →
+                Learn more
               </Link>
             </div>
             <p className="mt-1 text-sm text-slate-600">{r.why}</p>

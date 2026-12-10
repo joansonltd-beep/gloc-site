@@ -10,9 +10,7 @@ import Link from "next/link";
 import Script from "next/script";
 const GOOGLE_ADS_ID="AW-18282133568";
 import { buildWhatsAppLink } from "@/config/site";
-import WhatsAppFloat from "@/components/WhatsAppFloat";
 import SocialLinks from "@/components/SocialLinks";
-import MobileCtaBar from "@/components/MobileCtaBar";
 import SiteNav from "@/components/SiteNav";
 import { SiteSettingsProvider } from "@/components/SiteSettingsProvider";
 import { getSiteSettings } from "@/lib/siteData";
@@ -141,8 +139,6 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
           </div>
         </footer>
         <WhatsAppAttribution number={settings.whatsappNumber} />
-        <WhatsAppFloat />
-        <MobileCtaBar />
       </div>
     </SiteSettingsProvider>
   );

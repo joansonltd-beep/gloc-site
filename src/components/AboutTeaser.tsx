@@ -38,7 +38,7 @@ export default function AboutTeaser({
           href="/about"
           className="mt-4 inline-block text-sm font-semibold text-brand hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
         >
-          Read the full story →
+          Read the full story
         </Link>
       </div>
     </section>

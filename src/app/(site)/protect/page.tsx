@@ -17,8 +17,8 @@ export default async function ProtectPage() {
   return (
     <ClusterHub cluster={cluster} lines={lines} linkLines>
       <div className="flex flex-wrap gap-x-6 gap-y-2">
-        <Link className="button-text" href="/tools#life-insurance">Life insurance needs calculator <span aria-hidden>→</span></Link>
-        <Link className="button-text" href="/tools#critical-illness">Critical illness cost explorer <span aria-hidden>→</span></Link>
+        <Link className="button-text" href="/tools#life-insurance">Life insurance needs calculator </Link>
+        <Link className="button-text" href="/tools#critical-illness">Critical illness cost explorer </Link>
         <ConsultationLink />
       </div>
     </ClusterHub>

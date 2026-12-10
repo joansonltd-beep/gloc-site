@@ -70,7 +70,7 @@ export default function Hero({ headline, description }: { headline: string; desc
                     <option value="/business">Benefits for my team</option>
                   </select>
                 </label>
-                <button className="hero-slide-link" type="submit">Let’s go <span aria-hidden>→</span></button>
+                <button className="hero-slide-link" type="submit">Let’s go </button>
               </form>
               <p className="hero-guidance-note">The conversation costs you nothing. You decide what to do.</p>
             </>
@@ -90,14 +90,14 @@ export default function Hero({ headline, description }: { headline: string; desc
                     {coverageGoals.map(goal => <option key={goal} value={goal}>{goalLabels[goal]}</option>)}
                   </select>
                 </label>
-                <button type="submit" className="hero-slide-link">Let&apos;s go <span aria-hidden>→</span></button>
+                <button type="submit" className="hero-slide-link">Let&apos;s go </button>
               </form>
             </>
           ) : (
             <>
               <h2>{slide.heading ?? slide.label}</h2>
               <p className="hero-description">{slide.description ?? description}</p>
-              <Link href={slide.href ?? "/protect"} className="hero-slide-link">{slide.action} <span aria-hidden>→</span></Link>
+              <Link href={slide.href ?? "/protect"} className="hero-slide-link">{slide.action} </Link>
             </>
           )}
         </div>

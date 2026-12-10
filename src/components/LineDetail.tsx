@@ -25,11 +25,11 @@ export default function LineDetail({clusterKey,slug}:{clusterKey:ClusterKey;slug
   {["health","critical-illness"].includes(slug)&&<GuardIncomeProtector/>}
   <section className="insurance-guide"><h2>Before choosing a plan</h2><ul className="list-disc space-y-3 pl-5">{guide.checks.map(point=><li key={point}>{point}</li>)}</ul></section>
   <div className="flex flex-wrap gap-x-8 gap-y-4">
-  {tool&&<Link className="button-text" href={`/tools#${tool[0]}`}>{tool[1]} <span aria-hidden>→</span></Link>}
+  {tool&&<Link className="button-text" href={`/tools#${tool[0]}`}>{tool[1]} </Link>}
   {tool&&slug!=='group-employee-benefits'&&<ConsultationLink />}
-  {slug==='life-insurance'&&<Link className="button-text" href="/tools#term-insurance">Term insurance enquiry <span aria-hidden>→</span></Link>}
+  {slug==='life-insurance'&&<Link className="button-text" href="/tools#term-insurance">Term insurance enquiry </Link>}
   </div>
-  <section className="max-w-3xl"><h2 className="text-2xl font-semibold text-brand">Your questions</h2>{(SERVICE_FAQS[slug]||[]).map(faq=><details key={faq.question} className="border-b border-slate-200 py-4"><summary className="cursor-pointer font-semibold text-brand">{faq.question}</summary><p className="mt-3 leading-relaxed text-slate-600">{faq.answer}</p>{faq.links&&<p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">{faq.links.map(l=><Link key={l.href} className="button-text" href={l.href}>{l.label} <span aria-hidden>→</span></Link>)}</p>}</details>)}</section>
+  <section className="max-w-3xl"><h2 className="text-2xl font-semibold text-brand">Your questions</h2>{(SERVICE_FAQS[slug]||[]).map(faq=><details key={faq.question} className="border-b border-slate-200 py-4"><summary className="cursor-pointer font-semibold text-brand">{faq.question}</summary><p className="mt-3 leading-relaxed text-slate-600">{faq.answer}</p>{faq.links&&<p className="mt-3 flex flex-wrap gap-x-6 gap-y-2">{faq.links.map(l=><Link key={l.href} className="button-text" href={l.href}>{l.label} </Link>)}</p>}</details>)}</section>
   <section className="bg-brand-dark p-6 text-white sm:p-8"><h2 className="text-2xl font-semibold">Talk through your options</h2><p className="mt-3 max-w-2xl leading-relaxed">Bring your questions about {detail.title.toLowerCase()}. Let’s look at the differences and work through what to check before choosing insurance.</p><Link href="/book" className="button-gold mt-5">Start a conversation</Link></section>
  </div>;
 }

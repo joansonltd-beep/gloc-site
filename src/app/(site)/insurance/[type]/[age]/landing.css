@@ -13,7 +13,7 @@
 .landing-hero-copy { position:relative; padding-block:88px; z-index:1; }
 .site-shell .site-main .insurance-landing .landing-hero :is(h1,p,a) { color:#fff; }
 .site-shell .site-main .insurance-landing .landing-hero-copy>p:not(.landing-label) { max-width:690px; font-size:18px; line-height:28px; }
-.site-shell .site-main .insurance-landing .landing-label { font-family:"Barlow Semi Condensed",Arial,sans-serif; text-transform:uppercase; font-size:14px; letter-spacing:.07em; color:#596171; }
+.site-shell .site-main .insurance-landing .landing-label { font-family:"Barlow Semi Condensed",Arial,sans-serif; text-transform:none; font-size:14px; letter-spacing:normal; color:#596171; }
 .landing-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
 .site-shell .site-main .insurance-landing .landing-button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:12px 23px; border:1px solid transparent; font-family:inherit; font-size:16px; font-weight:600; line-height:1.35; text-decoration:none; border-radius:0; cursor:pointer; }
 .site-shell .site-main .insurance-landing .landing-primary { background:#006740; color:#fff; border-color:#006740; }

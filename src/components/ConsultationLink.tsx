@@ -5,7 +5,7 @@ import Link from "next/link";
 export default function ConsultationLink({ withNote = false }: { withNote?: boolean }) {
   const link = (
     <Link className="button-text" href="/book">
-      Start a conversation <span aria-hidden>→</span>
+      Start a conversation
     </Link>
   );
   if (!withNote) return link;

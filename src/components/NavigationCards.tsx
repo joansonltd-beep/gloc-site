@@ -11,7 +11,7 @@ export default function NavigationCards({ menu }: { menu: keyof typeof siteMenus
             {links.map(([label, href]) => (
               <li key={href}>
                 <Link href={href} className="flex h-full items-center justify-between gap-4 border border-slate-200 bg-white p-5 font-semibold text-brand hover:bg-slate-100 hover:underline">
-                  {label} <span aria-hidden>→</span>
+                  {label}
                 </Link>
               </li>
             ))}

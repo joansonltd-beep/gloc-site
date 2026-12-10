@@ -17,8 +17,8 @@ export default async function GrowPage() {
   return (
     <ClusterHub cluster={cluster} lines={lines}>
       <div className="flex flex-wrap gap-x-6 gap-y-2">
-        <Link className="button-text" href="/tools#retirement">Retirement savings calculator <span aria-hidden>→</span></Link>
-        <Link className="button-text" href="/tools#investment">Savings and investment projector <span aria-hidden>→</span></Link>
+        <Link className="button-text" href="/tools#retirement">Retirement savings calculator </Link>
+        <Link className="button-text" href="/tools#investment">Savings and investment projector </Link>
         <ConsultationLink />
       </div>
     </ClusterHub>
