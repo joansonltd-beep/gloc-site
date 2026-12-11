@@ -129,3 +129,8 @@ the first time a lead arrives.
   with that person for 30 days. A conversation left half finished for a week
   starts again from the first question.
 - Answers are removed from the progress file once the questions are finished.
+- Incoming messages and assistant replies are retained in private Vercel Blob
+  storage and shown at `/dashboard/whatsapp`, protected by the dashboard login.
+  This transcript begins when inbox logging is deployed; it cannot recover
+  older messages. Media message types, captions and Meta media IDs are logged,
+  but the media files themselves are not copied into the dashboard.

@@ -97,8 +97,14 @@ export default function PrivacyPage() {
       <section className="space-y-3 text-slate-700">
         <h2 className="text-xl font-semibold text-brand">WhatsApp</h2>
         <p>
-          If you choose to message on WhatsApp, your conversation is handled by
-          WhatsApp under its own terms and privacy policy.
+          If you message the website’s WhatsApp assistant, WhatsApp handles
+          delivery under its own terms and privacy policy. The website stores
+          the message text, message type and time, your WhatsApp number and
+          profile name in a private dashboard so Joanson can review the
+          conversation and respond to your enquiry. For media messages, the
+          website stores the message type, caption and WhatsApp media reference;
+          it does not copy the media file into the dashboard. The conversation
+          history is retained in the private dashboard until it is removed.
         </p>
       </section>
 

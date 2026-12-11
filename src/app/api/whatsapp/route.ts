@@ -6,6 +6,7 @@ import {handle,joansonReplied,type Incoming,type Session,type FlowResult} from '
 import {parseWhatsAppLead} from '@/lib/whatsapp/lead';
 import {saveWhatsAppLead} from '@/lib/whatsapp/lead-sheet';
 import {reportSendFailure} from '@/lib/whatsapp/health';
+import {appendWhatsAppMessage} from '@/lib/whatsapp/inbox';
 import {readDocument,writeDocument,Conflict} from '@/lib/dashboard/storage';
 
 export async function GET(request:Request){
@@ -15,7 +16,7 @@ export async function GET(request:Request){
   return new Response(params.get('hub.challenge')??'',{status:200});
 }
 
-type WaMessage={from?:string;to?:string;id?:string;type?:string;text?:{body?:string};interactive?:{button_reply?:{id?:string};list_reply?:{id?:string}};button?:{text?:string};referral?:{source_type?:string;headline?:string;source_url?:string}};
+type WaMessage={from?:string;to?:string;id?:string;timestamp?:string;type?:string;text?:{body?:string};interactive?:{button_reply?:{id?:string;title?:string};list_reply?:{id?:string;title?:string}};button?:{text?:string};image?:{id?:string;caption?:string};video?:{id?:string;caption?:string};audio?:{id?:string};document?:{id?:string;caption?:string;filename?:string};sticker?:{id?:string};location?:{latitude?:number;longitude?:number;name?:string;address?:string};referral?:{source_type?:string;headline?:string;source_url?:string}};
 
 function incoming(message:WaMessage):Incoming|null{
   const referral=message.referral?{sourceType:message.referral.source_type,headline:message.referral.headline,sourceUrl:message.referral.source_url}:undefined;
@@ -24,6 +25,18 @@ function incoming(message:WaMessage):Incoming|null{
   if(message.type==='button')return {text:message.button?.text??'',referral};
   return null;
 }
+
+function messageContent(message:WaMessage){
+  if(message.type==='text')return {content:message.text?.body??''};
+  if(message.type==='interactive')return {content:message.interactive?.button_reply?.title??message.interactive?.list_reply?.title??message.interactive?.button_reply?.id??message.interactive?.list_reply?.id??'Interactive reply'};
+  if(message.type==='button')return {content:message.button?.text??'Button reply'};
+  const media=message.image??message.video??message.audio??message.document??message.sticker;
+  const caption=message.image?.caption??message.video?.caption??message.document?.caption;
+  if(media)return {content:caption||`[${message.type??'Media'} message]`,mediaId:media.id};
+  if(message.type==='location')return {content:[message.location?.name,message.location?.address,message.location?.latitude,message.location?.longitude].filter(v=>v!==undefined&&v!==null&&v!=='').join(' · ')||'[Location shared]'};
+  return {content:`[${message.type??'Unsupported'} message]`};
+}
+function messageTime(timestamp?:string){const value=Number(timestamp);return Number.isFinite(value)&&value>0?new Date(value*1000).toISOString():new Date().toISOString();}
 
 // One private file per conversation, named by a hash so phone numbers don't appear in paths.
 const sessionPath=(waId:string)=>`whatsapp/sessions/${createHash('sha256').update(waId).digest('hex')}.json`;
@@ -38,7 +51,7 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,p
     else result=handle(previous,input);
     const session={...result.session,seen:[...(previous?.seen??[]),messageId].slice(-20)};
     try{await writeDocument(path,session,etag);}catch(e){if(e instanceof Conflict)continue;throw e;}
-    try{await sendReplies(waId,result.replies);}
+    try{await sendReplies(waId,result.replies,async sent=>{try{await appendWhatsAppMessage({waId,id:sent.id,type:sent.type,content:sent.content,direction:'outbound',at:sent.at});}catch{console.error('[whatsapp] outgoing transcript could not be saved');}});}
     catch(error){
       const reason=error instanceof Error?error.message.replace(/^WhatsApp send failed: /,'').slice(0,200):'unknown';
       console.error('[whatsapp] reply not sent:',reason);
@@ -76,11 +89,16 @@ export async function POST(request:Request){
     // With coexistence, Meta copies messages Joanson sends from the Business app; the assistant then steps back for that chat.
     for(const echo of value.message_echoes??[]){
       if(!echo.to)continue;
+      try{const content=messageContent(echo);await appendWhatsAppMessage({waId:echo.to,id:echo.id,type:echo.type??'unknown',content:content.content,mediaId:content.mediaId,direction:'outbound',at:messageTime(echo.timestamp)});}catch(error){console.error('[whatsapp] outgoing transcript could not be saved:',error instanceof Error?error.message.slice(0,120):'unknown');}
       try{await stepBack(echo.to);}catch(error){console.error('[whatsapp] could not pause assistant:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
     for(const message of value.messages??[]){
       if(!message.from||!message.id)continue;
-      try{await processMessage(message.from,message.id,incoming(message),value.contacts?.find(c=>c.wa_id===message.from)?.profile?.name??'');}
+      const profileName=value.contacts?.find(c=>c.wa_id===message.from)?.profile?.name??'';
+      const content=messageContent(message);
+      try{await appendWhatsAppMessage({waId:message.from,id:message.id,type:message.type??'unknown',content:content.content,mediaId:content.mediaId,direction:'inbound',at:messageTime(message.timestamp),profileName});}
+      catch(error){console.error('[whatsapp] inbound transcript could not be saved:',error instanceof Error?error.message.slice(0,120):'unknown');}
+      try{await processMessage(message.from,message.id,incoming(message),profileName);}
       catch(error){console.error('[whatsapp] message not handled:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
   }

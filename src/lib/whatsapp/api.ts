@@ -34,11 +34,14 @@ export async function graphError(response:Response){
   return `Meta error ${e?.code??response.status}${e?.message?`: ${e.message.slice(0,160)}`:''}`;
 }
 
-export async function sendReplies(to:string,replies:Reply[]){
+export async function sendReplies(to:string,replies:Reply[],onSent?:(message:{id?:string;type:string;content:string;at:string})=>Promise<void>){
   const config=whatsappConfig();
   if(!config)throw Error('WhatsApp not configured');
   for(const reply of replies){
     const response=await fetch(`https://graph.facebook.com/${config.version}/${config.phoneNumberId}/messages`,{method:'POST',headers:{Authorization:`Bearer ${config.accessToken}`,'Content-Type':'application/json'},body:JSON.stringify(payload(to,reply)),signal:AbortSignal.timeout(10000)});
     if(!response.ok)throw Error(`WhatsApp send failed: ${await graphError(response)}`);
+    const result=await response.json().catch(()=>null) as {messages?:{id?:string}[]}|null;
+    const content=reply.kind==='text'?reply.body:reply.kind==='buttons'?`${reply.body}\n${reply.buttons.map(button=>button.title).join(' · ')}`:`${reply.body}\n${reply.rows.map(row=>row.title).join(' · ')}`;
+    await onSent?.({id:result?.messages?.[0]?.id,type:reply.kind,content,at:new Date().toISOString()});
   }
 }
