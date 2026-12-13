@@ -67,7 +67,7 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,p
       const acknowledge=inboxSaved&&!declineContact(input?.text??'')&&
         (!previous||previous.step==='questions'||Date.now()-previous.updatedAt>30*86400000);
       result={session:{step:'handoff',answers:previous?.answers??{},updatedAt:Date.now(),seen:previous?.seen??[]},
-        replies:acknowledge?[{kind:'text',body:'Thanks for your message! Joanson has received your form and will be in touch shortly.'}]:[]};
+        replies:acknowledge?[{kind:'text',body:'Thank you for submitting your form! We’ll reach out to you from our office number, 876-210-9898, to book a time to discuss the next steps. Feel free to save 876-210-9898 as Joanson The Advisor.'}]:[]};
     }else if(media||(waiting&&!typed)){
       // Preserve answers and never treat media, captions or button taps as a typed answer.
       const base:Session=previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]};
