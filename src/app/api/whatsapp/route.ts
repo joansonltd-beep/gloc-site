@@ -4,7 +4,7 @@ import {createHash,randomUUID} from 'node:crypto';
 import {whatsappConfig,validSignature,sendReplies} from '@/lib/whatsapp/api';
 import {handle,joansonReplied,type Incoming,type Session,type FlowResult} from '@/lib/whatsapp/flow';
 import {parseWhatsAppLead} from '@/lib/whatsapp/lead';
-import {saveWhatsAppLead} from '@/lib/whatsapp/lead-sheet';
+import {saveWhatsAppLead,saveProgress} from '@/lib/whatsapp/lead-sheet';
 import {reportSendFailure} from '@/lib/whatsapp/health';
 import {appendWhatsAppMessage} from '@/lib/whatsapp/inbox';
 import {readDocument,writeDocument,Conflict} from '@/lib/dashboard/storage';
@@ -53,10 +53,10 @@ function declineContact(body:string){
   return /\b(?:do not|don['’]t|never)\s+(?:contact|call|message|text|whatsapp|reach out)|\b(?:opt[ -]?out|unsubscribe|stop contacting)\b|^\s*stop[.!]?\s*$|^.*(?:contact me|follow[ -]?up|whatsapp permission|consent).*:\s*no\b/im.test(body);
 }
 
-async function processMessage(waId:string,messageId:string,input:Incoming|null,profileName='',messageType?:string,inboxSaved=true){
+async function processMessage(waId:string,messageId:string,input:Incoming|null,messageType?:string,inboxSaved=true){
   const path=sessionPath(waId);
   for(let attempt=0;attempt<3;attempt++){
-    const {value:previous,etag}=await readDocument<(Session & {awaitingTypedReply?:boolean})|null>(path,null);
+    const {value:previous,etag}=await readDocument<(Session & {awaitingTypedReply?:boolean;requestId?:string;revision?:number})|null>(path,null);
     if(previous?.seen.includes(messageId))return; // Meta retried a message we already handled.
     let result:FlowResult;
     const media=messageType==='audio'||messageType==='image';
@@ -74,7 +74,10 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,p
       result={session:base,replies:base.step!=='questions'?[]:[{kind:'text',body:'I can’t process voice notes or images here. Please type your message so we can continue.'}]};
     }else if(!input)result=previous&&previous.step!=='questions'?{session:previous,replies:[]}:{session:previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]},replies:[{kind:'text',body:'Please answer by typing or tapping one of the options.'}]};
     else result=handle(previous,input);
-    const session={...result.session,awaitingTypedReply:result.session.step==='questions'&&(media||(waiting&&!typed)),seen:[...(previous?.seen??[]),messageId].slice(-20)};
+    const continuing=previous?.step==='questions';
+    const requestId=(continuing&&previous.requestId)||randomUUID();
+    const revision=(continuing?previous.revision??0:0)+1;
+    const session={...result.session,requestId,revision,awaitingTypedReply:result.session.step==='questions'&&(media||(waiting&&!typed)),seen:[...(previous?.seen??[]),messageId].slice(-20)};
     try{await writeDocument(path,session,etag);}catch(e){if(e instanceof Conflict)continue;throw e;}
     try{await sendReplies(waId,result.replies,async sent=>{try{await appendWhatsAppMessage({waId,id:sent.id,type:sent.type,content:sent.content,direction:'outbound',at:sent.at});}catch{console.error('[whatsapp] outgoing transcript could not be saved');}});}
     catch(error){
@@ -82,10 +85,14 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,p
       console.error('[whatsapp] reply not sent:',reason);
       await reportSendFailure(reason).catch(()=>console.error('[whatsapp] could not send the alert email'));
     }
+    if(session.step==='questions'&&input&&!media&&!(waiting&&!typed)){
+      try{await saveProgress(session.answers,waId,requestId,revision);}
+      catch{console.error('[whatsapp] progress not saved to sheet, next answer resends full progress');}
+    }
     if(result.lead){
       // The answers are also in the WhatsApp chat itself, so a failed save loses nothing.
-      const lead=parseWhatsAppLead(result.lead,waId,randomUUID(),new Date(),profileName);
-      try{if(!lead)throw Error('Lead rejected');await saveWhatsAppLead(lead);}
+      const lead=parseWhatsAppLead(result.lead,waId,requestId,new Date(),'');
+      try{if(!lead)throw Error('Lead rejected');await saveWhatsAppLead(lead,revision);}
       catch(error){console.error('[whatsapp] lead not saved to sheet:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
     return;
@@ -124,7 +131,7 @@ export async function POST(request:Request){
       let inboxSaved=true;
       try{await appendWhatsAppMessage({waId:message.from,id:message.id,type:message.type??'unknown',content:content.content,mediaId:content.mediaId,direction:'inbound',at:messageTime(message.timestamp),profileName});}
       catch(error){inboxSaved=false;console.error('[whatsapp] inbound transcript could not be saved:',error instanceof Error?error.message.slice(0,120):'unknown');}
-      try{await processMessage(message.from,message.id,incoming(message),profileName,message.type,inboxSaved);}
+      try{await processMessage(message.from,message.id,incoming(message),message.type,inboxSaved);}
       catch(error){console.error('[whatsapp] message not handled:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
   }
