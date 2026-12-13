@@ -123,7 +123,7 @@ function saveQuoteRequest(data) {
 function saveWhatsAppLead(data) {
   var declined=data.declined==='Yes';
   // Someone who said no to the questions is still saved: their number, WhatsApp profile name and where they came from.
-  if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.whatsapp || (!declined && (!data.name || !data.dateOfBirth || !data.employment || !data.occupation || !data.interest))) throw Error('Rejected');
+  if(!/^[0-9a-f-]{36}$/i.test(data.requestId) || !data.whatsapp || (data.partial!==true && !declined && (!data.name || !data.dateOfBirth || !data.employment || !data.occupation || !data.interest))) throw Error('Rejected');
   var book=SpreadsheetApp.openById('1PuUJ1wFUy8cfidoshdLP6NSEczBX2GdO9-nKUABnd_s');
   var headers=['Received at','Name','WhatsApp number','Date of birth','Age','Marital status','Smoker','Employment','Occupation','Help with','Payer needed','Payer name','Payer date of birth','Payer age','Payer employment','Payer occupation','Payer phone','Came from','Ad or post','Link','Status','Notes','Request ID'];
   var sheet=book.getSheetByName('WhatsApp Leads');
@@ -132,10 +132,30 @@ function saveWhatsAppLead(data) {
   if(sheet.getRange(1,6).getValue()==='Employment' && sheet.getRange(1,21).getValue()==='Request ID'){sheet.insertColumnsAfter(5,2);sheet.getRange(1,6,1,2).setValues([['Marital status','Smoker']]);}
   if(sheet.getRange(1,23).getValue()!=='Request ID') throw Error('Sheet changed');
   var last=sheet.getLastRow();
-  if(last>=2 && sheet.getRange(2,23,last-1,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
-  var row=[new Date().toISOString(),data.name,data.whatsapp,data.dateOfBirth,data.age,data.maritalStatus,data.smokingStatus,data.employment,data.occupation,data.interest,data.payerRequired,data.payerName,data.payerDateOfBirth,data.payerAge,data.payerEmployment,data.payerOccupation,data.payerPhone,data.cameFrom,data.adOrPost,data.sourceUrl,declined?'Said no to questions':'New lead',declined && data.name?'Name is from their WhatsApp profile':'',data.requestId];
+  var partial=data.partial===true, revision=data.revision;
+  var index=last<2?-1:sheet.getRange(2,23,last-1,1).getDisplayValues().findIndex(function(r){return r[0]===data.requestId;});
+  var ok={ok:true,saved:true,requestId:data.requestId};
+  if(revision!==undefined){
+    if(!Number.isSafeInteger(revision)||revision<1||!/^\+\d{7,15}$/.test(data.whatsapp))throw Error('Bad progress');
+    var header=sheet.getRange(1,24);
+    if(header.isBlank())header.setValue('Intake revision');
+    if(header.getValue()!=='Intake revision')throw Error('Check column X');
+  }else if(index>=0)return reply(ok);
+  var target=index<0?Math.max(2,last+1):index+2;
+  var row=[new Date().toISOString(),data.name,data.whatsapp,data.dateOfBirth,data.age,data.maritalStatus,data.smokingStatus,data.employment,data.occupation,data.interest,data.payerRequired,data.payerName,data.payerDateOfBirth,data.payerAge,data.payerEmployment,data.payerOccupation,data.payerPhone,data.cameFrom,data.adOrPost,data.sourceUrl,partial?'Incomplete':declined?'Said no to questions':'New lead',declined && data.name?'Name is from their WhatsApp profile':'',data.requestId];
   row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
-  sheet.getRange(Math.max(2,last+1),1,1,row.length).setValues([row]);
+  if(revision!==undefined){
+    row.push(revision);
+    if(index>=0){
+      var old=sheet.getRange(target,1,1,24).getValues()[0];
+      if(old[2]!==data.whatsapp||!old[23])throw Error('Lead mismatch');
+      if(Number(old[23])>=revision)return reply(ok);
+      if(old[20]!=='Incomplete')row[20]="'"+old[20];
+      sheet.getRange(target,2,1,20).setValues([row.slice(1,21)]);
+      sheet.getRange(target,24).setValue(revision);
+    }
+  }
+  if(index<0)sheet.getRange(target,1,1,row.length).setValues([row]);
   SpreadsheetApp.flush();
   return reply({ok:true,saved:true,requestId:data.requestId});
 }

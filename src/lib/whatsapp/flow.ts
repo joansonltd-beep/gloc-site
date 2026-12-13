@@ -52,7 +52,13 @@ export const whatsappHelp:[string,string,string][]=[
   ['Covering staff/coworkers','Group life, health or pension plans for salaried individuals','Group plans'],
 ];
 export const whatsappHelpValues=whatsappHelp.map(([title,,product])=>`${title} (${product})`);
-const INTRO='Hi, thanks for reaching out and taking this first step 😊. In order to better assist you, I’m going to ask you a few questions, is that okay?';
+const INTRO='May I ask you a few questions? If that’s okay, please reply with your first name. You can also say “No thanks.”';
+function firstName(text:string){
+  const value=text.trim().replace(/^(?:(?:yes|sure|ok(?:ay)?|hi|hello)[,! ]+)?(?:my (?:first )?name is|i am|i['’]m|it['’]s|call me)\s+/i,'').replace(/^(?:yes|sure|ok(?:ay)?)[, ]+/i,'').replace(/[.!]+$/,'').trim();
+  const first=value.split(/\s+/)[0];
+  if(!/^[\p{L}][\p{L}\p{M}'’-]{0,49}(?:\s+[\p{L}][\p{L}\p{M}'’-]{0,49}){0,2}$/u.test(value)||/^(?:y|n|yes|no|okay|ok|k|hi|hey|hello|thanks|please|sure|go|fine|yeah|yep|yup|alright|of|i|my|what|how|can|need|help|interested|insurance|health|life|gip|good|tell|call|send|why|more|price|want|stop|not|nope|nah|info|morning|thanks)$/i.test(first))return {error:'Please type your first name or say “No thanks.”'};
+  return first;
+}
 const gip=(a:Record<string,string>)=>a.enquiry==='GIP';
 export const GIP_INTEREST='Guards Income Protector (GIP)';
 export const gipFields=['securityCompany','workParish','salaryDeduction','premiumReadiness'] as const;
@@ -61,8 +67,7 @@ export function gipSummary(a:Record<string,string>){
 }
 // The order here is the order of the conversation.
 const QUESTIONS:Question[]=[
-  {key:'okay',prompt:INTRO,choices:[{value:'Yes',title:'Yes, that’s fine'},{value:'No',title:'No thanks'}]},
-  {key:'name',prompt:'What is your full name?',check:length(2,100,'Please send your full name.')},
+  {key:'name',prompt:'What’s your first name?',check:firstName},
   {key:'dateOfBirth',prompt:'What is your date of birth? Please send it as DD/MM/YYYY.',check:t=>birthDate(t,0)},
   {key:'maritalStatus',list:true,prompt:'What is your marital status?',choices:opts(quoteMarital,quoteMarital)},
   {key:'smokingStatus',prompt:'Do you smoke?',choices:opts(quoteSmoking,['No, I don’t smoke','Yes, I smoke'])},
@@ -93,10 +98,7 @@ function answer(q:Question,input:Incoming):string|{error:string}{
   if(q.choices){
     if(input.choiceId?.startsWith(q.key+':')){const c=q.choices[Number(input.choiceId.slice(q.key.length+1))];if(c)return c.value;}
     const lower=text.toLowerCase(),n=Number(text);
-    if(q.key==='okay'&&!input.choiceId){
-      if(/^(y|yes|yeah|yea|yep|yup|sure|ok|okay|k|alright|fine|go ahead|of course|no problem)\b/i.test(text))return 'Yes';
-      if(/^(n|no|nope|nah|not now|no thanks)\b/i.test(text))return 'No';
-    }
+
     const c=q.choices.find(c=>c.title.toLowerCase()===lower||c.value.toLowerCase()===lower)??(Number.isInteger(n)&&n>=1?q.choices[n-1]:undefined);
     return c?c.value:{error:'Please tap one of the options below.'};
   }
@@ -118,10 +120,12 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   const start=():FlowResult=>{
     const isGip=/\bGIP\b|guards income protector/i.test(text+' '+(input.referral?.headline??''));
     const answers={...source(input.referral),...(isGip?{enquiry:'GIP',occupation:'Security guard',interest:GIP_INTEREST}:{})};
-    return {session:{step:'questions',answers,updatedAt:now,seen},replies:[isGip?{...ask(QUESTIONS[0]),body:'Thanks for your interest in the Guards Income Protector. May I ask a few questions so Joanson can help with the plan details and options?'}:ask(QUESTIONS[0])]};
+    return {session:{step:'questions',answers,updatedAt:now,seen},replies:[{kind:'text',body:(isGip?'Thanks for your interest in the Guards Income Protector! ':'Hi, thanks for reaching out 😊 ')+INTRO}]};
   };
-  // A first message, a conversation left for a week, or a finished one after a month starts the questions.
-  if(!previous||(previous.step==='questions'?idle>7*DAY:idle>30*DAY))return start();
+  // Resume unfinished questionnaires. Only start over on an explicit restart.
+  if(/^(?:stop|unsubscribe|do not contact me|don['’]t contact me)[.! ]*$/i.test(text))
+    return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[]};
+  if(!previous||(previous.step!=='questions'&&idle>30*DAY))return start();
   if(/^(restart|start over)$/i.test(text)){
     const restarted=start();
     if(gip(previous.answers))return handle(null,{text:'GIP',referral:input.referral},now);
@@ -134,10 +138,14 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   if(previous.step!=='questions')return {session:{...previous,updatedAt:now},replies:[]};
   const answers={...previous.answers};
   const q=nextQuestion(answers)!;
+  if(q.key==='name'){
+    if(input.choiceId==='okay:1'||/^(?:n|no|nope|nah|not now|no thanks|no thank you|2)[.!, ]*$/i.test(text))
+      return {session:{step:'handoff',answers:{},updatedAt:now,seen},lead:{...answers,declined:'Yes'},replies:[handoff]};
+    if(input.choiceId==='okay:0'||/^(?:y|yes|yeah|sure|okay|ok|1|go ahead)[.! ]*$/i.test(text))
+      return {session:{...previous,updatedAt:now},replies:[ask(q)]};
+  }
   const value=answer(q,input);
   if(typeof value!=='string')return {session:{...previous,updatedAt:now},replies:[{kind:'text',body:value.error},ask(q)]};
-  // Said no to the questions: give them Joanson's numbers, step back, and still record them as a lead.
-  if(q.key==='okay'&&value==='No')return {session:{step:'handoff',answers:{},updatedAt:now,seen},lead:{...answers,declined:'Yes'},replies:[handoff]};
   answers[q.key]=value;
   const next=nextQuestion(answers);
   if(next)return {session:{...previous,answers,updatedAt:now},replies:[ask(next)]};
