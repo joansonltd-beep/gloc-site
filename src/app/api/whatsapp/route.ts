@@ -41,7 +41,19 @@ function messageTime(timestamp?:string){const value=Number(timestamp);return Num
 // One private file per conversation, named by a hash so phone numbers don't appear in paths.
 const sessionPath=(waId:string)=>`whatsapp/sessions/${createHash('sha256').update(waId).digest('hex')}.json`;
 
-async function processMessage(waId:string,messageId:string,input:Incoming|null,profileName='',messageType?:string){
+// A submitted lead form is a request for a person, not a questionnaire answer.
+function isSubmittedForm(body:string){
+  const text=body.normalize('NFKC').replace(/[*_]/g,' ').trim();
+  return /^(?:(?:hello|hi)[!,.\s]+)?i(?:'ve|’ve| have)?\s+(?:filled (?:in|out)|submitted|completed) (?:your|the) form\b/i.test(text)
+    && /^[ \t]*full name[ \t]*:[ \t]*\S/im.test(text)
+    && /^[ \t]*(?:phone number|email|what made you click this ad today\?)[ \t]*:[ \t]*\S/im.test(text);
+}
+
+function declineContact(body:string){
+  return /\b(?:do not|don['’]t|never)\s+(?:contact|call|message|text|whatsapp|reach out)|\b(?:opt[ -]?out|unsubscribe|stop contacting)\b|^\s*stop[.!]?\s*$|^.*(?:contact me|follow[ -]?up|whatsapp permission|consent).*:\s*no\b/im.test(body);
+}
+
+async function processMessage(waId:string,messageId:string,input:Incoming|null,profileName='',messageType?:string,inboxSaved=true){
   const path=sessionPath(waId);
   for(let attempt=0;attempt<3;attempt++){
     const {value:previous,etag}=await readDocument<(Session & {awaitingTypedReply?:boolean})|null>(path,null);
@@ -50,7 +62,13 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,p
     const media=messageType==='audio'||messageType==='image';
     const waiting=previous?.step==='questions'&&previous.awaitingTypedReply===true;
     const typed=messageType==='text'&&Boolean(input?.text?.trim());
-    if(media||(waiting&&!typed)){
+    if(typed&&isSubmittedForm(input?.text??'')){
+      // The private inbox is the hourly queue. Never insert a second lead here.
+      const acknowledge=inboxSaved&&!declineContact(input?.text??'')&&
+        (!previous||previous.step==='questions'||Date.now()-previous.updatedAt>30*86400000);
+      result={session:{step:'handoff',answers:previous?.answers??{},updatedAt:Date.now(),seen:previous?.seen??[]},
+        replies:acknowledge?[{kind:'text',body:'Thanks for your message! Joanson has received your form and will be in touch shortly.'}]:[]};
+    }else if(media||(waiting&&!typed)){
       // Preserve answers and never treat media, captions or button taps as a typed answer.
       const base:Session=previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]};
       result={session:base,replies:base.step!=='questions'?[]:[{kind:'text',body:'I can’t process voice notes or images here. Please type your message so we can continue.'}]};
@@ -103,9 +121,10 @@ export async function POST(request:Request){
       if(!message.from||!message.id)continue;
       const profileName=value.contacts?.find(c=>c.wa_id===message.from)?.profile?.name??'';
       const content=messageContent(message);
+      let inboxSaved=true;
       try{await appendWhatsAppMessage({waId:message.from,id:message.id,type:message.type??'unknown',content:content.content,mediaId:content.mediaId,direction:'inbound',at:messageTime(message.timestamp),profileName});}
-      catch(error){console.error('[whatsapp] inbound transcript could not be saved:',error instanceof Error?error.message.slice(0,120):'unknown');}
-      try{await processMessage(message.from,message.id,incoming(message),profileName,message.type);}
+      catch(error){inboxSaved=false;console.error('[whatsapp] inbound transcript could not be saved:',error instanceof Error?error.message.slice(0,120):'unknown');}
+      try{await processMessage(message.from,message.id,incoming(message),profileName,message.type,inboxSaved);}
       catch(error){console.error('[whatsapp] message not handled:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
   }
