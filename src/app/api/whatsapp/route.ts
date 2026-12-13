@@ -41,15 +41,22 @@ function messageTime(timestamp?:string){const value=Number(timestamp);return Num
 // One private file per conversation, named by a hash so phone numbers don't appear in paths.
 const sessionPath=(waId:string)=>`whatsapp/sessions/${createHash('sha256').update(waId).digest('hex')}.json`;
 
-async function processMessage(waId:string,messageId:string,input:Incoming|null,profileName=''){
+async function processMessage(waId:string,messageId:string,input:Incoming|null,profileName='',messageType?:string){
   const path=sessionPath(waId);
   for(let attempt=0;attempt<3;attempt++){
-    const {value:previous,etag}=await readDocument<Session|null>(path,null);
+    const {value:previous,etag}=await readDocument<(Session & {awaitingTypedReply?:boolean})|null>(path,null);
     if(previous?.seen.includes(messageId))return; // Meta retried a message we already handled.
     let result:FlowResult;
-    if(!input)result=previous&&previous.step!=='questions'?{session:previous,replies:[]}:{session:previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]},replies:[{kind:'text',body:'Please answer by typing or tapping one of the options.'}]};
+    const media=messageType==='audio'||messageType==='image';
+    const waiting=previous?.step==='questions'&&previous.awaitingTypedReply===true;
+    const typed=messageType==='text'&&Boolean(input?.text?.trim());
+    if(media||(waiting&&!typed)){
+      // Preserve answers and never treat media, captions or button taps as a typed answer.
+      const base:Session=previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]};
+      result={session:base,replies:base.step!=='questions'?[]:[{kind:'text',body:'I can’t process voice notes or images here. Please type your message so we can continue.'}]};
+    }else if(!input)result=previous&&previous.step!=='questions'?{session:previous,replies:[]}:{session:previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]},replies:[{kind:'text',body:'Please answer by typing or tapping one of the options.'}]};
     else result=handle(previous,input);
-    const session={...result.session,seen:[...(previous?.seen??[]),messageId].slice(-20)};
+    const session={...result.session,awaitingTypedReply:result.session.step==='questions'&&(media||(waiting&&!typed)),seen:[...(previous?.seen??[]),messageId].slice(-20)};
     try{await writeDocument(path,session,etag);}catch(e){if(e instanceof Conflict)continue;throw e;}
     try{await sendReplies(waId,result.replies,async sent=>{try{await appendWhatsAppMessage({waId,id:sent.id,type:sent.type,content:sent.content,direction:'outbound',at:sent.at});}catch{console.error('[whatsapp] outgoing transcript could not be saved');}});}
     catch(error){
@@ -98,7 +105,7 @@ export async function POST(request:Request){
       const content=messageContent(message);
       try{await appendWhatsAppMessage({waId:message.from,id:message.id,type:message.type??'unknown',content:content.content,mediaId:content.mediaId,direction:'inbound',at:messageTime(message.timestamp),profileName});}
       catch(error){console.error('[whatsapp] inbound transcript could not be saved:',error instanceof Error?error.message.slice(0,120):'unknown');}
-      try{await processMessage(message.from,message.id,incoming(message),profileName);}
+      try{await processMessage(message.from,message.id,incoming(message),profileName,message.type);}
       catch(error){console.error('[whatsapp] message not handled:',error instanceof Error?error.message.slice(0,120):'unknown');}
     }
   }
