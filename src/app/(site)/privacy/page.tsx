@@ -29,7 +29,7 @@ export default function PrivacyPage() {
         <p>
           Joanson “Joey” Baptiste James uses the details you provide when you start a conversation or book a meeting. Joanson collects the details
           you choose to give: your name, phone number, and any optional
-          information you add, such as your preferred contact time, insurance needs or message. Other enquiry forms may request information relevant to the insurance you are considering. The interactive
+          information you add, such as your preferred contact time, insurance needs or message. Other enquiry forms may request information relevant to the insurance you are considering. The life insurance quotation form asks for your date of birth, gender, occupation, tobacco or nicotine use, willingness to complete a medical examination, monthly premium budget and employment details. These answers are stored privately to prepare and follow up on your quotation request. They are not sent to Meta as advertising event data. The interactive
           calculators run in your browser; the numbers you enter there are only
           sent to Joanson if you choose to continue on WhatsApp or submit a form.
           The market survey collects your name and the answers you choose to provide about
