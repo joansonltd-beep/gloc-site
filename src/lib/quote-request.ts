@@ -26,6 +26,11 @@ export function parseQuoteRequest(body:Record<string,unknown>,today=new Date()) 
   if((email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))||(body.emailConsent===true&&!email))return null;
   const insuranceStatus=text('insuranceStatus'),interest=text('interest'),employment=text('employment'),maritalStatus=text('maritalStatus'),smokingStatus=text('smokingStatus'),gender=text('gender'),country=text('country'),countryOther=text('countryOther',100),payout=text('payout');
   if(!["I have insurance","I don't have insurance"].includes(insuranceStatus)||!quoteInterests.includes(interest)||!quoteEmployment.includes(employment)||!quoteMarital.includes(maritalStatus)||!quoteSmoking.includes(smokingStatus)||!quoteGenders.includes(gender)||!quoteCountries.includes(country)||(country==='Other'&&!countryOther)||!quotePayout.includes(payout))return null;
+  const budgetChoice=text('monthlyBudget',20),otherBudget=text('monthlyBudgetOther',20);
+  if(body.monthlyBudget!==undefined&&!['10000','7000','5000','Other'].includes(budgetChoice))return null;
+  if(budgetChoice==='Other'&&(!/^\d+(\.\d{1,2})?$/.test(otherBudget)||Number(otherBudget)<=0||Number(otherBudget)>100000000))return null;
+  const monthlyBudget=budgetChoice==='Other'?Number(otherBudget):budgetChoice?Number(budgetChoice):undefined;
+  const comments=[monthlyBudget!==undefined?`Monthly budget: J$${monthlyBudget.toLocaleString('en-JM',{maximumFractionDigits:2})}`:'',text('comments',1000)].filter(Boolean).join('\n');
   const occupation=text('occupation',100);
   if(!occupation)return null;
   const needsPayer=quoteNeedsPayer(employment);
@@ -37,6 +42,6 @@ export function parseQuoteRequest(body:Record<string,unknown>,today=new Date()) 
     payer={payerTitle:text('payerTitle',20),payerName,payerPhone,payerEmail,payerDateOfBirth,payerAge,payerGender,payerCountry:payerCountry==='Other'?payerCountryOther:payerCountry,payerMaritalStatus,payerSmokingStatus,payerEmployment,payerOccupation};
   }
   // The quote sheet's former "income" column receives the desired payout, so the deployed Apps Script needs no change.
-  return {entry:'Quote request',requestId,name,title:text('title',20),phone,email,emailPermission:body.emailConsent===true?'Permission given':'Permission not given',dateOfBirth,age,gender,country:country==='Other'?countryOther:country,maritalStatus,smokingStatus,employment,occupation,insuranceStatus,interest,securityGuard:body.securityGuard===true?'Yes':'No',groupRates:body.groupRates===true?'Yes':'No',moreThan10:body.groupRates===true&&body.moreThan10===true?'Yes':'No',desiredPayout:payout,income:payout,comments:text('comments',1000),contactConsent:true,consentText:quoteConsent,whatsappPermission:body.whatsappConsent===true?'Permission given':'Permission not given',sourcePage:text('sourcePage',200),payerRequired:needsPayer?'Yes':'No',...payer};
+  return {entry:'Quote request',requestId,name,title:text('title',20),phone,email,emailPermission:body.emailConsent===true?'Permission given':'Permission not given',dateOfBirth,age,gender,country:country==='Other'?countryOther:country,maritalStatus,smokingStatus,employment,occupation,insuranceStatus,interest,securityGuard:body.securityGuard===true?'Yes':'No',groupRates:body.groupRates===true?'Yes':'No',moreThan10:body.groupRates===true&&body.moreThan10===true?'Yes':'No',desiredPayout:payout,income:payout,monthlyBudget,comments,contactConsent:true,consentText:quoteConsent,whatsappPermission:body.whatsappConsent===true?'Permission given':'Permission not given',sourcePage:text('sourcePage',200),payerRequired:needsPayer?'Yes':'No',...payer};
 }
 export type QuoteRequest=NonNullable<ReturnType<typeof parseQuoteRequest>>;

@@ -29,6 +29,7 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
   const [status,setStatus]=useState<'idle'|'sending'|'success'|'error'>('idle'),[error,setError]=useState('');
   const requestId=useRef(''),busy=useRef(false);
   const [dateOfBirth,setDateOfBirth]=useState(''),[payerDateOfBirth,setPayerDateOfBirth]=useState(''),[payerCountry,setPayerCountry]=useState('Jamaica');
+  const [monthlyBudget,setMonthlyBudget]=useState('');
   const needsPayer=quoteNeedsPayer(employment);
   async function submit(event:FormEvent<HTMLFormElement>){
     event.preventDefault();if(busy.current||status==='success')return;
@@ -66,6 +67,8 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
           <label>Employment type<select name="employment" required value={employment} onChange={e=>setEmployment(e.target.value)}><option value="" disabled>Choose an option</option>{quoteEmployment.map(v=><option key={v}>{v}</option>)}</select></label>
           <label>Occupation<input name="occupation" required maxLength={100} autoComplete="organization-title"/></label>
           {select('payout','Desired payout amount',quotePayout)}
+          <label>Monthly budget (JMD)<select name="monthlyBudget" required value={monthlyBudget} onChange={e=>setMonthlyBudget(e.target.value)}><option value="" disabled>Choose your monthly budget</option><option value="10000">J$10,000</option><option value="7000">J$7,000</option><option value="5000">J$5,000</option><option value="Other">Other</option></select></label>
+          {monthlyBudget==='Other'&&<label>Your monthly budget (JMD)<input name="monthlyBudgetOther" type="number" required min="1" max="100000000" step="0.01" inputMode="decimal" placeholder="Enter an amount"/></label>}
           <label>Phone number<input name="phone" type="tel" required autoComplete="tel" maxLength={40} placeholder="Include your country/area code"/></label>
           <label>Email address{emailPermission?'':' (optional)'}<input name="email" type="email" required={emailPermission} autoComplete="email" maxLength={254}/></label>
         </div>

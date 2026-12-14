@@ -35,3 +35,11 @@ assert.equal(parseQuoteRequest({...input,employment:'Student',occupation:'Studen
 assert.equal(parseQuoteRequest({...input,...payer},date)?.payerRequired,'No');
 assert.equal(parseQuoteRequest({...input,...payer},date)?.payerName,undefined);
 console.log('Quote validation passed: requested fields, DOB/age, permissions, group dependency, employment branches and no general insurance options.');
+
+for(const amount of ['10000','7000','5000'])assert.equal(parseQuoteRequest({...input,monthlyBudget:amount},date)?.monthlyBudget,Number(amount));
+const custom=parseQuoteRequest({...input,monthlyBudget:'Other',monthlyBudgetOther:'6500.50',comments:'Please call'},date)!;
+assert.equal(custom.monthlyBudget,6500.5);assert.ok(custom.comments.includes('Monthly budget: J$6,500.5'));assert.ok(custom.comments.includes('Please call'));
+for(const value of ['', '0','-1','abc','1.234','100000001'])assert.equal(parseQuoteRequest({...input,monthlyBudget:'Other',monthlyBudgetOther:value},date),null);
+assert.equal(parseQuoteRequest({...input,monthlyBudget:'9999'},date),null);
+assert.equal(parseQuoteRequest({...input,monthlyBudget:'5000',monthlyBudgetOther:'7000'},date)?.monthlyBudget,5000);
+console.log('Monthly budget presets, custom validation and sheet-visible capture passed.');
