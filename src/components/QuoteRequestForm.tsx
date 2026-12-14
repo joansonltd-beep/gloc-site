@@ -96,9 +96,14 @@ export default function QuoteRequestForm({standalone=false}:{standalone?:boolean
         <label className="quote-check"><input name="securityGuard" type="checkbox"/><span>I work as a security guard. (optional)</span></label>
         <label className="quote-check"><input type="checkbox" checked={group} onChange={e=>{setGroup(e.target.checked);if(!e.target.checked)setMore(false);}}/><span>I would like group rates. (optional)</span></label>
         {group&&<label className="quote-check quote-dependent"><input type="checkbox" checked={more} onChange={e=>setMore(e.target.checked)}/><span>The group has more than 10 people. (optional)</span></label>}
-        <label className="quote-check"><input name="whatsappConsent" type="checkbox"/><span>You may contact me on WhatsApp at this number. (optional)</span></label>
+        <label className="quote-check"><input name="whatsappConsent" type="checkbox" defaultChecked/><span>You may contact me on WhatsApp at this number. Untick this box if you do not want WhatsApp contact.</span></label>
         <label className="quote-check"><input type="checkbox" checked={emailPermission} onChange={e=>setEmailPermission(e.target.checked)}/><span>You may contact me by email about this request. (optional; provide an email address if selected)</span></label>
         </div>
+        <fieldset className="quote-payer">
+          <legend>Medical examination</legend>
+          <p>I understand that some policies require a free medical examination.</p>
+          <label>Would you be willing to take one?<select name="medicalExamWillingness" required defaultValue=""><option value="" disabled>Choose an option</option><option value="Willing">I am willing to take one</option><option value="Not willing">I am not willing to take one</option></select></label>
+        </fieldset>
         <label>Comments (optional)<textarea name="comments" rows={3} maxLength={1000}/></label>
         <p>Please leave out medical reports, policy numbers and other people’s personal information. I’m not available from sunset Friday to sunset Saturday.</p>
         <label className="quote-check"><input name="contactConsent" type="checkbox" required/><span>{quoteConsent} <Link href="/privacy">Privacy policy</Link></span></label>

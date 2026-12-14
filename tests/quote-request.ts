@@ -43,3 +43,9 @@ for(const value of ['', '0','-1','abc','1.234','100000001'])assert.equal(parseQu
 assert.equal(parseQuoteRequest({...input,monthlyBudget:'9999'},date),null);
 assert.equal(parseQuoteRequest({...input,monthlyBudget:'5000',monthlyBudgetOther:'7000'},date)?.monthlyBudget,5000);
 console.log('Monthly budget presets, custom validation and sheet-visible capture passed.');
+
+for(const choice of ['Willing','Not willing']){const q=parseQuoteRequest({...input,medicalExamWillingness:choice},date)!;assert.equal(q.medicalExamWillingness,choice);assert.ok(q.comments.includes('Free medical examination: '+choice));}
+for(const choice of ['', 'maybe', true])assert.equal(parseQuoteRequest({...input,medicalExamWillingness:choice},date),null);
+assert.equal(parseQuoteRequest({...input,whatsappConsent:true},date)?.whatsappPermission,'Permission given');
+assert.equal(parseQuoteRequest({...input,whatsappConsent:false},date)?.whatsappPermission,'Permission not given');
+console.log('Medical examination choices and WhatsApp opt-out capture passed.');
