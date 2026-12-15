@@ -12,7 +12,11 @@ export default async function WhatsAppInboxPage(){
   if(!configured()||!await authenticated())redirect('/dashboard/login');
   let conversations;
   try{conversations=await listWhatsAppConversations();}
-  catch{return <main style={{maxWidth:1100,margin:'0 auto',padding:'28px 20px',fontFamily:'Arial,sans-serif',color:'#173d33'}}><Link href="/dashboard/desk">← Lead Desk</Link><h1>WhatsApp inbox</h1><p role="alert">The message log could not be loaded. Try refreshing the page.</p></main>;}
+  catch(error){
+    const message=error instanceof Error?error.message:'';
+    const category=/token|credential|oidc/i.test(message)?'storage-authentication':/403|forbidden|access denied|unauthorized/i.test(message)?'storage-permission':/429|rate.?limit/i.test(message)?'storage-rate-limit':/json|unexpected token/i.test(message)?'stored-data-format':/getTime|localeCompare|messages/i.test(message)?'stored-data-shape':/fetch|network|timeout/i.test(message)?'storage-connection':'storage-read-failed';
+    console.error('[whatsapp-inbox]',category,{tokenConfigured:Boolean(process.env.BLOB_READ_WRITE_TOKEN),storeConfigured:Boolean(process.env.BLOB_STORE_ID)});
+    return <main style={{maxWidth:1100,margin:'0 auto',padding:'28px 20px',fontFamily:'Arial,sans-serif',color:'#173d33'}}><Link href="/dashboard/desk">← Lead Desk</Link><h1>WhatsApp inbox</h1><p role="alert">The message log could not be loaded. Try refreshing the page.</p></main>;}
   return <main style={{maxWidth:1100,margin:'0 auto',padding:'28px 20px',fontFamily:'Arial,sans-serif',color:'#173d33'}}>
     <Link href="/dashboard/desk" style={{color:'#126553'}}>← Lead Desk</Link>
     <header style={{margin:'22px 0 28px'}}><p style={{fontSize:11,letterSpacing:2,color:'#54806d',fontWeight:700}}>PRIVATE WORKSPACE · +1 876-312-0015</p><h1 style={{fontSize:32,margin:'8px 0'}}>WhatsApp inbox</h1><p style={{color:'#62766c',lineHeight:1.6}}>Inbound messages and replies handled by the website assistant. New messages are added as they arrive.</p><p style={{fontSize:13,color:'#62766c'}}>{conversations.length} recent {conversations.length===1?'conversation':'conversations'}</p></header>
