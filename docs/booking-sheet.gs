@@ -33,7 +33,7 @@ function doPost(e) {
     if(last>=6 && sheet.getRange(6,29,last-5,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
     var receivedAt=new Date().toISOString();
     var list=function(value){return Array.isArray(value)?value.join(', '):'';};
-    var row=[data.name,data.phone,data.email,data.emailConsent?'Permission given':'Permission not given',data.dateOfBirth,data.employment,data.employmentBasis,data.incomeAmount,data.incomeType,data.incomeFrequency,data.goal,data.currentCover,data.method,data.messagingPermission,list(data.contactDays),list(data.contactWindows),data.notes,'New lead','','',data.company,data.headcount,data.coverAmount,data.purpose,data.entry,receivedAt,receivedAt,data.requestId,'1',JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
+    var row=[data.name,data.phone,data.email,data.emailConsent?'Permission given':'Permission not given',data.dateOfBirth,data.employment,data.employmentBasis,data.incomeAmount,data.incomeType,data.incomeFrequency,data.goal,data.currentCover,data.method,data.messagingPermission,list(data.contactDays),list(data.contactWindows),data.notes,'New lead','','',data.company,data.headcount,data.coverAmount,data.purpose,data.entry,receivedAt,receivedAt,data.requestId,'1',JSON.stringify(Object.assign({},data,{receivedAt:receivedAt})),data.monthlyBudget];
     // Prefix strings so spreadsheet formulas in visitor input remain literal text.
     row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
     sheet.getRange(Math.max(6,last+1),2,1,30).setValues([row]);
@@ -99,7 +99,7 @@ function saveBrochureRequest(data) {
   var last=sheet.getLastRow();
   if(last>=6 && sheet.getRange(6,14,last-5,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
   var receivedAt=new Date().toISOString();
-  var row=[data.name,data.phone,data.email,data.product,data.type,data.age,data.pageId,data.utmSource,data.consentText,receivedAt,'New request','',data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
+  var row=[data.name,data.phone,data.email,data.product,data.type,data.age,data.pageId,data.utmSource,data.consentText,receivedAt,'New request','',data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt})),data.monthlyBudget];
   row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
   sheet.getRange(Math.max(6,last+1),2,1,14).setValues([row]);
   SpreadsheetApp.flush();
@@ -113,9 +113,9 @@ function saveQuoteRequest(data) {
   var last=sheet.getLastRow();
   if(last>=6 && sheet.getRange(6,31,last-5,1).getDisplayValues().some(function(row){return row[0]===data.requestId;})) return reply({ok:true,saved:true,requestId:data.requestId});
   var receivedAt=new Date().toISOString();
-  var row=[data.name,data.title,data.phone,data.email,data.emailPermission,data.dateOfBirth,data.age,data.gender,data.country,data.maritalStatus,data.smokingStatus,data.employment,data.employmentBasis,data.occupation,data.company,data.insuranceStatus,data.interest,data.securityGuard,data.groupRates,data.moreThan10,data.income,data.bestTime,data.comments,data.consentText,data.whatsappPermission,receivedAt,'New request','',data.sourcePage,data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt}))];
-  row=row.map(function(value){return value===undefined || value===null?'':"'"+String(value);});
-  sheet.getRange(Math.max(6,last+1),2,1,31).setValues([row]);
+  var row=[data.name,data.title,data.phone,data.email,data.emailPermission,data.dateOfBirth,data.age,data.gender,data.country,data.maritalStatus,data.smokingStatus,data.employment,data.employmentBasis,data.occupation,data.company,data.insuranceStatus,data.interest,data.securityGuard,data.groupRates,data.moreThan10,data.income,data.bestTime,data.comments,data.consentText,data.whatsappPermission,receivedAt,'New request','',data.sourcePage,data.requestId,JSON.stringify(Object.assign({},data,{receivedAt:receivedAt})),data.monthlyBudget];
+  row=row.map(function(value,index){if(index===31&&typeof value==='number'&&isFinite(value))return value;return value===undefined || value===null?'':"'"+String(value);});
+  sheet.getRange(Math.max(6,last+1),2,1,32).setValues([row]);
   SpreadsheetApp.flush();
   return reply({ok:true,saved:true,requestId:data.requestId});
 }
