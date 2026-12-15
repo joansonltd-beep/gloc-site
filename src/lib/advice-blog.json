@@ -1,5 +1,91 @@
 [
   {
+    "slug": "who-can-move-your-money",
+    "topic": "protection",
+    "title": "Who can move your money while you’re still alive?",
+    "seoTitle": "Who can move your money while you’re still alive?",
+    "description": "A family inheritance dispute raises questions about who can make decisions with your money and whether your instructions say what you intend.",
+    "image": "/images/blog/family-money-authority.jpg",
+    "alt": "An older woman reading a document with a professional seated beside her",
+    "imageFit": "contain",
+    "takeaway": "Ask what someone appointed to manage your finances may do, what limits you can set and how those decisions will be recorded.",
+    "sharePrompt": "Share this with someone helping a parent organise their finances.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "You ask one of your children to help with your finances. They pay the bills, speak to the bank and keep things organised when you cannot manage everything yourself."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Would you expect that arrangement to allow them to give your money to themselves?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A case from Massachusetts made me think about how differently members of the same family can understand the same financial arrangement."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Frances Fern’s will left most of her estate equally to three of her children. Before she died, two sons used a power of attorney to give themselves about US$5.576 million. Their half-sister challenged the gifts. The appeals court upheld them because of the document’s wording and findings that the sons had acted in good faith and in their mother’s interests. This was a decision about particular documents and evidence, not general permission for relatives to help themselves to someone’s money."
+      },
+      {
+        "kind": "paragraph",
+        "text": "My concern is how easily a family could hear “we will share it equally” and assume everyone understands what that means."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Does it mean equal shares of whatever remains when the parent dies? Does it include money given to one child years earlier? What about a child whose school fees were paid, compared with one who paid their own? And how should a parent recognise a child who spends years helping with their care?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Those questions can produce very different answers around the same dinner table."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I do not think adult children should plan their lives around money they expect to inherit. A parent may need that money for years of care. They may want to enjoy it or help someone while they are alive. An expected inheritance is an uncertain basis for deciding how much you can afford to borrow or spend today."
+      },
+      {
+        "kind": "paragraph",
+        "text": "At the same time, someone helping a parent manage money should understand exactly what they have been authorised to do. “Mummy trusts me” leaves too much unexplained when other people start asking questions."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For me, this is where an uncomfortable conversation earns its place."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you want to help one child buy a home now, explain whether you intend it as a gift or a loan. Ask your attorney how to record that decision and how it should relate to your other plans. If you want to recognise the person helping with your care, discuss that while you can explain your wishes yourself."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You may have good reasons to keep some details private. You can still give the person responsible clear instructions and ask what records they should keep. A conversation cannot replace properly prepared documents, and documents deserve more attention than a signature followed by a place in a drawer."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For readers here in Jamaica, I would take specific questions to a Jamaican attorney: Can the person I appoint give away my money? Could they give it to themselves? What limits can I set, and who could check what they have done? What happens if I become unable to make decisions?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Massachusetts ruling does not answer those questions under Jamaican law."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You also do not need millions of dollars before asking them. Money put aside for retirement or the house your family lives in can be enough to cause a serious disagreement."
+      },
+      {
+        "kind": "paragraph",
+        "text": "My opinion is that anyone giving another person responsibility for their finances should be able to explain, in ordinary words, what that person may do. If you cannot, ask for an explanation before you sign. If you have already signed, arrange a review."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You should understand the authority you are giving someone over money you worked to earn."
+      }
+    ],
+    "sources": [
+      "Fern v. Baker, Massachusetts Appeals Court, March 27, 2026. https://law.justia.com/cases/massachusetts/court-of-appeals/2026/24-p-1349.html",
+      "Photograph: Kampus Production / Pexels. https://www.pexels.com/photo/woman-reading-a-document-before-signing-it-8815837/"
+    ]
+  },
+  {
     "slug": "save-when-theres-more-month-than-money",
     "topic": "salary",
     "title": "How to Save When There’s More Month at the End of Your Money",
