@@ -46,7 +46,7 @@ export default function SiteNav() {
       <button ref={menuButton} type="button" className="menu-toggle"
         aria-expanded={open} aria-controls="site-navigation"
         onClick={() => { setActive(""); setOpen(!open); }}>
-        {open ? "Close" : "Menu"} <span aria-hidden>{open ? "×" : "☰"}</span>
+        {open ? "Close" : "Menu"} <span className="menu-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" className="menu-icon-bars"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" className="menu-icon-close"><path d="m6 6 12 12M18 6 6 18"/></svg></span>
       </button>
       <nav id="site-navigation" aria-label="Main navigation" className={`site-nav ${open ? "is-open" : ""}`}>
         <ul className="site-nav-items">

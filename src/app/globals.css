@@ -1344,3 +1344,34 @@ html:has(.welcome-intro) { overflow:hidden; }
 .gip-welcoming-form .gip-total{background:#edf5f0;border-left:4px solid #155d43;padding:18px 20px}
 .gip-welcoming-form>.gip-total{font-size:19px;padding:24px}
 @media(max-width:700px){.gip-welcoming-form>header{grid-template-columns:1fr;gap:24px;padding:10px 0 28px}.gip-intro-guide{padding:22px}.gip-intro-guide li{padding:12px 0}.gip-welcoming-form .gip-section{padding:22px 16px}.gip-welcoming-form .gip-section legend{font-size:18px;max-width:100%;line-height:1.3}.site-shell .site-main .gip-welcoming-form h1{font-size:44px;letter-spacing:normal;}}
+
+/* Local design refinement: restrained surfaces and predictable interaction. */
+.site-shell{--detail-line:rgb(17 17 17 / .17);--detail-line-strong:rgb(17 17 17 / .38);--detail-radius:4px;min-height:100dvh}
+@supports(color:oklch(50% .1 150)){.site-shell{--detail-line:oklch(18% 0 0 / .17);--detail-line-strong:oklch(18% 0 0 / .38)}}
+.site-header{border-bottom-color:var(--detail-line)}
+.site-shell :is(.button-primary,.button-gold,.nav-book,.menu-toggle){border-radius:2px;transition:background-color 160ms ease,border-color 160ms ease,color 160ms ease}
+.site-shell :is(a,button,input,select,textarea):focus-visible{outline:2px solid #087647;outline-offset:4px}
+.site-shell .home-hero :is(a,button,select):focus-visible{outline-color:#fed100}
+.site-shell .planning-card{border:1px solid var(--detail-line);border-radius:var(--detail-radius);transition:border-color 160ms ease}
+.site-shell .planning-card:hover{border-color:var(--detail-line-strong)}
+.site-shell .planning-card-top{overflow:hidden;border-radius:2px}
+.site-shell .planning-card-top img{display:block}
+.site-shell .home-quick-links{border:1px solid var(--detail-line)}
+.site-shell .home-quick-links a+a{border-left-color:var(--detail-line)}
+.site-shell .site-nav-panel:not([hidden]){border:1px solid var(--detail-line);border-top:2px solid #e97634;border-radius:0 0 4px 4px;box-shadow:0 8px 20px rgb(0 0 0 / .07)}
+.site-shell .quote-request{border-color:var(--detail-line);border-radius:4px}
+.site-shell .quote-request :is(input:not([type=checkbox]),select,textarea){border-radius:2px;border-color:var(--detail-line-strong)}
+.site-shell .quote-request .quote-options{border-color:var(--detail-line);border-radius:2px}
+.menu-icon{display:inline-grid;width:18px;height:18px;flex:none;vertical-align:middle}
+.menu-icon svg{grid-area:1/1;width:18px;height:18px;transition:opacity 140ms ease,filter 140ms ease}
+.menu-icon-close{opacity:0;filter:blur(1px)}
+.menu-toggle[aria-expanded=true] .menu-icon-bars{opacity:0;filter:blur(1px)}
+.menu-toggle[aria-expanded=true] .menu-icon-close{opacity:1;filter:blur(0)}
+.welcome-intro{height:100dvh}
+.header-service-word:nth-child(3n+1){color:#007242}
+.header-service-word:nth-child(3n+2){color:#886600}
+.header-service-word:nth-child(3n){color:#111}
+.intro-loop-caption .header-service-word:nth-child(odd){color:#35cf84}
+.intro-loop-caption .header-service-word:nth-child(even){color:#fed100}
+@media(max-width:1050px){.site-nav.is-open{max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:max(20px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.site-shell :is(.button-primary,.button-gold,.nav-book,.menu-toggle,.planning-card),.menu-icon svg{transition:none}.menu-icon-close,.menu-toggle[aria-expanded=true] .menu-icon-bars{filter:none}}
