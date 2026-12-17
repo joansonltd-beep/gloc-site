@@ -1,5 +1,92 @@
 [
   {
+    "slug": "your-dividend-arrived",
+    "topic": "salary",
+    "title": "Your dividend arrived. Have you already spent it?",
+    "seoTitle": "Your dividend arrived. Have you already spent it?",
+    "description": "Before spending a dividend payment, revisit what you wanted the investment to do and what your household needs now.",
+    "image": "/images/blog/dividend-decisions.jpg",
+    "alt": "A person using a calculator beside financial paperwork at a desk",
+    "imageFit": "contain",
+    "takeaway": "Decide how the payment fits your original goal and your present expenses before treating it as money available to spend.",
+    "sharePrompt": "Share this with someone deciding what to do with an investment payment.",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "A dividend payment lands in your account in December. There are gifts to buy, and January’s expenses are close behind. It is easy to treat the payment as money available for Christmas, even if you originally bought the investment for a much later goal."
+      },
+      {
+        "kind": "paragraph",
+        "text": "NCB Capital Markets’ December 15 Market Guide estimates that companies listed on the Jamaica Stock Exchange will distribute roughly J$12.27 billion in dividends between December 1 and mid-January. The report discusses spending some of that income or reinvesting it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "My first question would be what you wanted the investment to do when you bought it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you bought it to help pay living expenses in retirement, using the income may be exactly what you intended. If you bought it to build money for a goal fifteen years away, spending every payment changes how much you leave invested towards that goal."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The same payment can serve different purposes for different people. I would be careful about judging someone for using theirs to pay an overdue bill. Reinvesting everything while borrowing to buy groceries may leave that person with a more expensive problem."
+      },
+      {
+        "kind": "paragraph",
+        "text": "But I would also question treating every dividend as permission to buy something extra."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Money can feel easier to spend when it arrives outside your usual salary. You may watch your regular pay closely, then spend an investment payment without checking what you will need next month. The label on the deposit has changed. Your expenses have not."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before spending it, go back to the reason you started investing. Has that reason changed? Does the payment need to help with costs today, or can you leave some of it for later?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "There is no need to invent a percentage that everyone should follow. Someone with expensive debt and someone whose bills are already paid have different decisions to make."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A dividend also needs to be understood alongside the investment itself. It is a payment from a company to eligible shareholders. Future dividends on ordinary shares are not guaranteed, and the shares can fall in value. Receiving money does not, by itself, tell you whether you have made a good overall return."
+      },
+      {
+        "kind": "paragraph",
+        "text": "That is why I would ask to see the whole result, including changes in the value of the shares, payments received and relevant costs. A large payment can attract attention while a loss elsewhere gets overlooked."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Nor would I choose an investment simply because a company is paying a dividend soon. The price you pay and the risk you accept still need examining. For a particular share or investment fund, those are questions to work through with a licensed securities adviser."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For the household decision, timing deserves attention too. Money needed for a bill in January has a different job from money intended for retirement. A separate savings account can make a known bill easier to plan for. A fixed deposit may suit a later date if its terms allow access when needed. Investment funds have different risks and withdrawal arrangements, so they need checking individually."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Long-term plans deserve their own review. Where an insurance policy includes a savings element, understand its charges and commitments before deciding whether it suits money you intend to leave untouched. It should not take the place of money you need readily available for bills."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You can enjoy some of a payment without deciding that all of it is available to spend. You can also use it for a pressing expense without pretending that reinvestment is affordable this month."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I would make that decision before the payment disappears into everyday purchases. Write down the amount that arrived and what you intend to do with it. If part is staying aside, move it to the appropriate account rather than relying on remembering that it is there."
+      },
+      {
+        "kind": "paragraph",
+        "text": "When the next payment comes, check the decision again. You may need the income. You may be able to leave more invested. Either way, decide from your circumstances and the goal you are working towards."
+      }
+    ],
+    "sources": [
+      "NCB Capital Markets, Market Guide, December 15, 2026, commentary pages 1-2. J$12.27 billion is the report’s estimate.",
+      "Ontario Securities Commission, GetSmarterAboutMoney: How stocks and dividends work. https://www.getsmarteraboutmoney.ca/learning-path/stocks/how-stocks-and-dividends-work/",
+      "Photograph: Kindel Media / Pexels. https://www.pexels.com/photo/person-using-a-calculator-7651738/"
+    ]
+  },
+  {
     "slug": "who-can-move-your-money",
     "topic": "protection",
     "title": "Who can move your money while you’re still alive?",
