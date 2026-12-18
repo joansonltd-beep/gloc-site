@@ -132,7 +132,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
             </div>
           </div>
           <div className="footer-bottom">
-            <div><p>Joanson Baptiste James is an agent of Bulwark Insurance Agency and is registered with the Financial Services Commission.</p><p>{settings.footerDisclaimer} Applications are subject to the insurer’s assessment and acceptance.</p></div>
+            <div><p>Joanson Baptiste James is an agent of Bulwark Insurance Agency. Bulwark Insurance Agency is registered with Jamaica’s Financial Services Commission.</p><p>{settings.footerDisclaimer} Applications are subject to the insurer’s assessment and acceptance.</p></div>
             <span>
               © {new Date().getFullYear()} Joanson “Joey” Baptiste James.
             </span>
