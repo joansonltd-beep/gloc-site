@@ -15,7 +15,7 @@ export const authorization:Section={key:'authorization',title:'Salary deduction 
 export const plans=[{name:'Option 1',fortnightly:1700},{name:'Option 2',fortnightly:2000},{name:'Option 3',fortnightly:2350},{name:'Option 4',fortnightly:2700},{name:'Option 5',fortnightly:2950}];
 export const gipHealthHouseholds=['Individual','Couple (spouse or domestic partner)','Parent and one child','Family (spouse or domestic partner and children)'];
 export const gipHealthRates=[[2880.35,3543.75,4184.05],[4951.90,6042.50,7681.40],[6669.70,8447.60,10208]];
-export const gipRateSheet='/rates/gip-health-security-guards-december-2026.pdf';
+export const gipRateSheet='/rates/gip-health-security-guards-december-2026.pdf?v=2026-contact';
 export const gipAuthorizationText='I authorize my employer to deduct the total fortnightly amount shown for my selected GIP plan, any selected GIP dependant insurance and, if requested, the selected health plan, starting on the date I have selected. This records my enrollment request and does not confirm acceptance or that insurance is in place.';
 export const authorizationText='I am aware that the completion and submission of this application form cancels all previous authorization. I hereby authorize my employer to deduct from my salary the total monthly amount shown, starting on the date I have selected. This order may not be canceled except upon the authority of the insured or the insurance company.';
 export const privacyText='I agree that the information I provide, including details of my beneficiaries and dependants, may be collected and saved as a private PDF in Joanson’s Google Drive to process this enrollment request. I confirm that I am authorized to provide these details.';
