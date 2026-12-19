@@ -5,6 +5,7 @@ export const siteMenus = {
       ["Health Insurance", "/protect/health"],
       ["Critical Illness", "/protect/critical-illness"],
       ["Personal Accident", "/protect/personal-accident"],
+      ["Guards Income Protector", "/protect/guards-income-protector"],
     ] },
     { title: "Retirement & savings", links: [
       ["Pensions and Annuities", "/grow/pension-annuities"],

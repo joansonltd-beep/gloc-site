@@ -29,12 +29,12 @@ export default function ClusterHub({
           href={`/${cluster.key}/${line.icon || slugify(line.title)}`}
           className="group flex flex-col bg-white p-5 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
         >
-          <span className="block w-full">
+          {line.icon !== "guards-income-protector" && <span className="block w-full">
             <LineIcon
               slug={line.icon || slugify(line.title)}
               className="aspect-[4/3] h-auto w-full"
             />
-          </span>
+          </span>}
           <h2 className="mt-3 text-lg font-semibold text-brand">
             {line.title}
           </h2>

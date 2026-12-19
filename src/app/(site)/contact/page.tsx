@@ -1,8 +1,6 @@
 import { pageMetadata } from '@/lib/seo';
 import type { Metadata } from "next";
 import Link from "next/link";
-import { buildWhatsAppLink } from "@/config/site";
-import { getSiteSettings } from "@/lib/siteData";
 import { Chat, Mobile } from "@/components/icons";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Me in Jamaica",
@@ -11,26 +9,18 @@ export const metadata: Metadata = pageMetadata({
   alternates: { canonical: "/contact" },
 });
 export default async function ContactPage() {
-  const settings = await getSiteSettings();
-  const number = "18763195639";
-  const display =
-    number.length === 11 && number.startsWith("1")
-      ? `+1 ${number.slice(1, 4)} ${number.slice(4, 7)} ${number.slice(7)}`
-      : `+${number}`;
+  const number = "18762109898";
   const methods = [
     {
-      label: "WhatsApp",
-      value: "Send a message",
-      href: buildWhatsAppLink(
-        settings.whatsappNumber,
-        "Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.",
-      ),
+      label: "WhatsApp (new enquiries)",
+      value: "876-312-0015",
+      href: "https://wa.me/18763120015",
       icon: Chat,
       external: true,
     },
     {
-      label: "Phone",
-      value: display,
+      label: "Call",
+      value: "876-210-9898",
       href: `tel:+${number}`,
       icon: Mobile,
       external: false,

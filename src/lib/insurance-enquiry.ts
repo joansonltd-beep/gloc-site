@@ -1,7 +1,7 @@
 import { cleanAnswers, type Answers } from "./market-survey";
 
 export const ageRanges = ["18 to 25", "26 to 35", "36 to 45", "46 to 55", "56 to 65", "66 or older", "Prefer not to say"] as const;
-export const coverageGoals = ["Life insurance", "Term insurance", "Health insurance", "Critical illness cover", "Personal accident", "Retirement planning", "Investments", "Group coverage", "Help choosing coverage"] as const;
+export const coverageGoals = ["Life insurance", "Term insurance", "Health insurance", "Critical illness cover", "Personal accident", "Guards Income Protector", "Retirement planning", "Investments", "Group coverage", "Help choosing coverage"] as const;
 export const employmentTypes = ["Employed", "Self-employed", "Retired", "Not employed"] as const;
 export const consultationEmploymentTypes = ["Employed Full time", "Employed Part time", "Self-employed", "Retired", "Not employed"] as const;
 export const employmentBases = ["Permanent", "Temporary/Contract"] as const;
@@ -68,7 +68,7 @@ export function parseEnquiry(body: Record<string, unknown>) {
     return { requestId, name, phone, email, emailConsent, emailPermission: emailConsent ? "Permission given" : "Permission not given",
       age, dateOfBirth, employment, employmentBasis: "", company, jobTitle, pattyShop, bestTimeToContact,
       bookingFormVersion: 2 as const, messagingPermission: whatsapp ? "Yes" : "No", method: whatsapp ? "WhatsApp" : "Phone",
-      goal: "", currentCover: "", timeframe: "", entry, incomeType: "", incomeAmount: "", incomeFrequency: "",
+      goal, currentCover: "", timeframe: "", entry, incomeType: "", incomeAmount: "", incomeFrequency: "",
       contactDays: [] as string[], contactWindows: [bestTimeToContact],
       notes: [jobTitle && `Job title: ${jobTitle}`, `Favourite patty shop: ${pattyShop}`].filter(Boolean).join("\n"),
       contactConsent: true as const, headcount: 0, coverAmount: 0, purpose: "", survey: undefined, informationConsent: undefined };

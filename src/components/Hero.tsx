@@ -13,6 +13,7 @@ const goalLabels: Record<(typeof coverageGoals)[number], string> = {
   "Health insurance": "Get help with medical bills (a health card)",
   "Critical illness cover": "Prepare financially for a serious illness",
   "Personal accident": "Protect against the financial impact of an accident or injury",
+  "Guards Income Protector": "Protect my income as a security officer",
   "Retirement planning": "Plan for life after work",
   "Investments": "Save and invest for the future",
   "Group coverage": "Arrange benefits for my team",
