@@ -6,7 +6,7 @@ import { blogArticles } from "@/lib/advice-blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // /brochures is deliberately excluded: it is noindexed and blocked in robots.
-  const topRoutes = ["", "/protect", "/grow", "/business", "/personal-solutions", "/business-solutions", "/tools", "/about", "/contact", "/book", "/privacy"];
+  const topRoutes = ["", "/protect", "/protect/guards-income-protector", "/grow", "/business", "/personal-solutions", "/business-solutions", "/tools", "/about", "/contact", "/book", "/privacy"];
   const lineRoutes = LINE_DETAILS.map((d) => `/${d.clusterKey}/${d.slug}`);
   const blogRoutes = ["/blog", ...blogArticles.map(article => `/blog/${article.slug}`)];
   return [...topRoutes, ...lineRoutes, ...blogRoutes, "/insurers", ...catalogue.carriers.map(c=>`/insurers/${c.slug}`)].map((path) => ({

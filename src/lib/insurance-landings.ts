@@ -20,6 +20,7 @@ export function landingCardOption(page:InsuranceLanding,card:InsuranceLanding['c
 export const typeSlugs: Record<string,string> = {"Life insurance":"life-insurance", "Term insurance":"term-insurance", "Health insurance":"health-insurance", "Critical illness cover":"critical-illness-insurance", "Critical illness insurance":"critical-illness-insurance", "Personal accident":"personal-accident", "Retirement planning":"retirement-planning", "Investments":"investments", "Group coverage":"group-insurance", "Help choosing coverage":"help-choosing-insurance"};
 export const ageSlugs: Record<string,string> = {"18 to 25":"18-to-25", "26 to 35":"26-to-35", "36 to 45":"36-to-45", "46 to 55":"46-to-55", "56 to 65":"56-to-65", "66 or older":"66-or-older", "Prefer not to say":"all-ages"};
 export function finderDestination(age: string, goal: string) {
+  if(goal === "Guards Income Protector") return `/protect/guards-income-protector?age=${encodeURIComponent(age)}&goal=${encodeURIComponent(goal)}`;
   const type=typeSlugs[goal] || ({"Group insurance":"group-insurance","Help choosing insurance":"help-choosing-insurance"} as Record<string,string>)[goal], ageSlug=ageSlugs[age];
   return landingFor(type,ageSlug) ? `/insurance/${type}/${ageSlug}` : `/insurance-enquiry?age=${encodeURIComponent(age)}&goal=${encodeURIComponent(goal)}`;
 }
