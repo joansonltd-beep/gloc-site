@@ -1,5 +1,188 @@
 [
   {
+    "slug": "before-you-lend-money-to-friends",
+    "topic": "salary",
+    "title": "They’ll pay you back on Friday. Can you manage if they don’t?",
+    "seoTitle": "They’ll pay you back on Friday. Can you manage if they don’t?",
+    "description": "Before lending money to someone you know, check what happens to your own bills if they repay you late.",
+    "takeaway": "Check the dates you need your money before agreeing to lend it. A promised repayment may arrive later than your bills.",
+    "sharePrompt": "Share this with someone considering a loan to a friend or relative.",
+    "image": "/images/blog/lending-to-friends.jpg",
+    "alt": "Two men talking across a table beside a notebook and phone",
+    "imageFit": "contain",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "“Lend me something until payday.”"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You know the person. You know they work. Friday is only a few days away, and you would like to help."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Then Friday comes. Their pay is late, or the money has gone towards something else. Now you need to ask for your own money, and somehow you feel uncomfortable doing it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before agreeing to a loan, I would ask a different question: what happens to your household if the money comes back late?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "That question gives you something more useful to work with than whether the person deserves help."
+      },
+      {
+        "kind": "heading",
+        "text": "Check the date you need the money"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Suppose you have J$28,000 left in your account. You expect to use J$18,000 for bills and transport before your next pay. A friend asks for J$15,000 and promises to return it first."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You can make the transfer. But afterwards, you have J$13,000 available for J$18,000 of commitments. You are depending on the promised repayment to make up J$5,000."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Those are example amounts. The exercise is to put your own dates and figures beside each other."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the repayment arrives a week late, which payment would you delay? Would you borrow somewhere else? Could you still get to work?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Your ordinary bills still need paying when you help someone else. Include them in the calculation before agreeing to a loan."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You can trust a person and still be unable to afford a delay."
+      },
+      {
+        "kind": "heading",
+        "text": "Ask what would make repayment possible"
+      },
+      {
+        "kind": "paragraph",
+        "text": "“Friday” sounds specific. It helps to understand what is supposed to happen on Friday."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Are they waiting for wages already earned? Is a customer expected to pay them? Or are they hoping to find the money somewhere?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "There is no need to turn the conversation into an interrogation. You can explain why you are asking: “I need to know when I can use that money again.”"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Sometimes the answer reveals that a loan will be difficult to repay. If someone is short every month, giving them another payment to make next month may leave them asking again."
+      },
+      {
+        "kind": "paragraph",
+        "text": "That does not tell you whether they are careless or dishonest. It tells you to look more closely at what they can manage."
+      },
+      {
+        "kind": "heading",
+        "text": "Decide whether you are offering a gift or a loan"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A smaller amount given without an expectation of repayment may be easier for you to manage than the full amount lent. Only offer that if you can afford it and mean it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Tell the person which arrangement you are offering. “I can give you J$2,000 towards it” means something different from “I can lend you J$2,000.”"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you expect repayment, agree on the amount and dates before transferring the money. Check that both of you understand whether repayment will be made at once or in instalments. Keep a record you can both refer to."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For a substantial amount, get Jamaican legal advice about documenting the arrangement. A message thread should not be treated as a guarantee that you will recover your money."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Avoid calling something a gift while privately expecting it back. That leaves you waiting for a payment the other person may not know they owe."
+      },
+      {
+        "kind": "heading",
+        "text": "Give an answer you can afford"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You do not have to answer while the request is still on your phone screen. Check your commitments first."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Then be clear about what you can do. For example: “I can lend J$4,000 until the 28th. I can’t manage J$10,000.”"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the answer is no, say so without attacking the person’s spending or character. They may be dealing with something you have never had to manage."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Decide how much you can afford to lend before a request arrives. It can be harder to work that out while someone is waiting for an answer."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You can offer another kind of help if you want to. Perhaps you can help them check a bill or discuss a payment arrangement with the provider. Ask what would be useful rather than assuming you know."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Do not offer a smaller loan simply because saying no feels awkward. Check whether the smaller amount is affordable too."
+      },
+      {
+        "kind": "heading",
+        "text": "If the payment is already late"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Contact the person privately. State the amount and the date you agreed, then ask what they can now pay and when."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Try to leave that conversation with a specific arrangement. If they can manage instalments, ask for amounts they can realistically pay. Record the revised dates so neither person has to rely on memory."
+      },
+      {
+        "kind": "paragraph",
+        "text": "At home, make a temporary plan using the money you actually have. An overdue repayment should not be counted as available cash. That may mean postponing a purchase or contacting a bill provider before the due date."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You are also allowed to decline another loan while the first is unpaid. Agreeing again could increase the amount you need to recover without solving the original problem."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the dispute is substantial, seek appropriate local advice. Avoid public accusations or threats as a way to get a response."
+      },
+      {
+        "kind": "heading",
+        "text": "Make room for helping people in your budget"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you regularly help relatives, give that support an amount in your spending plan. Review it when your income or responsibilities change."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A separate bank or credit-union savings account can help you see what is available for that purpose. Your own emergency savings need a separate calculation. Check access terms before counting any fixed deposit as money you can use immediately."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Long-term commitments, including an insurance policy with a savings element, also need their own purpose and affordable payments. They should not be treated as money available for informal loans."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before making the next transfer, check what happens if the repayment does not arrive as promised. Then agree to an amount and an arrangement you can manage. Helping someone should not leave you needing to make the same request yourself."
+      }
+    ],
+    "sources": []
+  },
+  {
     "title": "What happens at home after a serious accident?",
     "blocks": [
       {
