@@ -36,7 +36,7 @@ The owner's new handoff explicitly assigns the live Apps Script update to the ow
 
 The supplied replacement is copied exactly into both receiver files. It appends Monthly income (before deductions) as column AD, after Request ID in AC, and leaves old records and column positions intact. The tests verify both new-tab creation and the 29-to-30-column migration.
 
-This exact replacement changes previous behaviour: repeat IDs acknowledge the original save without updating the selected tier. The results screen and WhatsApp message can reflect a later selection while the spreadsheet keeps the original one. It also stores only contactConsent text, rather than the concatenated optional marketing text. The marketing consent answer still has its separate column. These differences are retained as supplied, not silently corrected.
+The latest Coverage-Review-Everything.md replacement supersedes the earlier snippet. It retains tier updates on repeat Request IDs after matching phone and email, saves both consent texts, and preserves Test / GPT-ignore notes. CHECKUP_ID_COLUMN is fixed at 29 while income is appended at column 30. The tests confirm that changing a tier changes only its three cells, keeps income and Request ID, and creates no duplicate row.
 
 After the owner deploys the receiver, complete the four preview paths and confirm income in AD. Use ranges for two runs and “I'd rather not say” for the others. Mark synthetic Victor Lengham rows Test / GPT: ignore / Do not contact. Do not delete real records. Production still requires the owner's explicit approval.
 
@@ -104,3 +104,22 @@ Validation commands: npm is unavailable in this host shell, so the same script t
 Deployed preview bdf01d9 passed all four updated browser paths. A used J$150,000 to J$300,000; D used Under J$80,000; B/C used “I'd rather not say”. A/D showed the supplied income line; B/C omitted it. New title, 12-step progress, swapped wording, health plan names and WhatsApp Review message/destination were verified. No curly-bracket placeholders appeared in results. No WhatsApp message or Google Ads conversion was sent. Four new test rows 7–10 are marked Test with GPT-ignore / Do not contact notes. The current live receiver still has 29 columns, confirmed by metadata; no income-column save is claimed. The replacement receiver's 30-column writes and existing-tab migration passed isolated tests.
 
 Local optimized build completed 128 routes; /review is present and /checkup is absent. TypeScript and scoped lint passed. Vercel preview deployment 13dDgrzhFtuF21qPsieaP23utEvq is Ready. Desktop layout checked. The attempted mobile viewport override remained 1280px, so this update's mobile layout was not verified at 390px. No layout CSS changed.
+
+## Consolidated handoff correction
+
+Source: `C:/Users/joeyb/Downloads/Coverage-Review-Everything.md`. The visitor-facing changes in sections 1–3 are already live at https://www.joansonbjames.com/review following the owner's explicit publication approval. They were not rebuilt or rewritten as new content. The corrected section-4 block now matches exactly in both `docs/checkup-receiver-additions.gs` and the appended portion of `docs/booking-sheet.gs`. All code before that block is unchanged.
+
+Read-only inspection of the actual saved Apps Script editor on December 20 confirmed that it still lacks Monthly income (before deductions), CHECKUP_ID_COLUMN=29 and the /review editor-test source. It contains one earlier saveCheckupLead function with tier-update logic. Spreadsheet metadata still reports 29 columns. Therefore the supplied statement “I've already pasted the version below into the live script” could not be verified and conflicts with the observed saved source. The live script, deployment, properties and Bree/Zoe code were left untouched.
+
+Part 1 remains the owner's step: replace only the old Checkup block with the corrected standalone file, save, run testCheckupLeadRow, then update the existing deployment to a new version with the same URL and secret. Confirm the new Test row has income in AD, then rerun the preview submissions and one tier selection. Current local receiver tests verify 30 columns, income, 29-column migration, old-client compatibility, same-row tier changes, contact matching, numeric money, both consent texts and Test notes. Live income storage remains unverified until that deployment is completed.
+
+## Live receiver installed after explicit owner authorization
+
+The owner subsequently asked “can you change it if you have the new code?” and supplied `Apps-Script-Install-for-Chat21.md`, which authorizes direct installation and redeployment. The prior pending-owner-step notes above are superseded by this verified result.
+
+- Installed the exact supplied 4,580-character block in the actual live editor, preserving the complete unrelated source prefix. Editor readback matched the prepared source; installed block checksum matched the repository block. One Checkup dispatch and one handler remain. The existing live script has no WhatsApp alert route, so the existing dispatch after WhatsApp lead was retained rather than inventing or modifying Bree/Zoe functions.
+- Saved, ran testCheckupLeadRow successfully, and updated the same web-app deployment to **version 16**, December 20, 2026, 1:42 AM Jamaica. URL, secret, permissions and owner unchanged. Version 15 remains available for rollback.
+- Editor test row 11 is Test / GPT-ignore / Do not contact, with J$150,000 to J$300,000 in AD. Four actual live website paths A–D saved synthetic Victor Lengham rows 12–15. A and D store ranges; B/C store “I'd rather not say”. All five rows are marked Test / Do not contact and retained.
+- A changed from Family Income Plan to Mortgage Shield on the same row and Request ID, with 9000 monthly and 300 daily; income retained and no duplicate appended.
+- No website code, Vercel settings, secrets or WhatsApp questionnaire files changed. The existing live /review already sends income. Results WhatsApp messages still target 876-210-9898. No WhatsApp message or Ads conversion sent.
+- Receiver unit/API tests, WhatsApp and budget-quote regressions passed; scoped lint passed; optimized 128-route build and TypeScript passed. Full lint retains 29 unrelated errors and 14 warnings. No functional integration blocker remains.

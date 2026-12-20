@@ -77,7 +77,12 @@ for(const branch of ['A','B','C','D'] as const) {
   assert.equal(values.length,'ABCD'.indexOf(branch)+2);
   const row=values.at(-1)!;assert.equal(row.length,30);assert.equal(row[26],"'New lead");assert.equal(row[19],7500);assert.equal(row[20],250);assert.equal(row[29],"'"+data.income);
   const updated=parseCheckup({...sample(branch),...data,budgetChoice:checkupContent.screens.budgetChoice.questions[0].options[0],selectedTier:checkupContent.tiers[branch][0].name})!;
-  save(updated);assert.equal(values.length,'ABCD'.indexOf(branch)+2);assert.equal(values.at(-1)![18],"'"+data.selectedTier);assert.equal(values.at(-1)![19],7500);
+  save(updated);assert.equal(values.length,'ABCD'.indexOf(branch)+2);assert.equal(values.at(-1)![18],"'"+updated.selectedTier);assert.equal(values.at(-1)![19],4500);assert.equal(values.at(-1)![20],150);
+  assert.equal(values.at(-1)![29],"'"+data.income);
+  assert.equal(values.at(-1)![28],"'"+data.requestId);
+  assert.ok(String(values.at(-1)![23]).includes(checkupContent.marketingConsent));
+  assert.throws(()=>save({...updated,email:'someoneelse@example.com'}));
+  assert.throws(()=>save({...updated,tierMonthly:-1}));
 }
 assert.throws(()=>save({...parseCheckup(valid)!,whatsapp:'invalid'}));
 assert.throws(()=>save({...parseCheckup(valid)!,income:'x'.repeat(61)}));
@@ -88,8 +93,15 @@ save(parseCheckup(sample('A'))!);
 assert.equal(values[0][28],'Request ID');
 assert.equal(values[0][29],'Monthly income (before deductions)');
 
+// Old clients without income are still accepted by the signed receiver.
+const older={...parseCheckup(sample('A'))!,income:undefined};
+save(older);assert.equal(values.at(-1)![29],'');
+// Test rows remain clearly labelled and carry the do-not-contact note.
+save({...parseCheckup(sample('A'))!,status:'Test'});
+assert.equal(values.at(-1)![26],"'Test");
+assert.equal(values.at(-1)![27],"'TEST ONLY. GPT: ignore. Do not contact.");
 const formula=parseCheckup({...sample('A'),firstName:'=HYPERLINK(test)'})!;save(formula);assert.equal(values.at(-1)![1],"'=HYPERLINK(test)");
-console.log('Checkup passed: four branches, exact options, prices and rounding, consent, phone normalization, source filtering, duplicate prevention, idempotent retries, 30-column receiver mapping and formula-safe writes.');
+console.log('Checkup passed: four branches, exact options, prices and rounding, consent, phone normalization, source filtering, duplicate prevention, tier updates, 30-column receiver mapping and formula-safe writes.');
 
 // Exercise the actual API handler with isolated storage dependencies, never a live receiver.
 async function checkApi() {
