@@ -84,7 +84,7 @@ Age ranges, income ranges and Goal D's bill-duration ranges now use explicit phr
 |---|---|---|
 | Step 11 heading | Calculating your custom protection & pension gap... | Putting your options together... |
 | Step 11 checklist | Reviewing who depends on you / Matching your answers to plan types / Fitting options to your budget, with ticking states | Removed. The existing short pause and insight paragraph remain. |
-| Results CTA | Lock In My Free 15-Min Coverage Review | Book My Free Coverage Review |
+| Results CTA | Lock In My Free 15-Min Coverage Review | Book My Free Review |
 | A Recommended, opening sentence | Your family keeps a home and an income. | Your family would have money for the home and day-to-day bills. |
 | D Comprehensive | Every part of your financial life has a plan behind it. | Your family, your health and your retirement each have their own plan. |
 | Important information footer | An insurer may offer cover on different terms | An insurer may offer insurance on different terms |
@@ -131,3 +131,5 @@ References for removing only these synthetic test rows if desired:
 | D | CAE5D8AB | cae5d8ab-2a23-41b0-9a35-dd03483556ac |
 
 Apps Script, sheet layout/schema, storage fields and WhatsApp settings were not edited. Only the requested wording/display changes are in this branch.
+
+Owner follow-up: removed “coverage review” from the CTA. Final label is “Book My Free Review”. The Coverage & Wealth Review page name and pre-filled WhatsApp message remain unchanged.

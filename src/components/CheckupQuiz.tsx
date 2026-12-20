@@ -102,7 +102,7 @@ export default function CheckupQuiz() {
       <p role="status" aria-live="polite">{savingTier?'Saving your selection...':''}</p>
       {saveFailed&&<p role="alert">{saveError}</p>}
       <section className={styles.cta}><h2>Let&apos;s go through it together</h2><p>I&apos;ll go through your blueprint with you, answer your questions and confirm real prices from the insurers. You&apos;re not obliged to buy anything.</p>
-        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Coverage & Wealth Review. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Book My Free Coverage Review</a>
+        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Coverage & Wealth Review. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Book My Free Review</a>
       </section>
     </section> : <section className={styles.screen} aria-label="Review questions">
       <div className={styles.progress}><span>Step {step} of 12</span>{step>1&&<button type="button" disabled={status==='sending'} onClick={()=>moveTo(step===12?10:step-1)}>Back</button>}</div>
