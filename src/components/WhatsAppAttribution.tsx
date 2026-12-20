@@ -25,7 +25,7 @@ export default function WhatsAppAttribution({ number }: { number: string }) {
       if (!(anchor instanceof HTMLAnchorElement)) return;
       const url = new URL(anchor.href);
       const digits = url.pathname.replace(/\D/g, "");
-      if (url.hostname !== "wa.me" || ![number.replace(/\D/g, ""), "18763120015"].includes(digits)) return;
+      if (url.hostname !== "wa.me" || ![number.replace(/\D/g, ""), "18763120015", "18762109898"].includes(digits)) return;
       const reference = readReference();
       const original = (url.searchParams.get("text") || "").split("\n\nWebsite ad reference:")[0];
       if (reference) {

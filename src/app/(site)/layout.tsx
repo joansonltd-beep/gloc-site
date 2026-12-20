@@ -1,4 +1,5 @@
 import WhatsAppAttribution from "@/components/WhatsAppAttribution";
+import WhatsAppFloat from '@/components/WhatsAppFloat';
 import BrandTagline from "@/components/BrandTagline";
 import WelcomeIntro from "@/components/WelcomeIntro";
 import PublicPageImage from "@/components/PublicPageImage";
@@ -138,6 +139,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
             </span>
           </div>
         </footer>
+        <WhatsAppFloat />
         <WhatsAppAttribution number={settings.whatsappNumber} />
       </div>
     </SiteSettingsProvider>
