@@ -26,10 +26,10 @@ export default function CheckupQuiz() {
 
   useEffect(()=>{heading.current?.focus();},[step,status]);
   useEffect(()=>{
-    if(step!==10)return;
+    if(step!==11)return;
     const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const timers=[700,1700,2700].map((delay,index)=>setTimeout(()=>setPhase(index+1),reduced?0:delay));
-    timers.push(setTimeout(()=>moveTo(11),reduced?0:4000));
+    timers.push(setTimeout(()=>moveTo(12),reduced?0:4000));
     return ()=>timers.forEach(clearTimeout);
   },[step,moveTo]);
 
@@ -38,7 +38,7 @@ export default function CheckupQuiz() {
     if(key==='goal'&&value!==answers.goal)next={...clearBranchAnswers(answers),goal:value};
     if(screen?.multi)next={...answers,[key]:toggleCheckupChoice((answers[key]||[]) as string[],value,key)};
     setAnswers(next);
-    if(!screen?.multi&&!(step===9&&value===copy.screens.budgetChoice.questions[0].options[4])&&screen?.questions.every(question=>Boolean(next[question.key])))moveTo(step+1);
+    if(!screen?.multi&&!(step===10&&value===copy.screens.budgetChoice.questions[0].options[4])&&screen?.questions.every(question=>Boolean(next[question.key])))moveTo(step+1);
   }
   function nextMulti() {
     if(!screen?.questions.every(question=>Array.isArray(answers[question.key])&&(answers[question.key] as string[]).length))return;
@@ -46,7 +46,7 @@ export default function CheckupQuiz() {
   }
   function nextBudget() {
     if(!/^\d+$/.test(monthlyBudget)||Number(monthlyBudget)<2000||Number(monthlyBudget)>1000000){setErrors({monthlyBudget:'Enter a whole-dollar amount from J$2,000 to J$1,000,000.'});return;}
-    moveTo(10);
+    moveTo(11);
   }
   function contactErrors() {
     const next:Record<string,string>={};
@@ -86,7 +86,7 @@ export default function CheckupQuiz() {
   function updateContact(key:'firstName'|'whatsapp'|'email'|'website',value:string) {setContact(previous=>({...previous,[key]:value}));}
 
   return <div className={styles.quiz}>
-    <h1>Coverage &amp; Wealth Checkup</h1>
+    <h1>Coverage &amp; Wealth Review</h1>
     {status==='saved'&&prices ? <section aria-label="Your blueprint" className={styles.results}>
       <h2 ref={heading} tabIndex={-1}>{contact.firstName.trim()}, here&apos;s your Coverage &amp; Wealth Blueprint</h2>
       <p>Based on what you told me, here&apos;s where you stand and three ways to move forward.</p>
@@ -102,11 +102,11 @@ export default function CheckupQuiz() {
       <p role="status" aria-live="polite">{savingTier?'Saving your selection...':''}</p>
       {saveFailed&&<p role="alert">{saveError}</p>}
       <section className={styles.cta}><h2>Let&apos;s go through it together</h2><p>I&apos;ll go through your blueprint with you, answer your questions and confirm real prices from the insurers. You&apos;re not obliged to buy anything.</p>
-        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Coverage & Wealth Checkup. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Lock In My Free 15-Min Coverage Review</a>
+        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Coverage & Wealth Review. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Lock In My Free 15-Min Coverage Review</a>
       </section>
-    </section> : <section className={styles.screen} aria-label="Checkup questions">
-      <div className={styles.progress}><span>Step {step} of 11</span>{step>1&&<button type="button" disabled={status==='sending'} onClick={()=>moveTo(step===11?9:step-1)}>Back</button>}</div>
-      {step===10 ? <><h2 ref={heading} tabIndex={-1}>Calculating your custom protection &amp; pension gap...</h2><ul className={styles.checklist}>{['Reviewing who depends on you','Matching your answers to plan types','Fitting options to your budget'].map((line,index)=><li key={line}><span aria-label={phase>index?'Complete':'Pending'}>{phase>index?'✓':'○'}</span>{line}</li>)}</ul><p className={styles.insight}>{copy.insights[branch]}</p></> : step===11 ? <>
+    </section> : <section className={styles.screen} aria-label="Review questions">
+      <div className={styles.progress}><span>Step {step} of 12</span>{step>1&&<button type="button" disabled={status==='sending'} onClick={()=>moveTo(step===12?10:step-1)}>Back</button>}</div>
+      {step===11 ? <><h2 ref={heading} tabIndex={-1}>Calculating your custom protection &amp; pension gap...</h2><ul className={styles.checklist}>{['Reviewing who depends on you','Matching your answers to plan types','Fitting options to your budget'].map((line,index)=><li key={line}><span aria-label={phase>index?'Complete':'Pending'}>{phase>index?'✓':'○'}</span>{line}</li>)}</ul><p className={styles.insight}>{copy.insights[branch]}</p></> : step===12 ? <>
         <h2 ref={heading} tabIndex={-1}>Your blueprint is ready. Where should I send it?</h2><p>You&apos;ll see your results on the next screen.</p>
         <form onSubmit={submit} noValidate className={styles.contact}>
           <div hidden aria-hidden="true"><label>Website<input tabIndex={-1} autoComplete="off" value={contact.website} onChange={event=>updateContact('website',event.target.value)}/></label></div>
@@ -126,7 +126,7 @@ export default function CheckupQuiz() {
         </div>)}
         {screen.helper&&<p className={styles.helper}>{screen.helper}</p>}
         {screen.multi&&<button type="button" className="button-primary" disabled={!screen.questions.every(question=>Array.isArray(answers[question.key])&&(answers[question.key] as string[]).length)} onClick={nextMulti}>Next</button>}
-        {step===9&&typed&&<div className={styles.custom}><label htmlFor="checkup-budget">Monthly amount in J$</label><input id="checkup-budget" inputMode="numeric" type="number" min={2000} max={1000000} step={1} value={monthlyBudget} aria-describedby={errors.monthlyBudget?'checkup-budget-error':undefined} onChange={event=>setMonthlyBudget(event.target.value)}/>{errors.monthlyBudget&&<p id="checkup-budget-error" role="alert" className={styles.error}>{errors.monthlyBudget}</p>}<button type="button" className="button-primary" onClick={nextBudget}>Next</button></div>}
+        {step===10&&typed&&<div className={styles.custom}><label htmlFor="checkup-budget">Monthly amount in J$</label><input id="checkup-budget" inputMode="numeric" type="number" min={2000} max={1000000} step={1} value={monthlyBudget} aria-describedby={errors.monthlyBudget?'checkup-budget-error':undefined} onChange={event=>setMonthlyBudget(event.target.value)}/>{errors.monthlyBudget&&<p id="checkup-budget-error" role="alert" className={styles.error}>{errors.monthlyBudget}</p>}<button type="button" className="button-primary" onClick={nextBudget}>Next</button></div>}
       </> : null}
       <p className={styles.trust}>Your answers stay private. I never sell your information.</p>
     </section>}

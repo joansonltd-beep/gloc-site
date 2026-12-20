@@ -9,7 +9,7 @@ export type QuizScreen = {questions:QuizQuestion[]; multi?:boolean; subtext?:str
 export const screens:Record<string,QuizScreen> = content.screens;
 export const consentVersion = 'checkup-consent-v1';
 export const saveError = "I couldn't save your answers just now. Please try again. Trying again won't create a duplicate.";
-export const shortGoals:Record<Branch,string> = {A:'protecting my family',B:'health and critical illness cover',C:'retirement income',D:'a full financial checkup'};
+export const shortGoals:Record<Branch,string> = {A:'protecting my family',B:'health and critical illness insurance',C:'retirement income',D:'a full financial review'};
 const branches:Branch[] = ['A','B','C','D'];
 const uuid = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
 
@@ -18,7 +18,7 @@ export function branchFor(goal:unknown):Branch|null {
   return index>=0?branches[index]:null;
 }
 export function screenFor(step:number,branch:Branch):QuizScreen|null {
-  const key=({1:'goal',2:'dependents',3:'lifeStage',4:'age',8:'health',9:'budgetChoice'} as Record<number,string>)[step] || (step>=5&&step<=7?`${branch}${step}`:'');
+  const key=({1:'goal',2:'dependents',3:'lifeStage',4:'age',5:'income',9:'health',10:'budgetChoice'} as Record<number,string>)[step] || (step>=6&&step<=8?`${branch}${step-1}`:'');
   return screens[key] || null;
 }
 export function normalizeCheckupPhone(value:unknown) {
@@ -38,11 +38,11 @@ export function clearBranchAnswers(answers:QuizAnswers):QuizAnswers {
 export function checkupSourcePage(value:string) {
   try {
     const url=new URL(value,'https://www.joansonbjames.com');
-    if(url.pathname!=='/checkup')return '/checkup';
+    if(url.pathname!=='/review')return '/review';
     const params=new URLSearchParams();
     for(const [key,item] of url.searchParams)if(/^(utm_[a-z0-9_]+|ad[a-z0-9_]*|campaign[a-z0-9_]*|gclid|fbclid)$/.test(key)&&item.length<=160&&!/[\x00-\x1f]/.test(item))params.set(key,item);
-    return '/checkup'+(params.size?'?'+params.toString():'');
-  } catch {return '/checkup';}
+    return '/review'+(params.size?'?'+params.toString():'');
+  } catch {return '/review';}
 }
 export function checkupPrices(budgetChoice:string,monthlyBudget?:number) {
   const index=screens.budgetChoice.questions[0].options.indexOf(budgetChoice);
@@ -59,7 +59,7 @@ export function parseCheckup(body:Record<string,unknown>,now=new Date()) {
   const branch=branchFor(goal);
   if(!uuid.test(requestId)||!firstName||/[<>\x00-\x1f]/.test(firstName)||!whatsapp||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||body.contactConsent!==true||typeof body.marketingConsent!=='boolean'||!branch||body.branch!==branch||body.website||body.consentText!==content.contactConsent||body.consentVersion!==consentVersion)return null;
   const selected:QuizAnswers={goal};
-  for(const step of [2,3,4,5,6,7,8,9]) {
+  for(const step of [2,3,4,5,6,7,8,9,10]) {
     const screen=screenFor(step,branch)!;
     for(const question of screen.questions) {
       const value=body[question.key];
@@ -84,7 +84,7 @@ export function parseCheckup(body:Record<string,unknown>,now=new Date()) {
   if(tierIndex<0)return null;
   const price=prices[tierIndex];
   return {entry:'Checkup lead' as const,requestId,firstName,whatsapp,email,branch,goal,
-    dependents:selected.dependents as string[],lifeStage:selected.lifeStage as string[],age:String(selected.age),
+    dependents:selected.dependents as string[],lifeStage:selected.lifeStage as string[],age:String(selected.age),income:String(selected.income),
     answer5:String(selected.answer5),answer6:String(selected.answer6),answer6b:String(selected.answer6b||''),answer7:String(selected.answer7),answer7b:String(selected.answer7b||''),health:String(selected.health),smoking:String(selected.smoking),
     budgetChoice:typed?'Typed amount':budgetLabel,monthlyBudget:monthlyBudget??'',selectedTier:content.tiers[branch][tierIndex].name,tierMonthly:price.monthly,tierDaily:price.daily,
     contactConsent:true as const,marketingConsent:body.marketingConsent,consentText:content.contactConsent,marketingConsentText:content.marketingConsent,consentVersion,submittedAt:now.toISOString(),sourcePage:checkupSourcePage(text('sourcePage',1600)),website:''};
@@ -92,17 +92,24 @@ export function parseCheckup(body:Record<string,unknown>,now=new Date()) {
 export type CheckupLead = NonNullable<ReturnType<typeof parseCheckup>>;
 
 export function checkupSummary(branch:Branch,answers:QuizAnswers) {
-  const a=(key:string)=>String(answers[key]||'').toLowerCase();
+  const a=(key:string)=>String(answers[key]||'').toLowerCase().replace(/j\$/g,'J$');
   const points:string[]=[];
+  const income=String(answers.income||'');
+  const incomeRange=income.toLowerCase().replace(/j\$/g,'J$');
+  const incomeLine=income && income!=="I'd rather not say" ? branch==='A'
+    ? answers.answer5==="I'm not sure, help me work it out"
+      ? `With an income of ${incomeRange} a month, we'll work out together how long your family would need it replaced.`
+      : `With an income of ${incomeRange} a month, we'll start by working out how much your family would need to replace it for ${a('answer5')}.`
+    : branch==='D' ? `With an income of ${incomeRange} a month, the first thing we'll work out is how much your family would need if that income stopped.` : '' : '';
   if(branch==='A') {
-    points.push(`You want to make sure the people who count on you are looked after if something happens to you. You told me your family would need support for ${a('answer5')}, and your biggest loan is ${a('answer6')}.`);
-    if(answers.answer7==="Yes, but I don't know how much")points.push("Your work cover is a good start. It usually ends when you leave the job, and it isn't sized to your family's needs. We'll look at it together.");
+    points.push(`You want to make sure the people who count on you are looked after if something happens to you. ${incomeLine?incomeLine+' ':''}You told me your family would need support for ${a('answer5')}, and your biggest loan is ${a('answer6')}.`);
+    if(answers.answer7==="Yes, but I don't know how much")points.push("Your life insurance through work is a good start. It usually ends when you leave the job, and it isn't sized to your family's needs. We'll look at it together.");
     if(["No, I don't have any through work","I'm self-employed or run a business"].includes(String(answers.answer7)))points.push("At the moment, your family would have no life insurance payout to fall back on. That's the first thing I'd fix.");
     if(screens.A6.questions[0].options.indexOf(String(answers.answer6))>=2)points.push('Mortgage protection pays the lender. Your family would still need money to live on.');
   }
   if(branch==='B') {
-    points.push(`You want to make sure a big medical bill or a serious diagnosis doesn't set your family back. You're looking at cover for ${a('answer5')}, and your top priority is ${a('answer6')}.`);
-    if(['Only my NHF card','No health cover'].includes(String(answers.answer7)))points.push('Right now, a hospital stay or surgery would come out of your own pocket.');
+    points.push(`You want to make sure a big medical bill or a serious diagnosis doesn't set your family back. You're looking at insurance for ${a('answer5')}, and your top priority is ${a('answer6')}.`);
+    if(['Only my NHF card','No health insurance'].includes(String(answers.answer7)))points.push('Right now, a hospital stay or surgery would come out of your own pocket.');
     if(['Less than 1 month','1 to 3 months'].includes(String(answers.answer7b)))points.push('If an illness stopped you from working, your savings would run low quickly. A critical illness lump sum would give you breathing room.');
   }
   if(branch==='C') {
@@ -111,12 +118,12 @@ export function checkupSummary(branch:Branch,answers:QuizAnswers) {
     if(answers.answer6==="Yes, through my employer's pension plan")points.push("You're already building something. We'll check whether your contributions are on track for your target age, and whether adding your own scheme could lower your tax.");
   }
   if(branch==='D') {
-    points.push("You want the full picture: protection for your family, medical cover and a plan for retirement. Here's what stood out from your answers.");
+    points.push("You want the full picture: protection for your family, medical insurance and a plan for retirement. "+(incomeLine?incomeLine+' ':'')+"Here's what stood out from your answers.");
     if(['Less than 1 month','1 to 3 months'].includes(String(answers.answer5)))points.push(`If your income stopped, your household could only cover bills for ${a('answer5')}.`);
-    if(['Only my NHF card','No health cover'].includes(String(answers.answer6)))points.push('Major medical costs would come out of pocket today.');
+    if(['Only my NHF card','No health insurance'].includes(String(answers.answer6)))points.push('Major medical costs would come out of pocket today.');
     if(['No, only NIS','No, nothing yet'].includes(String(answers.answer7)))points.push('Your retirement income would depend mainly on NIS.');
   }
-  if(answers.smoking==='Yes')points.push("Because you smoke or vape, the same budget buys less life and critical illness cover. I'll show you how that changes if you stop for 12 months.");
+  if(answers.smoking==='Yes')points.push("Because you smoke or vape, the same budget buys less life and critical illness insurance. I'll show you how that changes if you stop for 12 months.");
   if(answers.health==="I'm managing a condition like high blood pressure or diabetes")points.push("A health condition doesn't rule you out. Some plans ask for more medical details, and I'll guide you to insurers that fit your situation.");
   return points;
 }

@@ -1,4 +1,4 @@
-# Coverage & Wealth Checkup preview
+# Coverage & Wealth Review preview
 
 Production is unchanged. Do not merge this branch into main or publish the quiz until Joanson has tested it and explicitly approved it.
 
@@ -6,13 +6,13 @@ Production is unchanged. Do not merge this branch into main or publish the quiz 
 
 - Source: `C:/Users/joeyb/Claude/Coverage-Checkup-Website-Handoff.md`.
 - Branch: `codex/coverage-checkup-preview`, based on main `b6437a8`.
-- Eleven screens, branches A to D, supplied results copy, budget brackets and whole-dollar custom amounts.
+- Twelve screens, branches A to D, income ranges after age, supplied results copy, budget brackets and whole-dollar custom amounts. Internal file/component names and Checkup Leads identifiers remain unchanged.
 - Results are gated on the signed receiver confirming the same Request ID. No simulated saves or public read endpoint.
 - Dedicated site setting `checkupWhatsappNumber` defaults to 18762109898, confirmed by Joanson. Normal website WhatsApp remains 18763120015.
 - The page is unlinked, noindex/nofollow and absent from the sitemap. No conversion event is emitted by this feature, including tests.
 - No WhatsApp questionnaire files, receiver secrets, permissions or Vercel settings were changed. The existing receiver was extended with the checkup handler after the owner confirmed browser access.
 
-## Receiver activation completed — December 20, 2026
+## Previous receiver activation — December 20, 2026
 
 The existing Apps Script web app now runs version 15. Its endpoint, execute-as owner, access settings and secret are unchanged. Version 14 remains available for rollback. The original live source was preserved exactly apart from newline normalization, one new Checkup lead route after the WhatsApp lead route, and the appended functions in `docs/checkup-receiver-additions.gs`.
 
@@ -28,9 +28,17 @@ Each branch's results link targets 876-210-9898 and includes its selected tier, 
 
 This activates storage for the protected preview only; the production website does not include the quiz. Production publication still requires Joanson's explicit approval after testing.
 
-## Necessary receiver additions beyond the literal sample
+## Review update: owner receiver step still required
 
-The sample receiver ignored repeat IDs entirely, but results are shown after saving and visitors can then select another tier. The implementation updates only the three tier columns on the existing row when the same ID and contact details are received. This records later selections without duplicate rows. It also preserves both exact consent texts in the Consent text cell, while their separate answers and consent version remain in their own columns.
+The new route is `/review` on the same preview branch. Production `/checkup` and `/review` are not published. Find the quiz files on GitHub by selecting `codex/coverage-checkup-preview`, rather than `main`.
+
+The owner's new handoff explicitly assigns the live Apps Script update to the owner. This update has therefore changed only the repository receiver copies, not the live script. Replace CHECKUP_HEADERS, saveCheckupLead and testCheckupLeadRow using `docs/checkup-receiver-additions.gs`, then save and deploy a new version of the existing web app. Retain the same URL, secret and every unrelated function. Existing version 15 currently stores only 29 columns and will not store the new income answer.
+
+The supplied replacement is copied exactly into both receiver files. It appends Monthly income (before deductions) as column AD, after Request ID in AC, and leaves old records and column positions intact. The tests verify both new-tab creation and the 29-to-30-column migration.
+
+This exact replacement changes previous behaviour: repeat IDs acknowledge the original save without updating the selected tier. The results screen and WhatsApp message can reflect a later selection while the spreadsheet keeps the original one. It also stores only contactConsent text, rather than the concatenated optional marketing text. The marketing consent answer still has its separate column. These differences are retained as supplied, not silently corrected.
+
+After the owner deploys the receiver, complete the four preview paths and confirm income in AD. Use ranges for two runs and “I'd rather not say” for the others. Mark synthetic Victor Lengham rows Test / GPT: ignore / Do not contact. Do not delete real records. Production still requires the owner's explicit approval.
 
 ## Copy and operational review before production
 
@@ -55,7 +63,7 @@ The supplied copy is retained in the preview. These claims need confirmation or 
 
 ## Test status
 
-Parser and API tests use synthetic data and mocked storage. The standalone receiver is tested against a spreadsheet double for all 29 columns, literal text, numeric money cells, duplicate protection and tier updates. Deployed preview integration is also verified against the real private spreadsheet with five clearly marked synthetic rows, as described above.
+Parser and API tests use synthetic data and mocked storage. The standalone receiver is tested against a spreadsheet double for all 30 columns, literal text, numeric money cells, duplicate protection and migration from the existing 29-column tab. Deployed preview integration is also verified against the real private spreadsheet with five clearly marked synthetic rows, as described above.
 
 ## Verified locally
 
@@ -72,3 +80,21 @@ Parser and API tests use synthetic data and mocked storage. The standalone recei
 - The deployed preview results screen, real spreadsheet writes for all four branches, tier updates without duplicates, typed numeric budget and WhatsApp CTA destination/message were subsequently verified on December 20, 2026.
 
 The final contact Back button returns directly to the budget screen, skipping the timed interstitial. This prevents a reduced-motion user from being immediately sent forward to contact again.
+
+## Review update verification
+
+- Income is required and restricted server-side to the six exact supplied answers.
+- Step 5 is income; branch questions are steps 6–8, health is 9, budget is 10, interstitial is 11 and contact is 12. Back from contact skips the interstitial and returns to budget.
+- Income summary sentences appear only for A/D when income is disclosed. Currency stays J$ while words such as under/over use lower case. No substituted curly brackets are rendered.
+- Exact wording changes and renamed health tiers feed both saved payloads and WhatsApp messages. The results CTA label is unchanged.
+- The standalone receiver matches the new prompt exactly. All unrelated booking-sheet code is unchanged.
+- Previous live integration evidence above applies to the old 11-step preview and version 15. New income-column live verification remains pending the owner's assigned receiver deployment.
+
+[Human Review: Cliché Check]
+
+- Flagged Phrase: "for until my youngest child finishes school"
+  Tell / Habit: The supplied sentence inserts “for” before every answer, including answers starting with “until”.
+  Suggested Fix: Use “until my youngest child finishes school” without the preceding “for” for that answer.
+- Flagged Phrase: "You told me your family would need support for i'm not sure, help me work it out"
+  Tell / Habit: The retained earlier summary inserts the uncertainty option into a duration sentence.
+  Suggested Fix: Omit that duration sentence when the visitor chooses “I'm not sure, help me work it out”.
