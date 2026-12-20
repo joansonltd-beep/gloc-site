@@ -10,7 +10,7 @@ import localFont from "next/font/local";
 import Link from "next/link";
 import Script from "next/script";
 const GOOGLE_ADS_ID="AW-18282133568";
-import { buildWhatsAppLink } from "@/config/site";
+import FooterWhatsAppLink from '@/components/FooterWhatsAppLink';
 import SocialLinks from "@/components/SocialLinks";
 import SiteNav from "@/components/SiteNav";
 import { SiteSettingsProvider } from "@/components/SiteSettingsProvider";
@@ -126,7 +126,7 @@ gtag('config', '${GOOGLE_ADS_ID}');`}
               <Link href="/book">Start a conversation</Link>
               <Link href="/tools">Tools &amp; resources</Link>
               <Link href="/contact">Get in touch</Link>
-              <a href={buildWhatsAppLink(settings.whatsappNumber, "Hi Joanson, I've come across your website, and I'd like to discuss my financial goals with you.")} target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+              <FooterWhatsAppLink />
               <Link href="/privacy">Privacy policy</Link>
               <Link href="/credits">Image &amp; map credits</Link>
               <SocialLinks settings={settings} />
