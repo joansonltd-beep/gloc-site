@@ -25,7 +25,7 @@ export function trackBookingConversion(sendTo: string, requestId: string): boole
     } else {
       // Use the existing tag's queue if its initialization is still loading.
       w.dataLayer = w.dataLayer || [];
-      const queue = function (..._args: unknown[]) { w.dataLayer!.push(arguments); };
+      const queue = (...args: unknown[]) => { w.dataLayer!.push(args); };
       queue('event', 'conversion', parameters);
     }
     sent.add(key);
