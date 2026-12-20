@@ -128,7 +128,6 @@ export default function CheckupQuiz() {
         {screen.multi&&<button type="button" className="button-primary" disabled={!screen.questions.every(question=>Array.isArray(answers[question.key])&&(answers[question.key] as string[]).length)} onClick={nextMulti}>Next</button>}
         {step===10&&typed&&<div className={styles.custom}><label htmlFor="checkup-budget">Monthly amount in J$</label><input id="checkup-budget" inputMode="numeric" type="number" min={2000} max={1000000} step={1} value={monthlyBudget} aria-describedby={errors.monthlyBudget?'checkup-budget-error':undefined} onChange={event=>setMonthlyBudget(event.target.value)}/>{errors.monthlyBudget&&<p id="checkup-budget-error" role="alert" className={styles.error}>{errors.monthlyBudget}</p>}<button type="button" className="button-primary" onClick={nextBudget}>Next</button></div>}
       </> : null}
-      <p className={styles.trust}>Your answers stay private. I never sell your information.</p>
     </section>}
     <footer className={styles.important}><h2>Important information</h2>{copy.footer.map(paragraph=><p key={paragraph}>{paragraph}</p>)}</footer>
   </div>;

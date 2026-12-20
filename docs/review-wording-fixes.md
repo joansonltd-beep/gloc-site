@@ -133,3 +133,5 @@ References for removing only these synthetic test rows if desired:
 Apps Script, sheet layout/schema, storage fields and WhatsApp settings were not edited. Only the requested wording/display changes are in this branch.
 
 Owner follow-up: removed “coverage review” from the CTA. Final label is “Book My Free Review”. The Coverage & Wealth Review page name and pre-filled WhatsApp message remain unchanged.
+
+Owner follow-up: removed the repeated question-screen line “Your answers stay private. I never sell your information.” All consent fields and privacy disclosures remain unchanged.
