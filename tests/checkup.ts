@@ -43,6 +43,36 @@ for(const branch of ['A','B','C','D'] as const) {
 }
 assert.ok(checkupSummary('A',{...valid,income:'Under J$80,000',answer5:"I'm not sure, help me work it out"} as never)[0].includes("With an income of under J$80,000 a month, we'll work out together how long your family would need it replaced."));
 
+// Every summary option should read as a sentence addressed to the visitor.
+for(const income of ['J$150,000 to J$300,000',"I'd rather not say"]) {
+  for(const answer5 of checkupContent.screens.A5.questions[0].options) {
+    for(const answer6 of checkupContent.screens.A6.questions[0].options) {
+      const summary=checkupSummary('A',{...valid,income,answer5,answer6} as never)[0];
+      assert.ok(!summary.includes('your biggest loan is no major loans'));
+      assert.ok(!summary.includes('for until'));
+      assert.ok(!summary.includes("support for i'm not sure"));
+      assert.equal((summary.match(/about 5 years/g)||[]).length,answer5==='About 5 years'?1:0);
+      if(answer6==='No major loans')assert.ok(summary.includes("You don't have any major loans."));
+    }
+  }
+}
+const recipients=['you','you and your partner','you and your children','your whole household','your parents or an older relative'];
+checkupContent.screens.B5.questions[0].options.forEach((answer5,index)=>{
+  const summary=checkupSummary('B',{...sample('B'),answer5} as never)[0];
+  assert.ok(summary.includes('insurance for '+recipients[index]+','));
+  assert.ok(!/for (just me|me and|my whole|my parents)/i.test(summary));
+});
+for(const answer5 of checkupContent.screens.C5.questions[0].options)for(const answer7 of checkupContent.screens.C7.questions[0].options) {
+  const summary=checkupSummary('C',{...sample('C'),answer5,answer7} as never)[0];
+  assert.ok(!/\bi\b|planning for living|i want|i haven't|undefined/.test(summary));
+}
+assert.ok(checkupSummary('C',{...sample('C'),answer7:'Living about the way I live now'} as never)[0].includes('a retirement that lets you live about the way you live now'));
+assert.ok(checkupSummary('C',{...sample('C'),answer5:"I haven't thought about it yet",answer7:'Living about the way I live now'} as never)[0].includes("You're 18 to 29 and you haven't picked a retirement age yet. You're planning for a retirement that lets you live about the way you live now."));
+assert.ok(checkupContent.tiers.A[1].copy.startsWith('Your family would have money for the home and day-to-day bills.'));
+assert.equal(checkupContent.tiers.D[2].copy,'Your family, your health and your retirement each have their own plan.');
+assert.ok(!checkupContent.tiers.D[2].copy.includes('Every part of your financial life'));
+assert.ok(!checkupContent.footer.join(' ').includes('offer cover'));
+
 for(const override of [{firstName:''},{firstName:'<script>'},{firstName:'x'.repeat(101)},{email:'bad'},{email:'x'.repeat(255)},{whatsapp:'2025550100'},{whatsapp:'876555010'},{requestId:'bad'},{contactConsent:false},{marketingConsent:'true'},{branch:'D'},{website:'spam'},{selectedTier:'made up'},{consentVersion:'bad'},{consentText:'changed'},{dependents:['Nobody right now, only me','My children']},{dependents:['My children','My children']},{lifeStage:[]}])assert.equal(parseCheckup({...valid,...override}),null,JSON.stringify(override));
 assert.equal(parseCheckup({...valid,status:'Test',tierMonthly:1,tierDaily:1})!.tierMonthly,7500);
 assert.ok(!('status' in parseCheckup({...valid,status:'Test'})!));

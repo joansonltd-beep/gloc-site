@@ -347,7 +347,7 @@
         "label": "Recommended",
         "name": "Family Income Plan",
         "description": "Term life sized to replace your income for the time you chose, a critical illness rider, and premium waiver if you become disabled.",
-        "copy": "Your family keeps a home and an income. If you're diagnosed with a covered serious illness, part of your life insurance pays out early so you can focus on getting better.",
+        "copy": "Your family would have money for the home and day-to-day bills. If you're diagnosed with a covered serious illness, part of your life insurance pays out early so you can focus on getting better.",
         "extra": ""
       },
       {
@@ -423,7 +423,7 @@
         "label": "Comprehensive",
         "name": "Complete Blueprint",
         "description": "Term life sized to replace your income, standalone critical illness insurance, a full health plan including overseas treatment where offered, and a pension contribution set for your target retirement age.",
-        "copy": "Every part of your financial life has a plan behind it.",
+        "copy": "Your family, your health and your retirement each have their own plan.",
         "extra": ""
       }
     ]
@@ -433,7 +433,7 @@
   "privacy": "I collect your name, contact details and quiz answers to prepare your blueprint and contact you about it. Only I and my authorized team can see them. I share them with an insurer only when you ask me to get you a quote. I keep this information for up to 24 months unless you become a client, and then for as long as the law requires. You can ask to see, correct or delete your information, or withdraw your consent, at any time by replying to any of my messages.",
   "disclaimer": "Illustrative estimate, subject to underwriting and policy terms. This is the monthly amount I would design your plan around. The final amount insured and your premium are confirmed after we speak.",
   "footer": [
-    "All figures shown are illustrative estimates, subject to underwriting and policy terms. They are not a quote, an offer of insurance or a guarantee of insurance. Final premiums, amounts insured and benefits depend on your age, health, lifestyle, occupation and the insurer's approval. An insurer may offer cover on different terms, add exclusions, charge a higher premium or decline an application. Insurance benefits are paid only according to the terms, conditions, waiting periods and exclusions of the policy issued. Pension and investment values are not guaranteed. They can go down as well as up and depend on fund performance, fees and charges. Projections using an assumed rate of return are examples only. The tax treatment of contributions to approved retirement schemes depends on your circumstances and current Tax Administration Jamaica rules, so please confirm with a qualified tax advisor. This information is general and does not count as financial advice until we have spoken.",
+    "All figures shown are illustrative estimates, subject to underwriting and policy terms. They are not a quote, an offer of insurance or a guarantee of insurance. Final premiums, amounts insured and benefits depend on your age, health, lifestyle, occupation and the insurer's approval. An insurer may offer insurance on different terms, add exclusions, charge a higher premium or decline an application. Insurance benefits are paid only according to the terms, conditions, waiting periods and exclusions of the policy issued. Pension and investment values are not guaranteed. They can go down as well as up and depend on fund performance, fees and charges. Projections using an assumed rate of return are examples only. The tax treatment of contributions to approved retirement schemes depends on your circumstances and current Tax Administration Jamaica rules, so please confirm with a qualified tax advisor. This information is general and does not count as financial advice until we have spoken.",
     "Joanson Baptiste James is a Financial Advisor with Bulwark Insurance Agency, which is registered with Jamaica's Financial Services Commission (FSC). Plans are underwritten by Guardian Life, Sagicor Life Jamaica and JN Life."
   ],
   "insights": {

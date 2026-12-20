@@ -13,7 +13,7 @@ export default function CheckupQuiz() {
   const [contact,setContact]=useState({firstName:'',whatsapp:'',email:'',contactConsent:false,marketingConsent:false,website:''});
   const [errors,setErrors]=useState<Record<string,string>>({});
   const [status,setStatus]=useState<'idle'|'sending'|'saved'>('idle');
-  const [tier,setTier]=useState<TierIndex>(1),[phase,setPhase]=useState(0);
+  const [tier,setTier]=useState<TierIndex>(1);
   const [savedReference,setSavedReference]=useState('');
   const [savingTier,setSavingTier]=useState(false),[saveFailed,setSaveFailed]=useState(false);
   const requestId=useRef(''),sourcePage=useRef(''),heading=useRef<HTMLHeadingElement>(null),inFlight=useRef(false);
@@ -22,15 +22,14 @@ export default function CheckupQuiz() {
   const screen=screenFor(step,branch);
   const typed=answers.budgetChoice===copy.screens.budgetChoice.questions[0].options[4];
   const prices=checkupPrices(String(answers.budgetChoice||''),typed?Number(monthlyBudget):undefined);
-  const moveTo=useCallback((next:number)=>{setPhase(0);setErrors({});setStep(next);},[]);
+  const moveTo=useCallback((next:number)=>{setErrors({});setStep(next);},[]);
 
   useEffect(()=>{heading.current?.focus();},[step,status]);
   useEffect(()=>{
     if(step!==11)return;
     const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const timers=[700,1700,2700].map((delay,index)=>setTimeout(()=>setPhase(index+1),reduced?0:delay));
-    timers.push(setTimeout(()=>moveTo(12),reduced?0:4000));
-    return ()=>timers.forEach(clearTimeout);
+    const timer=setTimeout(()=>moveTo(12),reduced?0:4000);
+    return ()=>clearTimeout(timer);
   },[step,moveTo]);
 
   function pick(key:string,value:string) {
@@ -90,23 +89,24 @@ export default function CheckupQuiz() {
     {status==='saved'&&prices ? <section aria-label="Your blueprint" className={styles.results}>
       <h2 ref={heading} tabIndex={-1}>{contact.firstName.trim()}, here&apos;s your Coverage &amp; Wealth Blueprint</h2>
       <p>Based on what you told me, here&apos;s where you stand and three ways to move forward.</p>
-      <div className={styles.summary}>{checkupSummary(branch,answers).map(paragraph=><p key={paragraph}>{paragraph}</p>)}<p className={styles.disclaimer}>{copy.disclaimer}</p></div>
+      <div className={styles.summary}>{checkupSummary(branch,answers).map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div>
       <div className={styles.tiers} role="group" aria-label="Choose a starting point">
         {copy.tiers[branch].map((option,index)=><section key={option.name} className={styles.tier} data-selected={tier===index}>
           <button type="button" aria-pressed={tier===index} disabled={savingTier} onClick={()=>selectTier(index as TierIndex)}><span>{option.label}</span><span className={styles.tierName}>{option.name}</span>{index===1&&<span className={styles.suggested}>Suggested starting point for you</span>}</button>
           <p>{option.description}</p><p>{option.copy}</p>
           {branch==='B'&&index===0&&answers.budgetChoice===copy.screens.budgetChoice.questions[0].options[0]&&answers.answer5!=='Just me'&&<p>{option.extra}</p>}
-          <p className={styles.price}>{money(prices[index].monthly)} a month <span>about {money(prices[index].daily)} a day</span></p><p className={styles.disclaimer}>{copy.disclaimer}</p>
+          <p className={styles.price}>{money(prices[index].monthly)} a month <span>about {money(prices[index].daily)} a day</span></p>
         </section>)}
       </div>
+      <p className={styles.disclaimer}>{copy.disclaimer}</p>
       <p role="status" aria-live="polite">{savingTier?'Saving your selection...':''}</p>
       {saveFailed&&<p role="alert">{saveError}</p>}
       <section className={styles.cta}><h2>Let&apos;s go through it together</h2><p>I&apos;ll go through your blueprint with you, answer your questions and confirm real prices from the insurers. You&apos;re not obliged to buy anything.</p>
-        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Coverage & Wealth Review. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Lock In My Free 15-Min Coverage Review</a>
+        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Coverage & Wealth Review. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Book My Free Coverage Review</a>
       </section>
     </section> : <section className={styles.screen} aria-label="Review questions">
       <div className={styles.progress}><span>Step {step} of 12</span>{step>1&&<button type="button" disabled={status==='sending'} onClick={()=>moveTo(step===12?10:step-1)}>Back</button>}</div>
-      {step===11 ? <><h2 ref={heading} tabIndex={-1}>Calculating your custom protection &amp; pension gap...</h2><ul className={styles.checklist}>{['Reviewing who depends on you','Matching your answers to plan types','Fitting options to your budget'].map((line,index)=><li key={line}><span aria-label={phase>index?'Complete':'Pending'}>{phase>index?'✓':'○'}</span>{line}</li>)}</ul><p className={styles.insight}>{copy.insights[branch]}</p></> : step===12 ? <>
+      {step===11 ? <><h2 ref={heading} tabIndex={-1}>Putting your options together...</h2><p className={styles.insight}>{copy.insights[branch]}</p></> : step===12 ? <>
         <h2 ref={heading} tabIndex={-1}>Your blueprint is ready. Where should I send it?</h2><p>You&apos;ll see your results on the next screen.</p>
         <form onSubmit={submit} noValidate className={styles.contact}>
           <div hidden aria-hidden="true"><label>Website<input tabIndex={-1} autoComplete="off" value={contact.website} onChange={event=>updateContact('website',event.target.value)}/></label></div>
