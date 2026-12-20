@@ -110,3 +110,24 @@ All remaining words in the two plan descriptions and footer are unchanged. The p
   Suggested Fix: “life insurance may help your family with expenses after your death, subject to the policy terms.”
 
 These suggestions were not applied.
+
+## Verification and synthetic test references
+
+Preview: https://gloc-site-git-codex-review-wording-fixes-gloc-s-projects1.vercel.app/review
+
+Vercel deployment GSPtUcTsvm1UjtnVbZG5VPbPU1cy succeeded for commit fea465b. Main remains cd3bfd3; no production publication or merge occurred.
+
+The optimized Next.js build (128 routes), TypeScript, scoped lint and feature/API/receiver tests passed. Repository-wide ESLint was run and still reports 29 existing errors and 14 warnings outside this change. npm is unavailable in the shell, so the same script targets were run directly through Node.
+
+All four browser paths were completed using fictional Victor Lengham, test@example.com and the existing fictional test number. No real leads were submitted. No WhatsApp message was sent and no conversion was emitted. Each result was read for grammar. The pause heading is updated, the ticking checklist is absent, the CTA uses the new label, the disclaimer occurs exactly once and its DOM position is directly after the plans, outside the plan cards. The WhatsApp destination and pre-filled message remain unchanged.
+
+References for removing only these synthetic test rows if desired:
+
+| Goal | Reference | Full Request ID |
+|---|---|---|
+| A | 10869E15 | 10869e15-376c-4791-a40d-c6e7a67fb7ef |
+| B | F79103E8 | f79103e8-3860-4b68-96e3-f4e53effc2aa |
+| C | 9ECB7067 | 9ecb7067-a03f-4d1e-8b4b-690ec198d5a1 |
+| D | CAE5D8AB | cae5d8ab-2a23-41b0-9a35-dd03483556ac |
+
+Apps Script, sheet layout/schema, storage fields and WhatsApp settings were not edited. Only the requested wording/display changes are in this branch.
