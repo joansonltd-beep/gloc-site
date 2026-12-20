@@ -25,7 +25,11 @@ export function trackBookingConversion(sendTo: string, requestId: string): boole
     } else {
       // Use the existing tag's queue if its initialization is still loading.
       w.dataLayer = w.dataLayer || [];
-      const queue = (...args: unknown[]) => { w.dataLayer!.push(args); };
+      const queue: (...args: unknown[]) => void = function () {
+        // Google's command queue uses an Arguments object, so preserve that format.
+        // eslint-disable-next-line prefer-rest-params
+        w.dataLayer!.push(arguments);
+      };
       queue('event', 'conversion', parameters);
     }
     sent.add(key);
