@@ -98,3 +98,9 @@ The final contact Back button returns directly to the budget screen, skipping th
 - Flagged Phrase: "You told me your family would need support for i'm not sure, help me work it out"
   Tell / Habit: The retained earlier summary inserts the uncertainty option into a duration sentence.
   Suggested Fix: Omit that duration sentence when the visitor chooses “I'm not sure, help me work it out”.
+
+Validation commands: npm is unavailable in this host shell, so the same script targets were run directly with Node: ESLint, Next build --webpack and TypeScript. Feature/parser/API/receiver tests pass. Budget quote, quote request and WhatsApp receiver regression tests pass. Full lint retains 29 unrelated errors and 14 warnings. The existing booking-sheet regression test fails at its first saved assertion on both the previous commit and this update; all receiver code before CHECKUP_HEADERS is byte-for-byte unchanged.
+
+Deployed preview bdf01d9 passed all four updated browser paths. A used J$150,000 to J$300,000; D used Under J$80,000; B/C used “I'd rather not say”. A/D showed the supplied income line; B/C omitted it. New title, 12-step progress, swapped wording, health plan names and WhatsApp Review message/destination were verified. No curly-bracket placeholders appeared in results. No WhatsApp message or Google Ads conversion was sent. Four new test rows 7–10 are marked Test with GPT-ignore / Do not contact notes. The current live receiver still has 29 columns, confirmed by metadata; no income-column save is claimed. The replacement receiver's 30-column writes and existing-tab migration passed isolated tests.
+
+Local optimized build completed 128 routes; /review is present and /checkup is absent. TypeScript and scoped lint passed. Vercel preview deployment 13dDgrzhFtuF21qPsieaP23utEvq is Ready. Desktop layout checked. The attempted mobile viewport override remained 1280px, so this update's mobile layout was not verified at 390px. No layout CSS changed.
