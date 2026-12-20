@@ -122,7 +122,7 @@ export default function CheckupQuiz() {
         <h2 ref={heading} tabIndex={-1}>{screen.questions[0].heading}</h2>{screen.subtext&&<p>{screen.subtext}</p>}
         {screen.questions.map((question,index)=><div key={question.key} className={styles.question} role="group" aria-label={question.heading}>
           {index>0&&<h3>{question.heading}</h3>}
-          {question.options.map(option=><button className={styles.answer} type="button" key={option} aria-pressed={screen.multi?(answers[question.key] as string[]||[]).includes(option):answers[question.key]===option} onClick={()=>pick(question.key,option)}>{option}</button>)}
+          {question.options.map(option=><button className={styles.answer} type="button" key={option} aria-pressed={screen.multi?(answers[question.key] as string[]||[]).includes(option):answers[question.key]===option} onClick={()=>pick(question.key,option)}>{question.key==='goal'?option.replace(/\s*\([^)]*\)$/,''):option}</button>)}
         </div>)}
         {screen.helper&&<p className={styles.helper}>{screen.helper}</p>}
         {screen.multi&&<button type="button" className="button-primary" disabled={!screen.questions.every(question=>Array.isArray(answers[question.key])&&(answers[question.key] as string[]).length)} onClick={nextMulti}>Next</button>}
