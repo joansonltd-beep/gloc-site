@@ -1,0 +1,428 @@
+{
+  "screens": {
+    "goal": {
+      "questions": [
+        {
+          "key": "goal",
+          "heading": "What would you like to sort out first?",
+          "options": [
+            "Protect my family if something happens to me (Life Insurance)",
+            "Cover big medical bills or a serious diagnosis (Health & Critical Illness)",
+            "Build income for retirement (Pensions)",
+            "Look at everything together (Full Financial Checkup)"
+          ]
+        }
+      ],
+      "multi": false,
+      "subtext": "Pick the one that matters most right now. We'll cover the rest when we speak."
+    },
+    "dependents": {
+      "questions": [
+        {
+          "key": "dependents",
+          "heading": "Who counts on your income?",
+          "options": [
+            "My partner or spouse",
+            "My children",
+            "My parents or an older relative",
+            "Brothers, sisters or other family",
+            "Nobody right now, only me"
+          ]
+        }
+      ],
+      "multi": true,
+      "subtext": "Select all that apply."
+    },
+    "lifeStage": {
+      "questions": [
+        {
+          "key": "lifeStage",
+          "heading": "Which of these describes you today?",
+          "options": [
+            "Single",
+            "Married or living with a partner",
+            "Raising young children",
+            "Paying a mortgage (NHT, bank or building society)",
+            "Running my own business or self-employed"
+          ]
+        }
+      ],
+      "multi": true,
+      "subtext": "Select all that apply."
+    },
+    "age": {
+      "questions": [
+        {
+          "key": "age",
+          "heading": "How old are you?",
+          "options": [
+            "18 to 29",
+            "30 to 39",
+            "40 to 49",
+            "50 to 59",
+            "60 or older"
+          ]
+        }
+      ],
+      "multi": false,
+      "subtext": "Age is one of the biggest things that affects what cover costs, so this keeps the numbers realistic."
+    },
+    "budgetChoice": {
+      "questions": [
+        {
+          "key": "budgetChoice",
+          "heading": "What monthly amount would feel comfortable for your protection and savings?",
+          "options": [
+            "Under J$10,000 a month",
+            "J$10,000 to J$25,000 a month",
+            "J$25,000 to J$50,000 a month",
+            "J$50,000 or more a month",
+            "I'd like to type my own amount"
+          ]
+        }
+      ],
+      "multi": false,
+      "subtext": "This is a starting point, not a commitment. I'll design around it."
+    },
+    "A5": {
+      "questions": [
+        {
+          "key": "answer5",
+          "heading": "If your income stopped tomorrow, how long would your family need support?",
+          "options": [
+            "About 3 years, to give them time to adjust",
+            "About 5 years",
+            "About 10 years",
+            "Until my youngest child finishes school",
+            "I'm not sure, help me work it out"
+          ]
+        }
+      ],
+      "subtext": "Think about school fees, bills and the mortgage."
+    },
+    "A6": {
+      "questions": [
+        {
+          "key": "answer6",
+          "heading": "What is your biggest loan right now?",
+          "options": [
+            "No major loans",
+            "Under J$5 million",
+            "J$5 million to J$15 million",
+            "J$15 million to J$30 million",
+            "Over J$30 million"
+          ]
+        }
+      ],
+      "subtext": "A rough figure is fine.",
+      "helper": "Mortgage life cover from your lender usually pays off the bank. It doesn't leave anything for your family to live on."
+    },
+    "A7": {
+      "questions": [
+        {
+          "key": "answer7",
+          "heading": "Do you have life insurance through your job?",
+          "options": [
+            "Yes, and I know how much it pays",
+            "Yes, but I don't know how much",
+            "No, I don't have any through work",
+            "I'm self-employed or run a business",
+            "I have my own personal policy already"
+          ]
+        }
+      ],
+      "helper": "Group life through work usually ends when you leave the job."
+    },
+    "B5": {
+      "questions": [
+        {
+          "key": "answer5",
+          "heading": "Who do you want health cover for?",
+          "options": [
+            "Just me",
+            "Me and my partner",
+            "Me and my children",
+            "My whole household",
+            "My parents or an older relative"
+          ]
+        }
+      ]
+    },
+    "B6": {
+      "questions": [
+        {
+          "key": "answer6",
+          "heading": "What matters most to you in a health plan?",
+          "options": [
+            "Doctor visits, tests and prescriptions",
+            "Hospital stays and surgery",
+            "Treatment overseas for serious illness",
+            "All of the above"
+          ]
+        }
+      ]
+    },
+    "B7": {
+      "questions": [
+        {
+          "key": "answer7",
+          "heading": "What health cover do you have now?",
+          "options": [
+            "Group health through my job",
+            "My own private health plan",
+            "Only my NHF card",
+            "No health cover"
+          ]
+        },
+        {
+          "key": "answer7b",
+          "heading": "If a serious illness kept you from working, how many months could you pay your bills?",
+          "options": [
+            "Less than 1 month",
+            "1 to 3 months",
+            "3 to 6 months",
+            "More than 6 months"
+          ]
+        }
+      ]
+    },
+    "C5": {
+      "questions": [
+        {
+          "key": "answer5",
+          "heading": "When would you like to stop working full-time?",
+          "options": [
+            "Before 55",
+            "55 to 59",
+            "60 to 64",
+            "65 or later",
+            "I haven't thought about it yet"
+          ]
+        }
+      ]
+    },
+    "C6": {
+      "questions": [
+        {
+          "key": "answer6",
+          "heading": "Are you putting money into an approved pension right now?",
+          "options": [
+            "Yes, through my employer's pension plan",
+            "Yes, through my own retirement scheme",
+            "No, only NIS deductions from my pay",
+            "No, I'm not contributing to anything yet",
+            "I'm not sure what my job offers"
+          ]
+        }
+      ]
+    },
+    "C7": {
+      "questions": [
+        {
+          "key": "answer7",
+          "heading": "What kind of retirement are you planning for?",
+          "options": [
+            "Covering the basics: bills, food and medication",
+            "Living about the way I live now",
+            "Travel, helping family and doing more",
+            "I want to retire early and keep working on my own terms"
+          ]
+        }
+      ]
+    },
+    "D5": {
+      "questions": [
+        {
+          "key": "answer5",
+          "heading": "If your income stopped tomorrow, how long could your household keep up with the bills?",
+          "options": [
+            "Less than 1 month",
+            "1 to 3 months",
+            "3 to 6 months",
+            "More than 6 months"
+          ]
+        }
+      ]
+    },
+    "D6": {
+      "questions": [
+        {
+          "key": "answer6",
+          "heading": "What health cover do you have now?",
+          "options": [
+            "Group health through my job",
+            "My own private health plan",
+            "Only my NHF card",
+            "No health cover"
+          ]
+        },
+        {
+          "key": "answer6b",
+          "heading": "Who would you want covered?",
+          "options": [
+            "Just me",
+            "Me and my partner",
+            "Me and my children",
+            "My whole household"
+          ]
+        }
+      ]
+    },
+    "D7": {
+      "questions": [
+        {
+          "key": "answer7",
+          "heading": "Are you putting money into an approved pension right now?",
+          "options": [
+            "Yes, through my employer",
+            "Yes, through my own retirement scheme",
+            "No, only NIS",
+            "No, nothing yet"
+          ]
+        },
+        {
+          "key": "answer7b",
+          "heading": "When would you like to stop working full-time?",
+          "options": [
+            "Before 55",
+            "55 to 59",
+            "60 to 64",
+            "65 or later"
+          ]
+        }
+      ]
+    },
+    "health": {
+      "questions": [
+        {
+          "key": "health",
+          "heading": "How would you describe your health overall?",
+          "options": [
+            "Very good, no ongoing conditions",
+            "Good, with a minor issue I keep an eye on",
+            "I'm managing a condition like high blood pressure or diabetes",
+            "I'd rather talk about it on our call"
+          ]
+        },
+        {
+          "key": "smoking",
+          "heading": "Have you smoked or vaped in the last 12 months?",
+          "options": [
+            "No",
+            "Yes",
+            "I'd rather talk about it on our call"
+          ]
+        }
+      ],
+      "helper": "Being upfront here helps me show realistic numbers. Health conditions don't automatically rule you out."
+    }
+  },
+  "tiers": {
+    "A": [
+      {
+        "label": "Essential",
+        "name": "Mortgage Shield",
+        "description": "Term life insurance sized to pay off your biggest loan.",
+        "copy": "If something happens to you, your home is paid for. A solid first step if your budget is tight right now.",
+        "extra": ""
+      },
+      {
+        "label": "Recommended",
+        "name": "Family Income Plan",
+        "description": "Term life sized to replace your income for the time you chose, a critical illness rider, and premium waiver if you become disabled.",
+        "copy": "Your family keeps a home and an income. If you're diagnosed with a covered serious illness, part of your cover pays out early so you can focus on getting better.",
+        "extra": ""
+      },
+      {
+        "label": "Comprehensive",
+        "name": "Family Income Plan + Retirement Starter",
+        "description": "Everything in Recommended, plus standalone critical illness cover and a monthly contribution to an approved retirement scheme.",
+        "copy": "Your family is protected today, and you're building your own income for later. The pension contribution may also reduce your taxable income.",
+        "extra": ""
+      }
+    ],
+    "B": [
+      {
+        "label": "Essential",
+        "name": "Hospital Cover",
+        "description": "A health plan focused on hospital stays, surgery and emergencies.",
+        "copy": "The big bills, like admission, surgery and intensive care, go to the insurer instead of your savings.",
+        "extra": "At this budget, we may start with the main earner and add family members as your budget allows."
+      },
+      {
+        "label": "Recommended",
+        "name": "Everyday + Hospital Cover with Critical Illness",
+        "description": "Health cover for hospital, doctor visits, specialists, tests and prescriptions, plus a critical illness lump sum.",
+        "copy": "Day-to-day and major medical costs are covered. If you're diagnosed with cancer, a stroke or a heart attack, you also get cash to cover bills while you recover.",
+        "extra": ""
+      },
+      {
+        "label": "Comprehensive",
+        "name": "Full Family Protection",
+        "description": "Everything in Recommended, plus overseas treatment (where the plan offers it), a higher critical illness lump sum and term life insurance.",
+        "copy": "Treatment abroad is an option if you need it, your income is protected during recovery, and your family is looked after if the worst happens.",
+        "extra": ""
+      }
+    ],
+    "C": [
+      {
+        "label": "Essential",
+        "name": "Retirement Starter",
+        "description": "A monthly contribution to an approved individual retirement scheme in a balanced fund.",
+        "copy": "You get started, your money has time to grow, and your contributions may lower your taxable income.",
+        "extra": ""
+      },
+      {
+        "label": "Recommended",
+        "name": "On-Track Retirement Plan",
+        "description": "A contribution sized for your target retirement age, plus term life cover to protect your family while your pension grows.",
+        "copy": "A contribution set to reach the retirement you described. If something happens before then, your family receives a payout and doesn't lose out.",
+        "extra": ""
+      },
+      {
+        "label": "Comprehensive",
+        "name": "Maximum Tax-Efficient Plan",
+        "description": "A contribution up to the tax-deductible limit, plus term life and critical illness cover.",
+        "copy": "You make full use of the tax advantage, and a serious illness won't force you to dip into your retirement savings.",
+        "extra": ""
+      }
+    ],
+    "D": [
+      {
+        "label": "Essential",
+        "name": "Core Protection",
+        "description": "Term life insurance with a critical illness rider.",
+        "copy": "The foundation: your family has a payout if you die, and you have a lump sum if you're seriously ill.",
+        "extra": ""
+      },
+      {
+        "label": "Recommended",
+        "name": "Balanced Blueprint",
+        "description": "Term life with critical illness, a hospital-focused health plan and a retirement starter contribution. Illustrative split: about 35% life and critical illness, 40% health, 25% pension.",
+        "copy": "Your family, your health and your retirement all get attention, within the budget you chose.",
+        "extra": ""
+      },
+      {
+        "label": "Comprehensive",
+        "name": "Complete Blueprint",
+        "description": "Term life sized to replace your income, standalone critical illness cover, full health cover including overseas treatment where offered, and a pension contribution set for your target retirement age.",
+        "copy": "Every part of your financial life has a plan behind it.",
+        "extra": ""
+      }
+    ]
+  },
+  "contactConsent": "I agree that Joanson Baptiste James, Financial Advisor with Bulwark Insurance Agency, may contact me by WhatsApp, phone or email about this request and my results. I also agree that my answers about my health and smoking may be used to prepare my blueprint and, if I ask for a quote, shared with the insurer I choose. I understand my information will be handled under Jamaica's Data Protection Act, 2020.",
+  "marketingConsent": "Send me occasional tips and updates about insurance and retirement planning by WhatsApp and email. I can stop these at any time by replying STOP or clicking unsubscribe.",
+  "privacy": "I collect your name, contact details and quiz answers to prepare your blueprint and contact you about it. Only I and my authorized team can see them. I share them with an insurer only when you ask me to get you a quote. I keep this information for up to 24 months unless you become a client, and then for as long as the law requires. You can ask to see, correct or delete your information, or withdraw your consent, at any time by replying to any of my messages.",
+  "disclaimer": "Illustrative estimate, subject to underwriting and policy terms. This is the monthly amount I would design your plan around. Your final cover amount and premium are confirmed after we speak.",
+  "footer": [
+    "All figures shown are illustrative estimates, subject to underwriting and policy terms. They are not a quote, an offer of insurance or a guarantee of cover. Final premiums, cover amounts and benefits depend on your age, health, lifestyle, occupation and the insurer's approval. An insurer may offer cover on different terms, add exclusions, charge a higher premium or decline an application. Insurance benefits are paid only according to the terms, conditions, waiting periods and exclusions of the policy issued. Pension and investment values are not guaranteed. They can go down as well as up and depend on fund performance, fees and charges. Projections using an assumed rate of return are examples only. The tax treatment of contributions to approved retirement schemes depends on your circumstances and current Tax Administration Jamaica rules, so please confirm with a qualified tax advisor. This information is general and does not count as financial advice until we have spoken.",
+    "Joanson Baptiste James is a Financial Advisor with Bulwark Insurance Agency, which is registered with Jamaica's Financial Services Commission (FSC). Plans are underwritten by Guardian Life, Sagicor Life Jamaica and JN Life."
+  ],
+  "insights": {
+    "A": "Life insurance prices are set by your age and health when you apply. The same cover usually costs less at 32 than at 42, and your premium can stay level for the whole term.",
+    "B": "Health insurance pays the hospital and the doctor. Critical illness cover pays you directly, so you can keep up with bills while you recover. A lot of families find they need both.",
+    "C": "J$10,000 a month from age 30 could grow to about J$12 million by 60. Starting at 40, the same amount reaches about J$5 million. (Illustrative, assuming 7% a year. Returns are not guaranteed.)",
+    "D": "When you plan protection and retirement together, each dollar has a job. One plan protects your income today, and another builds your income for later."
+  }
+}

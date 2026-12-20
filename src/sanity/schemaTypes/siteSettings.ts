@@ -23,6 +23,13 @@ export const siteSettings = defineType({
       validation: (r) => r.required(),
     }),
     defineField({
+      name: "checkupWhatsappNumber",
+      title: "Checkup results WhatsApp number",
+      type: "string",
+      description: "Dedicated results-page contact number for Coverage & Wealth Checkup. International digits only.",
+      initialValue: "18762109898",
+    }),
+    defineField({
       name: "professionalDescription",
       title: "Professional description",
       description: "Use only a current, confirmed professional description.",

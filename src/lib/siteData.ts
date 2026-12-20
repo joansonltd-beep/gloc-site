@@ -63,7 +63,7 @@ const DEFAULT_TESTIMONIALS: TestimonialData[] = TESTIMONIALS.map((t) => ({
 
 // --- GROQ ---------------------------------------------------------------
 const SETTINGS_QUERY = `*[_type == "siteSettings"][0]{
-  contentEdition, whatsappNumber, professionalDescription, footerDisclaimer,
+  contentEdition, whatsappNumber, checkupWhatsappNumber, professionalDescription, footerDisclaimer,
   agentName, agentTagline, heroEyebrow, heroHeadline, heroSubcopy,
   "headshotUrl": headshot.asset->url,
   "logoUrl": logo.asset->url,
