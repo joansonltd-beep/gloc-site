@@ -21,10 +21,11 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
   const pathname = usePathname();
   const previousPath = useRef<string|null>(null);
   const bookingPage = pathname === "/book";
+  const reviewPage = pathname === "/review";
   const landingPage = pathname.startsWith("/insurance/");
-  const brandOnly = bookingPage || landingPage;
+  const brandOnly = bookingPage || reviewPage || landingPage;
   const brandStart = brandOnly ? 0 : slides.length * 800;
-  const eligiblePage = pathname === "/" || bookingPage || landingPage;
+  const eligiblePage = pathname === "/" || bookingPage || reviewPage || landingPage;
   const [visible, setVisible] = useState(false);
   const [preview, setPreview] = useState(false);
   const [playing, setPlaying] = useState(true);
@@ -58,14 +59,14 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
     if (reduce) return;
     if(landingPage){setVisible(true);return;}
     try {
-      const seenKey = bookingPage ? "joanson-book-intro-v1-seen" : "joanson-intro-v2-seen";
+      const seenKey = reviewPage ? "joanson-review-intro-v1-seen" : bookingPage ? "joanson-book-intro-v1-seen" : "joanson-intro-v2-seen";
       if (sessionStorage.getItem(seenKey)) return;
       sessionStorage.setItem(seenKey, "1");
     } catch {
       // Storage is optional; the page remains available underneath the intro.
     }
     setVisible(true);
-  }, [previewEnabled, pathname, eligiblePage, bookingPage, landingPage, brandOnly]);
+  }, [previewEnabled, pathname, eligiblePage, bookingPage, reviewPage, landingPage, brandOnly]);
 
   useLayoutEffect(() => {
     // React flushes the setup state before paint, so the intro replaces the
@@ -111,7 +112,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
               <span className={brandClassName}>Joanson</span>
             </div>
           </div>
-          <div className="intro-brand-signoff"><p className={`intro-loop-caption ${taglineClassName}`}><BrandTagline cycle intro /></p></div>
+          <div className="intro-brand-signoff"><p className={`intro-loop-caption ${taglineClassName}`}>{reviewPage ? <>Your Financial Future in Focus<sup>™</sup></> : <BrandTagline cycle intro />}</p></div>
           </div>
         </div>
       </div>
