@@ -26,7 +26,7 @@ export const siteSettings = defineType({
       name: "checkupWhatsappNumber",
       title: "Checkup results WhatsApp number",
       type: "string",
-      description: "Dedicated results-page contact number for Coverage & Wealth Checkup. International digits only.",
+      description: "Dedicated results-page contact number for Your Financial Future in Focus™. International digits only.",
       initialValue: "18762109898",
     }),
     defineField({
