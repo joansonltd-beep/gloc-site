@@ -85,9 +85,9 @@ export default function CheckupQuiz() {
   function updateContact(key:'firstName'|'whatsapp'|'email'|'website',value:string) {setContact(previous=>({...previous,[key]:value}));}
 
   return <div className={styles.quiz}>
-    <h1>Financial Stress Test</h1>
+    <h1>Your Financial Future in Focus™</h1>
     {status==='saved'&&prices ? <section aria-label="Your blueprint" className={styles.results}>
-      <h2 ref={heading} tabIndex={-1}>{contact.firstName.trim()}, here are your Financial Stress Test results</h2>
+      <h2 ref={heading} tabIndex={-1}>{contact.firstName.trim()}, here&apos;s your Financial Future in Focus™</h2>
       <p>Based on what you told me, here&apos;s where you stand and three ways to move forward.</p>
       <div className={styles.summary}>{checkupSummary(branch,answers).map(paragraph=><p key={paragraph}>{paragraph}</p>)}</div>
       <div className={styles.tiers} role="group" aria-label="Choose a starting point">
@@ -102,7 +102,7 @@ export default function CheckupQuiz() {
       <p role="status" aria-live="polite">{savingTier?'Saving your selection...':''}</p>
       {saveFailed&&<p role="alert">{saveError}</p>}
       <section className={styles.cta}><h2>Let&apos;s go through it together</h2><p>I&apos;ll go through your blueprint with you, answer your questions and confirm real prices from the insurers. You&apos;re not obliged to buy anything.</p>
-        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished the Financial Stress Test. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Book My Free Review</a>
+        <a className="button-primary" aria-disabled={savingTier} onClick={event=>{if(savingTier)event.preventDefault();}} href={whatsappLink(`Hi Joanson, I'm ${contact.firstName.trim()}. I just finished Your Financial Future in Focus™. I'm focused on ${shortGoals[branch]}, and the ${copy.tiers[branch][tier].name} at about ${money(prices[tier].monthly)} a month looks like a good fit. When can we go through it? Ref ${savedReference}`)}>Book My Free Review</a>
       </section>
     </section> : <section className={styles.screen} aria-label="Review questions">
       <div className={styles.progress}><span>Step {step} of 12</span>{step>1&&<button type="button" disabled={status==='sending'} onClick={()=>moveTo(step===12?10:step-1)}>Back</button>}</div>
