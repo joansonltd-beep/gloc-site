@@ -345,14 +345,14 @@
       },
       {
         "label": "Recommended",
-        "name": "Family Income Plan",
+        "name": "Family Security Plan",
         "description": "Term life sized to replace your income for the time you chose, a critical illness rider, and premium waiver if you become disabled.",
         "copy": "Your family would have money for the home and day-to-day bills. If you're diagnosed with a covered serious illness, part of your life insurance pays out early so you can focus on getting better.",
         "extra": ""
       },
       {
         "label": "Comprehensive",
-        "name": "Family Income Plan + Retirement Starter",
+        "name": "Family Security Plan + Retirement Starter",
         "description": "Everything in Recommended, plus standalone critical illness insurance and a monthly contribution to an approved retirement scheme.",
         "copy": "Your family is protected today, and you're building your own income for later. The pension contribution may also reduce your taxable income.",
         "extra": ""
