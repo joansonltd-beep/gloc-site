@@ -1,5 +1,179 @@
 [
   {
+    "slug": "what-reaches-you-from-a-money-transfer",
+    "topic": "salary",
+    "title": "They sent US$200. What actually reaches you?",
+    "seoTitle": "They sent US$200. What actually reaches you?",
+    "description": "Compare the total cost of an overseas transfer with the Jamaican dollars received, including conversion, deductions and collection costs.",
+    "takeaway": "Compare what the sender pays altogether with what the recipient can actually use in Jamaica.",
+    "sharePrompt": "Share this with someone who sends or receives money from overseas.",
+    "image": "/images/blog/money-transfer.jpg",
+    "imageFit": "contain",
+    "alt": "A woman sitting beside a window checking her smartphone while holding a bank card",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Someone overseas says they have sent you US$200. You multiply it by an exchange rate you saw online and start deciding which bills to pay."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The amount you receive is smaller than you expected."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before assuming something went wrong, check the transfer details. What did the sender pay altogether? How much was converted? What rate applied, and were any charges taken from the money you received?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "When family members help each other across countries, it is worth understanding what happens between the payment at one end and the money available at the other."
+      },
+      {
+        "kind": "heading",
+        "text": "Compare the same total payment"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A transfer advertised with no sending fee can look cheaper than one with a fee. The exchange rate can change the result."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The World Bank explains that transfer costs can include a sending fee, a cost built into currency conversion and, sometimes, a charge to the person receiving the money. The method of receiving the funds can also affect the price. [World Bank explanation of remittance costs](https://remittanceprices.worldbank.org/about-remittance-prices-worldwide)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Here is an invented comparison. These are sample figures for arithmetic, not current rates, provider quotes or tax calculations. Assume the sender has exactly US$200 to spend, including the fee, with no other charges in this example."
+      },
+      {
+        "kind": "table",
+        "rows": [
+          [
+            "",
+            "Transfer A",
+            "Transfer B"
+          ],
+          [
+            "Sender's total payment",
+            "US$200",
+            "US$200"
+          ],
+          [
+            "Sending fee included in that total",
+            "US$0",
+            "US$5"
+          ],
+          [
+            "Amount converted",
+            "US$200",
+            "US$195"
+          ],
+          [
+            "Sample rate, J$ for each US$1",
+            "J$150",
+            "J$156"
+          ],
+          [
+            "Recipient receives",
+            "J$30,000",
+            "J$30,420"
+          ]
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Transfer B delivers J$420 more, despite its sending fee. Multiply US$195 by J$156 to check it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You cannot judge the result from the fee alone. Ask each provider how much the sender will pay in total and how much the recipient will receive after any deductions. Use the same payment and receiving methods when comparing."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If one quote means paying US$200 plus a fee and another means US$200 including the fee, the sender is spending different amounts. Put them on the same basis first."
+      },
+      {
+        "kind": "heading",
+        "text": "Agree on what the money needs to do"
+      },
+      {
+        "kind": "paragraph",
+        "text": "“I can send US$200” describes what someone overseas can contribute. “I need J$30,000 for this bill” describes the expense here. Those amounts may or may not match after conversion and charges."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Be clear about which one you mean. If there is a specific bill, share its amount and due date before the transfer is made. The sender can then ask what total payment would deliver that amount, and decide whether it is affordable."
+      },
+      {
+        "kind": "paragraph",
+        "text": "That conversation should leave room for the sender's own expenses. Avoid treating a higher quote as a reason they must find more money. You may need to change the plan or speak to the person expecting payment."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If it is a gift with no specific purpose, wait for the confirmed payout amount before promising to spend it. An online exchange-rate calculation is an estimate you made; the provider's transaction details tell you what you are actually being offered."
+      },
+      {
+        "kind": "heading",
+        "text": "Include the cost of reaching the money"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A quote can deliver more Jamaican dollars and still be awkward for the person receiving them."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Think about where you would collect cash, the trip required and whether you can get there during opening hours. For an account deposit, check the account details and ask when the funds are expected to become available. Ask about any relevant receiving or withdrawal charges rather than assuming every method costs the same."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If getting a slightly larger payout requires an extra paid journey, subtract that expense from the difference. Time away from work may affect the decision too. Choose a method that fits the recipient's circumstances."
+      },
+      {
+        "kind": "paragraph",
+        "text": "A Gleaner commentary published in April 2026 discussed the accumulated cost of moving money, including currency conversion. The everyday household version deserves the same attention: compare the money you can use after the transaction and collection costs. [The cost of moving money](https://past.jamaica-gleaner.com/article/commentary/20260422/cost-moving-money)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check the current quote before each transfer. A first-transfer offer may have conditions, and last month's result does not establish what this month's transfer will deliver."
+      },
+      {
+        "kind": "heading",
+        "text": "Confirm the service and keep the details"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Before trying an unfamiliar service, establish who will handle the payout in Jamaica. Bank of Jamaica publishes information on its supervision of remittance services, including approved primary agents and a link to remittance locations. Use the official information when checking a local operation. [BOJ remittance supervision](https://boj.org.jm/core-functions/financial-system/cambios-remittance/supervision-of-remittance-services/)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ask what identification or account information the recipient needs before sending. Keep the receipt and transaction reference private. If something is delayed or the amount looks wrong, contact the provider through its official channel and ask for the transaction to be checked."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Check any request for payment to “release” a transfer directly with the provider before paying. A message that includes your name or a familiar company logo is still worth checking."
+      },
+      {
+        "kind": "heading",
+        "text": "Plan around money that is available"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Support from overseas can pay for ordinary household expenses. Receiving it regularly can make it feel as predictable as a salary, even when the sender's circumstances can change."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Agree on what happens if a transfer arrives late or is smaller than usual. Keep that conversation practical: which payment would be affected, and who needs to know?"
+      },
+      {
+        "kind": "paragraph",
+        "text": "When there is money left after the intended expense, give it a purpose. You could keep it accessible for the next bill or put it towards an existing savings goal. You do not have to spend the difference simply because it arrived as a gift."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For the next transfer, check both ends together: what the sender can afford to pay, and what you will actually have available in Jamaica."
+      }
+    ],
+    "sources": []
+  },
+  {
     "slug": "before-you-spend-money-from-your-next-sale",
     "topic": "salary",
     "title": "Before you spend the money from your next sale",
