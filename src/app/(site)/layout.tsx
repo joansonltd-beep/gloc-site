@@ -54,7 +54,7 @@ export default async function SiteLayout({
   };
   return (
     <SiteSettingsProvider whatsappNumber={settings.whatsappNumber}>
-        <WelcomeIntro taglineClassName={introTaglineFont.className} lifeClassName={introLifeFont.className} brandClassName={wordmarkFont.className} previewEnabled={process.env.INTRO_PREVIEW === "1"} />
+        <WelcomeIntro taglineClassName={introTaglineFont.className} lifeClassName={introLifeFont.className} brandClassName={wordmarkFont.className} previewEnabled={process.env.INTRO_PREVIEW === "1" || process.env.VERCEL_ENV === "preview"} />
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`}
           strategy="afterInteractive"
