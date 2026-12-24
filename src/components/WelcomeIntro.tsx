@@ -112,7 +112,7 @@ export default function WelcomeIntro({ brandClassName, taglineClassName, preview
               <span className={brandClassName}>Joanson</span>
             </div>
           </div>
-          <div className="intro-brand-signoff"><p className={`intro-loop-caption ${taglineClassName}`}>{reviewPage ? <>Your Financial Future in Focus<sup>™</sup></> : <BrandTagline cycle intro />}</p></div>
+          <div className="intro-brand-signoff"><p className={`intro-loop-caption ${taglineClassName}`}><BrandTagline intro /></p></div>
           </div>
         </div>
       </div>

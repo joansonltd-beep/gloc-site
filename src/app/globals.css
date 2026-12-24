@@ -1375,3 +1375,19 @@ html:has(.welcome-intro) { overflow:hidden; }
 .intro-loop-caption .header-service-word:nth-child(even){color:#fed100}
 @media(max-width:1050px){.site-nav.is-open{max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain;padding-bottom:max(20px,env(safe-area-inset-bottom))}}
 @media(prefers-reduced-motion:reduce){.site-shell :is(.button-primary,.button-gold,.nav-book,.menu-toggle,.planning-card),.menu-icon svg{transition:none}.menu-icon-close,.menu-toggle[aria-expanded=true] .menu-icon-bars{filter:none}}
+
+/* A fixed tagline keeps the brand still; only Focus sharpens during the intro. */
+.brand-tagline { display:inline; color:inherit; }
+.brand-tagline .brand-focus { display:inline-block; color:#007242; }
+.brand-tagline sup { font-size:.55em; line-height:0; vertical-align:super; margin-left:.06em; }
+.welcome-intro .brand-tagline { color:#fff; }
+.welcome-intro .brand-focus { color:#35cf84; }
+.welcome-intro[data-mode="playing"] .brand-focus { animation:brand-focus-sharpen 2100ms ease-out 1200ms both; }
+.welcome-intro[data-page="home"][data-mode="playing"] .brand-focus { animation-delay:5200ms; }
+@keyframes brand-focus-sharpen {
+  0%, 25% { filter:blur(8px); }
+  100% { filter:blur(0); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .welcome-intro .brand-focus { animation:none !important; filter:none; }
+}
