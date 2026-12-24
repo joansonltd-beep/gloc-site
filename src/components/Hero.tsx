@@ -58,7 +58,7 @@ export default function Hero({ headline, description }: { headline: string; desc
             <>
 
               <h2>Let’s work out what your money needs to do.</h2>
-              <p className="hero-description">A practical conversation about the bills you pay and the plans you want to make. We can look at what comes in, what goes out and what deserves attention first.</p>
+              <p className="hero-description">Let’s work out what you want to protect, what your goals are and where you stand today. Then we can explore how to get you where you want to be. I’ll explain your options so you understand what you’re choosing and why.</p>
               <form className="hero-finder hero-guidance-finder" aria-label="Choose your starting point" onSubmit={event=>{event.preventDefault();const data=new FormData(event.currentTarget);const destination=String(data.get("startingPoint")||"");if(destination)router.push(destination);}}>
                 <label>What are you working through?
                   <select name="startingPoint" required defaultValue="">
