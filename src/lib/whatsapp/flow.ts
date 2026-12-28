@@ -4,15 +4,28 @@
 import {quoteMarital,quoteSmoking,quoteEmployment,quotePayerEmployment,quoteAge,quoteNeedsPayer} from '../quote-request';
 
 export type Reply =
+  | {kind:'contacts';body:string;name:string;phone:string}
   | {kind:'text';body:string}
   | {kind:'buttons';body:string;buttons:{id:string;title:string}[]}
   | {kind:'list';body:string;button:string;rows:{id:string;title:string;description?:string}[]};
 export type Referral={sourceType?:string;headline?:string;sourceUrl?:string};
 export type Incoming={text?:string;choiceId?:string;referral?:Referral};
-export type Session={step:'questions'|'handoff'|'done';answers:Record<string,string>;updatedAt:number;seen:string[]};
+export type Session={step:'questions'|'handoff'|'done';answers:Record<string,string>;updatedAt:number;seen:string[];optedOut?:boolean;mediaReplyAt?:number};
 export type FlowResult={session:Session;replies:Reply[];lead?:Record<string,string>};
 
 const DAY=24*60*60*1000;
+
+export function redirectMedia(previous:Session|null,now=Date.now()):FlowResult{
+  const session:Session=previous??{step:'questions',answers:{},updatedAt:now,seen:[]};
+  // One card for a burst of photos or voice notes. Keep the current question and answers.
+  if(session.optedOut||(session.mediaReplyAt!==undefined&&now-session.mediaReplyAt<60000))
+    return {session,replies:[]};
+  const phone='+1 876-210-9898';
+  return {session:{...session,mediaReplyAt:now},replies:[
+    {kind:'text',body:`This is an automated reply. I can’t review images or voice notes here. Please open Zoe’s contact card and resend your image or voice note to her on WhatsApp at ${phone}. Zoe is Joanson’s assistant.`},
+    {kind:'contacts',name:'Zoe',phone,body:`Zoe | ${phone}`},
+  ]};
+}
 
 type Choice={title:string;value:string;description?:string};
 type Question={
@@ -124,7 +137,7 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   };
   // Resume unfinished questionnaires. Only start over on an explicit restart.
   if(/^(?:stop|unsubscribe|do not contact me|don['’]t contact me)[.! ]*$/i.test(text))
-    return {session:{step:'handoff',answers:{},updatedAt:now,seen},replies:[]};
+    return {session:{step:'handoff',answers:{},updatedAt:now,seen,optedOut:true},replies:[]};
   if(!previous||(previous.step!=='questions'&&idle>30*DAY))return start();
   if(/^(restart|start over)$/i.test(text)){
     const restarted=start();
@@ -140,7 +153,7 @@ export function handle(previous:Session|null,input:Incoming,now=Date.now()):Flow
   const q=nextQuestion(answers)!;
   if(q.key==='name'){
     if(input.choiceId==='okay:1'||/^(?:n|no|nope|nah|not now|no thanks|no thank you|2)[.!, ]*$/i.test(text))
-      return {session:{step:'handoff',answers:{},updatedAt:now,seen},lead:{...answers,declined:'Yes'},replies:[handoff]};
+      return {session:{step:'handoff',answers:{},updatedAt:now,seen,optedOut:true},lead:{...answers,declined:'Yes'},replies:[handoff]};
     if(input.choiceId==='okay:0'||/^(?:y|yes|yeah|sure|okay|ok|1|go ahead)[.! ]*$/i.test(text))
       return {session:{...previous,updatedAt:now},replies:[ask(q)]};
   }

@@ -2,7 +2,7 @@
 // in Vercel; see docs/whatsapp-setup.md.
 import {createHash,randomUUID} from 'node:crypto';
 import {whatsappConfig,validSignature,sendReplies} from '@/lib/whatsapp/api';
-import {handle,joansonReplied,type Incoming,type Session,type FlowResult} from '@/lib/whatsapp/flow';
+import {handle,joansonReplied,redirectMedia,type Incoming,type Session,type FlowResult} from '@/lib/whatsapp/flow';
 import {parseWhatsAppLead} from '@/lib/whatsapp/lead';
 import {saveWhatsAppLead,saveProgress} from '@/lib/whatsapp/lead-sheet';
 import {reportSendFailure} from '@/lib/whatsapp/health';
@@ -66,12 +66,12 @@ async function processMessage(waId:string,messageId:string,input:Incoming|null,m
       // The private inbox is the hourly queue. Never insert a second lead here.
       const acknowledge=inboxSaved&&!declineContact(input?.text??'')&&
         (!previous||previous.step==='questions'||Date.now()-previous.updatedAt>30*86400000);
-      result={session:{step:'handoff',answers:previous?.answers??{},updatedAt:Date.now(),seen:previous?.seen??[]},
+      result={session:{step:'handoff',answers:previous?.answers??{},updatedAt:Date.now(),seen:previous?.seen??[],optedOut:declineContact(input?.text??'')},
         replies:acknowledge?[{kind:'text',body:'Thank you for submitting your form! We’ll reach out to you from our office number, 876-210-9898, to book a time to discuss the next steps. Feel free to save 876-210-9898 as Joanson The Advisor.'}]:[]};
-    }else if(media||(waiting&&!typed)){
-      // Preserve answers and never treat media, captions or button taps as a typed answer.
-      const base:Session=previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]};
-      result={session:base,replies:base.step!=='questions'?[]:[{kind:'text',body:'I can’t process voice notes or images here. Please type your message so we can continue.'}]};
+    }else if(media){
+      result=redirectMedia(previous);
+    }else if(previous&&waiting&&!typed){
+      result={session:previous,replies:[{kind:'text',body:'Please type your answer to continue here.'}]};
     }else if(!input)result=previous&&previous.step!=='questions'?{session:previous,replies:[]}:{session:previous??{step:'questions',answers:{},updatedAt:Date.now(),seen:[]},replies:[{kind:'text',body:'Please answer by typing or tapping one of the options.'}]};
     else result=handle(previous,input);
     const continuing=previous?.step==='questions';

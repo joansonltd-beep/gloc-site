@@ -18,6 +18,10 @@ export function validSignature(rawBody:string,header:string|null,appSecret:strin
 
 function payload(to:string,reply:Reply){
   const base={messaging_product:'whatsapp',recipient_type:'individual',to};
+  if(reply.kind==='contacts')return {...base,type:'contacts',contacts:[{
+    name:{formatted_name:reply.name,first_name:reply.name},
+    phones:[{phone:reply.phone,wa_id:reply.phone.replace(/\D/g,''),type:'WORK'}],
+  }]};
   if(reply.kind==='text')return {...base,type:'text',text:{body:reply.body,preview_url:false}};
   if(reply.kind==='buttons')return {...base,type:'interactive',interactive:{type:'button',body:{text:reply.body},action:{buttons:reply.buttons.map(b=>({type:'reply',reply:b}))}}};
   return {...base,type:'interactive',interactive:{type:'list',body:{text:reply.body},action:{button:reply.button,sections:[{title:'Options',rows:reply.rows}]}}};
@@ -41,7 +45,7 @@ export async function sendReplies(to:string,replies:Reply[],onSent?:(message:{id
     const response=await fetch(`https://graph.facebook.com/${config.version}/${config.phoneNumberId}/messages`,{method:'POST',headers:{Authorization:`Bearer ${config.accessToken}`,'Content-Type':'application/json'},body:JSON.stringify(payload(to,reply)),signal:AbortSignal.timeout(10000)});
     if(!response.ok)throw Error(`WhatsApp send failed: ${await graphError(response)}`);
     const result=await response.json().catch(()=>null) as {messages?:{id?:string}[]}|null;
-    const content=reply.kind==='text'?reply.body:reply.kind==='buttons'?`${reply.body}\n${reply.buttons.map(button=>button.title).join(' · ')}`:`${reply.body}\n${reply.rows.map(row=>row.title).join(' · ')}`;
+    const content=reply.kind==='text'||reply.kind==='contacts'?reply.body:reply.kind==='buttons'?`${reply.body}\n${reply.buttons.map(button=>button.title).join(' · ')}`:`${reply.body}\n${reply.rows.map(row=>row.title).join(' · ')}`;
     await onSent?.({id:result?.messages?.[0]?.id,type:reply.kind,content,at:new Date().toISOString()});
   }
 }
