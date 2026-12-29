@@ -22,7 +22,7 @@ export function redirectMedia(previous:Session|null,now=Date.now()):FlowResult{
     return {session,replies:[]};
   const phone='+1 876-210-9898';
   return {session:{...session,mediaReplyAt:now},replies:[
-    {kind:'text',body:`This is an automated reply. I can’t review images or voice notes here. Please open Zoe’s contact card and resend your image or voice note to her on WhatsApp at ${phone}. Zoe is Joanson’s assistant.`},
+    {kind:'text',body:'Please send messages to the attached number.'},
     {kind:'contacts',name:'Zoe',phone,body:`Zoe | ${phone}`},
   ]};
 }

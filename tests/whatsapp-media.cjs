@@ -46,7 +46,7 @@ async function deliver(type, id, data = {}) {
       await deliver(type,'one',{id:'media',voice:true,caption:'not an answer'});
       assert.deepEqual(requests.map(r=>r.type), ['text','contacts']);
       assert.ok(requests.every(r=>r.to===from));
-      assert.match(requests[0].text.body,/automated reply.*resend.*876-210-9898/);
+      assert.equal(requests[0].text.body,'Please send messages to the attached number.');
       assert.deepEqual(requests[1].contacts,[{name:{formatted_name:'Zoe',first_name:'Zoe'},
         phones:[{phone:'+1 876-210-9898',wa_id:'18762109898',type:'WORK'}]}]);
       assert.equal(history.at(-1).content,'Zoe | +1 876-210-9898');
