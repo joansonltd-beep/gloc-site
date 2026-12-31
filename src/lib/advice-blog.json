@@ -1,5 +1,88 @@
 [
   {
+    "slug": "before-you-spend-your-nht-refund",
+    "topic": "salary",
+    "title": "Have you already spent your NHT refund?",
+    "seoTitle": "Have you already spent your NHT refund?",
+    "description": "I'd hold off on the promises until I knew how much was coming and when.",
+    "takeaway": "I'd hold off on the promises until I knew how much was coming and when.",
+    "sharePrompt": "Share this with someone expecting an NHT refund.",
+    "image": "/images/blog/nht-refund.jpg",
+    "imageFit": "contain",
+    "alt": "A woman in glasses using her phone calculator beside paperwork and banknotes",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "You're expecting an NHT refund, and some of it already has somewhere to go. January's bills are waiting, and someone at home could use help. You haven't even applied yet, but you've started promising people money out of it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I'd hold off on the promises until I knew how much was coming and when."
+      },
+      {
+        "kind": "paragraph",
+        "text": "On December 29, the National Housing Trust announced that, from January 1, 2027, contributions-refund applications will be accepted only through NHT Online. The old website application facility has been discontinued. A registered and verified NHT Online account is required. [NHT announcement](https://nht.gov.jm/news-article/nht-accept-refund-applications-only-through-nht-online-starting-january-1-contributors)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Trust's refund page says applications open for contributions made in 2019 and earlier years that haven't already been refunded. So the NHT deduction on a recent payslip isn't money you can apply for now. [NHT refund information](https://www.nht.gov.jm/refunds)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "January 1 is only the day applications open, and nobody can tell you from that when the money will reach your account. If a bill falls due while you're waiting, you'll have to find the money somewhere else, even if you'd told someone the refund would cover it."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I understand wanting the refund to make January easier. December may have cost more than you'd planned, or there's a bill you can't put off any longer. But if you borrow now and plan to pay it back from the refund, you'll still owe that money if the refund comes late. If I owed someone, I'd give them a date I could meet from my salary."
+      },
+      {
+        "kind": "paragraph",
+        "text": "For some contributors, a refund won't arrive as spending money at all. NHT says refunds for mortgagors in arrears are credited to their mortgage accounts. Its December 29 notice also says that, where a property has multiple mortgagors and any associated mortgage account is more than 60 days in arrears, all mortgagors on that property have their refunds credited to their mortgage accounts instead of receiving cash. [NHT's cash-refund conditions](https://nht.gov.jm/news-article/nht-accept-refund-applications-only-through-nht-online-starting-january-1-contributors)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You may also have used some of your contributions already. Under Contributions Refund Towards Deposit, known as CRTD, eligible contributors can apply to get at their contributions before the usual refund date to help with housing costs. NHT explains that refunds generally go towards repaying that loan as they become due, until it's settled. If you took one of those loans, find out from NHT what's left before you count on any cash. [NHT explanation of CRTD](https://www.nht.gov.jm/index.php/node/2262)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A mortgage that's behind can cause trouble at home if one of you is expecting cash and the other hasn't said anything. It's an easier talk to have now than after your relatives have started sharing out money that may go straight to the mortgage."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Even when you're due cash, it has to go to the right kind of account. NHT says payments go to an active account in the contributor's name at a participating financial institution. Its refund page says a dormant or inactive account can delay payment, and credit-union accounts aren't accepted for refund disbursement. If you do all your saving at a credit union, you'll need an account somewhere else for this. [NHT payment-account requirements](https://www.nht.gov.jm/refunds)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Getting an old bank account working again is a nuisance, but I'd sort it out before applying so it doesn't hold up the payment. After that you can track your application on NHT Online. You'll get a better answer there than from a co-worker who says everybody else has been paid."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Somebody may also offer to do the application for you for a fee. NHT's notice warns against paying someone to handle registration or refund applications, and against giving others your login details or verification codes. I'd turn that person down, even if it's someone you know. [NHT's security warning](https://nht.gov.jm/news-article/nht-accept-refund-applications-only-through-nht-online-starting-january-1-contributors)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Once the money is in your account, you can decide what to do with it. If you're behind on a bill at home, most of it may have to go there. That can feel like a waste of a refund, but clearing the bill could save you another late fee."
+      },
+      {
+        "kind": "paragraph",
+        "text": "If there's some left, I'd put it in a savings account I could get to easily, in case something breaks or somebody gets sick. You could also set some aside for a bill that comes once a year, so it doesn't have to come out of one month's pay. Look at the fees on the account first, and at how soon you can take the money out."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You can enjoy part of the refund too. I'd pick the amount after the bills are covered and spend it on something I actually wanted. Otherwise it goes a little at a time, and a few weeks later you can't say what you bought."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I'd also be careful about taking on a new monthly payment because the account looks healthy that week. The refund will be gone long before the payments finish, and your salary will have to cover the rest."
+      },
+      {
+        "kind": "paragraph",
+        "text": "So if somebody at home is already asking about the refund, tell them you've applied, or that you're going to, and you don't have a date yet."
+      }
+    ],
+    "sources": []
+  },
+  {
     "slug": "before-you-pay-for-another-certificate",
     "topic": "salary",
     "title": "Before you pay for another certificate",
