@@ -92,8 +92,9 @@ def _ask(cfg, prompt, schema, last=False):
             reply = json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"Ollama refused the request: {e.read().decode(errors='replace')[:300]}")
-    except urllib.error.URLError as e:
-        raise RuntimeError(f"Ollama is not answering at {cfg['ollama_url']}. Start Ollama and try again. ({e.reason})")
+    except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+        raise RuntimeError(f"Ollama is not answering at {cfg['ollama_url']}. Start Ollama and try again. "
+                           f"({getattr(e, 'reason', e)})")
     if reply.get("done_reason") == "length":
         raise ValueError("The writing model ran out of room. Ask for fewer shots.")
     return json.loads(reply["message"]["content"])
