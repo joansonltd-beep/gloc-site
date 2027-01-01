@@ -1,5 +1,80 @@
 [
   {
+    "slug": "you-paid-once-why-two-charges",
+    "topic": "salary",
+    "title": "You paid once. Why are there two charges?",
+    "seoTitle": "You paid once. Why are there two charges?",
+    "description": "It's frustrating to be told to wait when you need that money. But a second entry on the app doesn't always mean you've paid twice, so the first thing to find out from the bank is what each entry is.",
+    "takeaway": "It's frustrating to be told to wait when you need that money. But a second entry on the app doesn't always mean you've paid twice, so the first thing to find out from the bank is what each entry is.",
+    "sharePrompt": "Share this with someone questioning a card payment.",
+    "image": "/images/blog/duplicate-card-charge.jpg",
+    "imageFit": "contain",
+    "alt": "A person holding a bank card and using a smartphone outdoors",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "You buy groceries and pay with your card. Later you open the banking app and the same payment seems to be there twice. You only took home one set of groceries, and now the money you'd left for the rest of the week looks short."
+      },
+      {
+        "kind": "paragraph",
+        "text": "It's frustrating to be told to wait when you need that money. But a second entry on the app doesn't always mean you've paid twice, so the first thing to find out from the bank is what each entry is."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Scotiabank Jamaica's explanation of account balances says the available balance takes account of money on hold, as well as transactions already processed. So your available balance can drop because of a hold, before a payment has been completed. Your bank can tell you whether you're looking at two completed charges or whether one of them is a hold. [Scotiabank Jamaica's balance explanation](https://jm.scotiabank.com/personal/frequently-asked-questions/scotia-online-frequently-asked-questions.html)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "The receipt will help here. It has the amount and the time on it, so you can match it to the entry you're asking about. I'd take a photo of it too, because the print fades and those little slips go missing."
+      },
+      {
+        "kind": "paragraph",
+        "text": "It also helps to remember what happened at the till. Maybe the first payment seemed to fail and the cashier asked you to try again. If so, tell the bank, even if you don't know which try caused which entry. You don't have to work out what went wrong in the system."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Somebody may tell you it's a small amount and you should leave it alone. I wouldn't. If that was your bus fare for the week, you need it back, and you can say so when you report it. The person handling the complaint will understand why you keep following up."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You may be angry, and I'd understand that, but a message that's mostly anger can leave the bank guessing which transaction you mean. If you say you authorised one payment and point out the entry you think is the extra one, they have something to look for."
+      },
+      {
+        "kind": "paragraph",
+        "text": "How you report it depends on your bank and on what went wrong. Scotiabank Jamaica's dispute guidance, for example, requires customers to approach the merchant first for certain kinds of dispute, including a refund that hasn't been processed. It also says the documents for its dispute process must be submitted within 90 days of the transaction. Your bank's deadline may be different, so I'd report it as soon as I noticed. [Scotiabank Jamaica's dispute guidance](https://jm.scotiabank.com/about-scotiabank/connect-with-scotiabank/submitting-a-dispute.html)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you don't recognise either payment, tell the bank that straight away, because that's a different problem from being charged twice for something you bought. Use the contact details on your card or on the bank's own website. If you complain on the bank's Facebook page and a stranger replies with a number to call, leave it alone."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I'd put the complaint in writing, even if I'd already called. You can send a copy of the receipt and the entries with it, and keep the reference number the bank gives you. Without that number, you could spend another lunch break explaining the groceries from the beginning to somebody new."
+      },
+      {
+        "kind": "paragraph",
+        "text": "It doesn't have to be a long letter. A few lines about what happened will do. If the bank only writes back to say someone will look into it, ask when you'll hear from them again, so you'll know when to follow up."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Commercial banks, merchant banks and building societies in Jamaica have rules to follow when you complain. The Bank of Jamaica's customer-complaints leaflet says they should acknowledge your complaint within five business days and tell you when to expect a first progress response. The final response should come no later than 45 business days, and if they can't reach a final decision in that time, they must let you know. None of that promises you'll get the money back. [Bank of Jamaica's complaints leaflet](https://boj.org.jm/wp-content/uploads/2021/05/Customer-Complaints.pdf)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you want to take the complaint further, the Bank of Jamaica's Office of Consumer Complaints has information and a complaint form for the institutions those rules cover. The form asks whether you've already formally reported the problem to your bank, which is another reason to have it in writing. [Office of Consumer Complaints](https://boj.org.jm/core-functions/financial-system/office-of-consumer-complaints/) and [complaint form](https://portal.boj.org.jm/ccmsform)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "In the meantime, you still have to get through the week with what's in the account. I wouldn't promise anybody that money on the guess that it'll be back tomorrow. If a bill is going to be late because of this, tell the person before it's due. You'll still have the bank to deal with, but they may give you a few more days."
+      },
+      {
+        "kind": "paragraph",
+        "text": "When the bank says it's fixed, look at the account yourself. I'd keep the bank's final message until I could see the correction on my statement, because being told a charge will be reversed doesn't put the money back."
+      }
+    ],
+    "sources": []
+  },
+  {
     "slug": "before-you-spend-your-nht-refund",
     "topic": "salary",
     "title": "Have you already spent your NHT refund?",
