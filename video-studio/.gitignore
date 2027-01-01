@@ -1,0 +1,7 @@
+.venv/
+tools/
+models/
+projects/
+characters/
+config.json
+__pycache__/

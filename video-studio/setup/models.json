@@ -1,0 +1,17 @@
+{
+  "voices": [
+    ["models/kokoro-v1.0.onnx", 325505369, "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx"],
+    ["models/voices-v1.0.bin", 28214398, "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin"]
+  ],
+  "pictures": [
+    ["tools/ComfyUI/models/checkpoints/sd_xl_base_1.0.safetensors", 6938078334, "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/main/sd_xl_base_1.0.safetensors"],
+    ["tools/ComfyUI/models/loras/sdxl_lightning_8step_lora.safetensors", 393854592, "https://huggingface.co/ByteDance/SDXL-Lightning/resolve/main/sdxl_lightning_8step_lora.safetensors"],
+    ["tools/ComfyUI/models/clip_vision/CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors", 2528373448, "https://huggingface.co/h94/IP-Adapter/resolve/main/models/image_encoder/model.safetensors"],
+    ["tools/ComfyUI/models/ipadapter/ip-adapter-plus-face_sdxl_vit-h.safetensors", 847517512, "https://huggingface.co/h94/IP-Adapter/resolve/main/sdxl_models/ip-adapter-plus-face_sdxl_vit-h.safetensors"]
+  ],
+  "wan": [
+    ["tools/ComfyUI/models/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors", 9999658848, "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors"],
+    ["tools/ComfyUI/models/text_encoders/umt5_xxl_int8_convrot.safetensors", 5690749617, "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/text_encoders/umt5_xxl_int8_convrot.safetensors"],
+    ["tools/ComfyUI/models/vae/wan2.2_vae.safetensors", 1409400960, "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan2.2_vae.safetensors"]
+  ]
+}

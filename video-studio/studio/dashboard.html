@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Studio</title>
+<style>
+:root { --ink:#1d2528; --dim:#5b676c; --line:#cdd4d6; --back:#f3f5f5; --paper:#fff; --main:#14545c; --bad:#a12622; --good:#256b3a; }
+* { box-sizing:border-box; }
+body { margin:0; font:15px/1.45 "Segoe UI", system-ui, sans-serif; color:var(--ink); background:var(--back); }
+header { background:var(--main); color:#fff; padding:10px 20px; display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
+header h1 { font-size:18px; margin:0; }
+header nav { display:flex; gap:4px; flex-wrap:wrap; }
+header button { background:none; color:#fff; border:1px solid transparent; }
+header button[aria-current=page] { border-color:#fff; }
+main { max-width:1180px; margin:0 auto; padding:18px 20px 60px; }
+h2 { font-size:20px; margin:0 0 12px; } h3 { font-size:16px; margin:22px 0 8px; }
+section.box { background:var(--paper); border:1px solid var(--line); border-radius:4px; padding:16px; margin-bottom:16px; }
+label { display:block; font-weight:600; margin:10px 0 3px; }
+label.tick { font-weight:400; display:flex; gap:7px; align-items:center; margin:6px 0; }
+input,select,textarea { font:inherit; color:inherit; background:#fff; border:1px solid #97a3a7; border-radius:3px; padding:6px 8px; width:100%; }
+input[type=checkbox],input[type=radio] { width:auto; }
+textarea { resize:vertical; }
+button { font:inherit; padding:7px 13px; border-radius:3px; border:1px solid var(--main); background:#fff; color:var(--main); cursor:pointer; }
+button.main { background:var(--main); color:#fff; }
+button:disabled { opacity:.5; cursor:default; }
+button.small { padding:3px 8px; font-size:13px; }
+:focus-visible { outline:3px solid #e0a100; outline-offset:1px; }
+.row { display:flex; gap:12px; flex-wrap:wrap; } .row > div { flex:1 1 150px; }
+.acts { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:14px; }
+table { width:100%; border-collapse:collapse; } th,td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { font-size:13px; color:var(--dim); }
+.scroll { overflow-x:auto; }
+.shots { min-width:900px; } .shots td textarea, .shots td select { font-size:13px; padding:4px 5px; }
+.shots img { width:110px; display:block; margin-bottom:4px; }
+.cast { display:flex; gap:16px; flex-wrap:wrap; } .cast > div { width:250px; } .cast img { width:100%; display:block; }
+p,td { overflow-wrap:anywhere; } section.box > h3:first-child { margin-top:0; }
+.dim { color:var(--dim); } .bad { color:var(--bad); } .good { color:var(--good); }
+#note { position:sticky; top:0; z-index:2; background:#fff; border-bottom:3px solid var(--bad); padding:10px 20px; }
+#note[hidden] { display:none; }
+pre { background:var(--back); border:1px solid var(--line); padding:10px; max-height:210px; overflow:auto; white-space:pre-wrap; margin:10px 0 0; font-size:13px; }
+video { max-width:100%; max-height:520px; background:#000; display:block; }
+</style>
+</head>
+<body>
+<header><h1>Video Studio</h1><nav aria-label="Pages">
+<button data-page="shows">Shows</button><button data-page="new">New show</button><button data-page="setup">Setup</button></nav></header>
+<div id="note" role="alert" hidden></div>
+<main id="main"></main>
+<script>
+const main = document.getElementById("main"), note = document.getElementById("note");
+const MOVES = {push_in:"Push in",pull_out:"Pull out",pan_left:"Pan left",pan_right:"Pan right",tilt_up:"Tilt up",tilt_down:"Tilt down",static:"Hold still"};
+const STATES = {idle:"Not running",waiting:"Waiting its turn",working:"Working",done:"Finished",stopped:"Stopped",failed:"Failed"};
+let page = "shows", current = null, data = null, voices = [], dirty = false, timer = null, ticket = 0;
+
+// Everything goes in as text, never as HTML, because scripts are written by a model.
+function el(tag, props = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (k in n && k !== "list") n[k] = v; else n.setAttribute(k, v);
+  }
+  n.append(...kids.flat().filter(x => x !== null && x !== undefined && x !== false));
+  return n;
+}
+async function api(path, body) {
+  const r = await fetch("/api/" + path, body === undefined ? {} : {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)})
+    .catch(() => { throw new Error("The studio is not answering. Check that its window is still open."); });
+  const d = await r.json();
+  if (!r.ok) throw new Error(d.error);
+  return d;
+}
+function say(text) { note.hidden = !text; note.textContent = text || ""; }
+function act(fn) { return async e => { const b = e.currentTarget; b.disabled = true; say(""); try { await fn(e); } catch (x) { say(x.message); } finally { b.disabled = false; } }; }
+function pick(options, value, onchange, label) {
+  return el("select", {onchange:e => onchange(e.target.value), "aria-label":label},
+    Object.entries(options).map(([v, t]) => el("option", {value:v, selected:v === value}, t)));
+}
+function field(label, input, id) { input.id = id; return el("div", {}, el("label", {htmlFor:id}, label), input); }
+
+async function go(p, id = null) {
+  if (dirty && !confirm("You have changes to the script that are not saved. Leave them?")) return;
+  dirty = false; page = p; current = id; data = null; say(""); clearTimeout(timer);
+  const mine = ++ticket;
+  document.querySelectorAll("header [data-page]").forEach(b => b.dataset.page === p ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  try { await ({shows:listPage, new:newPage, setup:setupPage, show:showPage})[p](mine); } catch (x) { say(x.message); }
+}
+document.querySelectorAll("header [data-page]").forEach(b => b.onclick = () => go(b.dataset.page));
+
+async function listPage(mine) {
+  const shows = await api("shows");
+  if (mine !== ticket) return;
+  main.replaceChildren(el("h2", {}, "Shows"), el("section", {className:"box"}, shows.length ? el("table", {},
+    el("thead", {}, el("tr", {}, ["Title", "Started", "Status", ""].map(t => el("th", {scope:"col"}, t)))),
+    el("tbody", {}, shows.map(s => el("tr", {}, el("td", {}, s.title), el("td", {}, s.created), el("td", {}, STATES[s.state]),
+      el("td", {}, el("button", {className:"small", onclick:() => go("show", s.id)}, "Open"))))))
+    : el("p", {}, "No shows yet. ", el("button", {className:"main", onclick:() => go("new")}, "Start one"))));
+}
+
+async function newPage(mine) {
+  const lib = await api("library");
+  if (mine !== ticket) return;
+  const title = el("input", {maxLength:120}), story = el("textarea", {rows:7});
+  const eps = el("input", {type:"number", min:1, max:12, value:1}), shots = el("input", {type:"number", min:3, max:20, value:8});
+  const shape = pick({portrait:"Vertical (Reels, TikTok, Shorts)", landscape:"Wide (YouTube)"}, "portrait", () => {});
+  const who = pick({ollama:"Ollama, on this computer", paste:"Claude, by copy and paste"}, "ollama", () => {});
+  const caps = el("input", {type:"checkbox", checked:true});
+  const ticks = lib.map(c => [c, el("input", {type:"checkbox"})]);
+  main.replaceChildren(el("h2", {}, "New show"), el("section", {className:"box"},
+    field("Title", title, "f-title"), field("Storyline", story, "f-story"),
+    el("div", {className:"row"}, field("Episodes", eps, "f-eps"), field("Shots in each episode", shots, "f-shots"), field("Shape", shape, "f-shape"), field("Script written by", who, "f-who")),
+    lib.length ? [el("label", {}, "Use characters from earlier shows"), ticks.map(([c, t]) => el("label", {className:"tick"}, t, c.name + ", " + c.look))] : null,
+    el("label", {className:"tick"}, caps, "Show captions on the video"),
+    el("div", {className:"acts"}, el("button", {className:"main", onclick:act(async () => {
+      const d = await api("shows", {title:title.value, storyline:story.value, episodes:+eps.value, shots:+shots.value, shape:shape.value,
+        captions:caps.checked, writer:who.value, library:ticks.filter(([, t]) => t.checked).map(([c]) => c.id)});
+      await go("show", d.show.id);
+    })}, "Create show"))));
+}
+
+async function setupPage(mine) {
+  const [cfg, rows] = await Promise.all([api("config"), api("doctor")]);
+  if (mine !== ticket) return;
+  const f = {
+    default_video:pick({motion:"Camera move over a still (fast)", wan:"Wan 2.2 (slow, real movement)"}, cfg.default_video, () => {}),
+    pictures:pick({comfy:"ComfyUI", test:"Test cards (to try the studio out)"}, cfg.pictures, () => {}),
+    ollama_model:el("input", {value:cfg.ollama_model}), video_url:el("input", {value:cfg.video_url, placeholder:"Blank to use this computer"}),
+    musetalk_dir:el("input", {value:cfg.musetalk_dir}), musetalk_python:el("input", {value:cfg.musetalk_python})};
+  const names = {default_video:"Video method, unless a shot says otherwise", pictures:"Pictures come from", ollama_model:"Ollama model",
+    video_url:"Cloud GPU address, for Wan only", musetalk_dir:"MuseTalk folder (optional)", musetalk_python:"MuseTalk python.exe (optional)"};
+  main.replaceChildren(el("h2", {}, "Setup"),
+    el("section", {className:"box"}, el("table", {}, el("tbody", {}, rows.map(r => el("tr", {}, el("td", {}, r.name),
+      el("td", {className:r.ok ? "good" : "bad"}, r.ok ? "Ready" : "Not ready"), el("td", {}, r.note))))),
+      el("div", {className:"acts"}, el("button", {onclick:() => go("setup")}, "Check again"))),
+    el("section", {className:"box"}, Object.keys(f).map(k => field(names[k], f[k], "c-" + k)),
+      el("div", {className:"acts"}, el("button", {className:"main", onclick:act(async () => {
+        await api("config", Object.fromEntries(Object.entries(f).map(([k, n]) => [k, n.value.trim()])));
+        await go("setup");
+      })}, "Save settings"))));
+}
+
+const running = () => ["waiting", "working"].includes(data.job.state);
+const src = f => `/files/${current}/${f}?v=${data.files[f]}`;
+
+async function showPage(mine) {
+  if (!voices.length) voices = await api("voices");
+  const d = await api("shows/" + current);
+  if (mine !== ticket) return;
+  data = d; draw(); poll(mine);
+}
+function poll(mine) {
+  clearTimeout(timer);
+  timer = setTimeout(async () => {
+    try {
+      const d = await api("shows/" + current);
+      if (mine !== ticket) return;
+      const was = JSON.stringify([data.job.state, data.files, data.show]), now = JSON.stringify([d.job.state, d.files, d.show]);
+      if (!dirty && was !== now) { data = d; draw(); }
+      else { data.job = d.job; drawJob(); }
+    } catch (x) { if (mine === ticket) say(x.message); }
+    if (mine === ticket) poll(mine);
+  }, 2500);
+}
+async function send(action, body = {}) {
+  await api(`shows/${current}/${action}`, body);
+  dirty = false; await showPage(ticket);
+}
+function touch() { dirty = true; document.querySelectorAll(".unsaved").forEach(n => n.hidden = false); }
+
+function drawJob() {
+  const box = document.getElementById("job"); if (!box) return;
+  const j = data.job, old = box.querySelector("pre"), stay = old && old.scrollTop + old.clientHeight < old.scrollHeight - 5 ? old.scrollTop : null;
+  const log = j.log.length ? el("pre", {tabIndex:0, "aria-label":"Progress"}, j.log.join("\n")) : null;
+  box.replaceChildren(el("strong", {className:j.state === "failed" ? "bad" : ""}, STATES[j.state]), j.error ? el("p", {className:"bad"}, j.error) : "", log || "");
+  if (log) log.scrollTop = stay ?? log.scrollHeight;
+}
+
+function draw() {
+  const s = data.show, t = s.script, busy = running(), y = scrollY;
+  const playing = [...document.querySelectorAll("video")].find(v => !v.paused);
+  if (playing) { drawJob(); return; }
+  const parts = [el("h2", {}, s.title), el("section", {className:"box"}, el("div", {id:"job", "aria-live":"polite"}),
+    el("div", {className:"acts"},
+      busy && el("button", {onclick:act(() => send("cancel"))}, "Stop"),
+      !busy && t && !s.approved && el("button", {className:"main", onclick:act(async () => { if (dirty) await api(`shows/${current}/script`, {script:t}); await send("approve"); })}, "Approve script"),
+      !busy && t && s.approved && el("button", {onclick:act(() => send("portraits"))}, "Make portraits only"),
+      !busy && t && s.approved && el("button", {className:"main", onclick:act(() => send("produce"))}, "Produce all episodes"),
+      !busy && el("button", {onclick:act(async () => { if (!t || confirm("Write a new script with Ollama? It replaces this one.")) await send("write"); })}, t ? "Rewrite with Ollama" : "Write with Ollama")),
+    el("p", {className:"dim"}, "Files are in " + data.folder))];
+
+  if (!busy && !s.approved) {
+    const text = el("textarea", {rows:4, id:"paste"});
+    parts.push(el("section", {className:"box"}, el("details", {open:!t}, el("summary", {}, "Write the script with Claude"),
+      el("p", {}, "Copy the instructions, paste them into the Claude app, then paste Claude's reply here."),
+      el("button", {onclick:act(async e => { const b = e.currentTarget; await navigator.clipboard.writeText((await api(`shows/${current}/prompt`)).prompt); b.textContent = "Copied"; })}, "Copy instructions"),
+      el("label", {htmlFor:"paste"}, "Claude's reply"), text,
+      el("div", {className:"acts"}, el("button", {onclick:act(() => send("paste", {text:text.value}))}, "Use this script")))));
+  }
+  if (t) { parts.push(cast(t, busy)); for (const ep of t.episodes) parts.push(episode(ep, t, busy)); }
+  main.replaceChildren(...parts); drawJob(); scrollTo(0, y);
+}
+
+function cast(t, busy) {
+  const area = (o, k, rows, label) => el("textarea", {rows, value:o[k], disabled:busy, "aria-label":label, oninput:e => { o[k] = e.target.value; touch(); }});
+  return el("section", {className:"box"}, el("h3", {}, "Look and characters"),
+    el("label", {htmlFor:"style"}, "Visual style for every picture"), el("input", {id:"style", value:t.style, disabled:busy, oninput:e => { t.style = e.target.value; touch(); }}),
+    el("h3", {}, "Characters"),
+    el("div", {className:"cast"}, t.characters.map(c => { const f = `cast/${c.id}.png`; return el("div", {},
+      data.files[f] && el("img", {src:src(f), alt:"Portrait of " + c.name}), el("strong", {}, c.name),
+      area(c, "look", 4, `How ${c.name} looks`),
+      (() => { const v = pick(Object.fromEntries(voices.map(v => [v, v])), c.voice, x => { c.voice = x; touch(); }, `Voice for ${c.name}`); v.disabled = busy; return v; })(),
+      data.files[f] && !busy && data.show.approved && el("div", {className:"acts"},
+        !c.library && el("button", {className:"small", onclick:act(() => send("redo", {character:c.id}))}, "New portrait"),
+        el("button", {className:"small", onclick:act(async e => { const b = e.currentTarget; await api(`shows/${current}/library`, {character:c.id}); b.textContent = "Saved"; })}, "Save to library"))); })),
+    saveBar(t, busy));
+}
+function saveBar(t, busy) {
+  return el("div", {className:"acts"}, el("button", {disabled:busy, onclick:act(() => send("script", {script:t}))}, "Save script changes"),
+    el("span", {className:"bad unsaved", hidden:!dirty}, "Not saved yet. Saving means approving the script again."));
+}
+function episode(ep, t, busy) {
+  const dir = `ep${String(ep.number).padStart(2, "0")}`, film = `${dir}/episode.mp4`;
+  const people = Object.fromEntries(t.characters.map(c => [c.id, c.name]));
+  const area = (o, k, label) => el("textarea", {rows:3, value:o[k], disabled:busy, "aria-label":label, oninput:e => { o[k] = e.target.value; touch(); }});
+  const choose = (o, k, options, label) => { const n = pick(options, o[k], v => { o[k] = v; touch(); }, label); n.disabled = busy; return n; };
+  return el("section", {className:"box"}, el("h3", {}, `Episode ${ep.number}: ${ep.title}`),
+    data.files[film] && el("video", {src:src(film), controls:true, preload:"metadata", poster:data.files[`${dir}/s01/still.png`] ? src(`${dir}/s01/still.png`) : ""}),
+    data.files[film] && el("p", {}, el("a", {href:src(film), download:`${current}-${dir}.mp4`}, "Download video"), "  ", el("a", {href:src(`${dir}/episode.srt`), download:`${current}-${dir}.srt`}, "Download captions")),
+    !busy && data.show.approved && el("button", {onclick:act(() => send("produce", {episodes:[ep.number]}))}, "Produce this episode"),
+    el("div", {className:"scroll", tabIndex:0, role:"region", "aria-label":`Shots in episode ${ep.number}`}, el("table", {className:"shots"},
+      el("thead", {}, el("tr", {}, ["Shot", "What we see", "Place and light", "Camera", "Who speaks, and the line", "Video"].map(h => el("th", {scope:"col"}, h)))),
+      el("tbody", {}, ep.shots.map(s => { const f = `${dir}/${s.id}/still.png`, n = `shot ${s.id}`; return el("tr", {},
+        el("td", {}, data.files[f] && el("img", {src:src(f), alt:`Picture for ${n}`}), s.id, data.files[`${dir}/${s.id}/shot.mov`] ? el("div", {className:"good"}, "Made") : "",
+          data.files[f] && !busy && data.show.approved && el("button", {className:"small", onclick:act(() => send("redo", {episode:ep.number, shot:s.id}))}, "New picture")),
+        el("td", {}, choose(s, "on_screen", {"":"Nobody", ...people}, `Who is on screen in ${n}`), area(s, "action", `Action in ${n}`)),
+        el("td", {}, area(s, "setting", `Place in ${n}`), area(s, "lighting", `Lighting in ${n}`)),
+        el("td", {}, area(s, "camera", `Framing in ${n}`), choose(s, "move", MOVES, `Camera move in ${n}`)),
+        el("td", {}, choose(s, "speaker", {"":"Nobody", narrator:"Narrator", ...people}, `Speaker in ${n}`), area(s, "line", `Line in ${n}`)),
+        el("td", {}, choose(s, "video", {"":"Usual method", motion:"Camera move", wan:"Wan 2.2"}, `Video method for ${n}`),
+          el("label", {className:"tick"}, el("input", {type:"checkbox", checked:s.lipsync, disabled:busy, onchange:e => { s.lipsync = e.target.checked; touch(); }}), "Lip sync"))); })))),
+    saveBar(t, busy));
+}
+addEventListener("beforeunload", e => { if (dirty) e.preventDefault(); });
+go("shows");
+</script>
+</body>
+</html>
