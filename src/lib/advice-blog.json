@@ -1,5 +1,88 @@
 [
   {
+    "slug": "the-caller-says-your-money-is-at-risk",
+    "topic": "salary",
+    "title": "The caller says your money is at risk",
+    "seoTitle": "The caller says your money is at risk",
+    "description": "I'd end that call and contact the bank myself. There may really be a problem with the account, but I don't know who's on the phone, so I wouldn't do what they tell me.",
+    "takeaway": "I'd end that call and contact the bank myself. There may really be a problem with the account, but I don't know who's on the phone, so I wouldn't do what they tell me.",
+    "sharePrompt": "Share this with someone who handles the household banking.",
+    "image": "/images/blog/bank-impersonation-call.jpg",
+    "imageFit": "contain",
+    "alt": "A Black woman using a smartphone in a kitchen",
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Somebody calls and says there's a problem with your bank account. You're at work, trying to finish something, and now you're wondering whether your salary is still there. The person sounds helpful. They say they can deal with it while you're on the phone."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I'd end that call and contact the bank myself. There may really be a problem with the account, but I don't know who's on the phone, so I wouldn't do what they tell me."
+      },
+      {
+        "kind": "paragraph",
+        "text": "That's hard to do when you're frightened for the money. Maybe there's a school payment due, or you've only just put back what you used last month. When somebody tells you it could all be gone by lunchtime, you'll want to do whatever they say will stop it, and a scammer is counting on that."
+      },
+      {
+        "kind": "paragraph",
+        "text": "You're right to be worried. You still don't know that the person on the phone works at the bank."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Jamaica National's warning about fraudulent calls explains that scammers can change the number that shows up on your phone, so it can look like the bank is calling. They may also know some of your personal details already. So even if the number looks right and they know your name, I wouldn't trust them with anything about the account. [JN Group's warning about bank-impersonation calls](https://www.jngroup.com/when-the-call-sounds-legit-but-isnt/)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "You don't have to stay on the line until you can prove somebody is lying. Hang up, find the bank's number yourself and call. If there's a real problem, the bank can tell you about it and you can sort it out with them."
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Bank of Jamaica has told customers with concerns to call the number on the back of their card or use the contact details on the bank's official website. Its warning also says not to share a one-time password or online banking login with anyone. [Bank of Jamaica's customer guidance](https://boj.org.jm/bank-of-jamaica-statement-on-cyber-incident-at-jets-limited/)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "A one-time password, or OTP, is the code the bank sends you to confirm that it's you logging in or making a payment. When the code comes in while you're on the phone, it can make the caller seem genuine, because the message looks like it's from the bank. But it may have been sent because the caller is trying to use your account or card at that moment, and the code is what they're missing."
+      },
+      {
+        "kind": "paragraph",
+        "text": "NCB's explanation of its online-card checks describes codes used to confirm certain purchases. It tells customers those codes should never be shared. If one comes in and you weren't buying anything, don't read it out to anybody, and tell the bank about it when you call. [NCB's explanation of one-time passcodes](https://www.jncb.com/about-us/news/ncb-strengthens-online-card-security-with-one-time-passcode-protection/)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "I wouldn't give the caller part of what they ask for just to see what they do with it. And if they've been polite and patient with me, I'd still hang up. It can feel rude to cut somebody off in the middle of a sentence, but if it really was the bank, they'll understand why you called back."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I'd talk about this at home before a call like that ever comes. If your partner has already told you they'd rather you hang up and check, it's easier to do it. Tell your parents too, especially if they're the type who won't call you at work because they don't want to bother you."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Some callers want more than a code. A November 24 Jamaica Observer report on NCB's fraud warning described impostors asking customers to join video calls and share their screens. NCB said it doesn't ask customers to share their screens or give remote access to their devices for banking transactions. If you share your screen, the caller can see what you see, including your banking app and any code that pops up. [The reported NCB warning](https://www.jamaicaobserver.com/2026/11/24/ncb-urges-customers-run-di-check-help-fight-fraud/)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "If you've already done something the caller told you to do, tell the bank right away. You may feel embarrassed and want to work out first whether you've really caused a problem. Leave that for the bank to figure out, and make the call."
+      },
+      {
+        "kind": "paragraph",
+        "text": "Tell them exactly what happened, even the part you'd rather leave out. If you read out a code, say so. If you let the person into your phone, the bank needs to know that too, because it may have to do something different about it. JN's guidance says to contact your bank immediately through an official channel if you've shared information or acted on a suspicious call. [JN's guidance after a suspicious call](https://www.jngroup.com/when-the-call-sounds-legit-but-isnt/)"
+      },
+      {
+        "kind": "paragraph",
+        "text": "Sometimes it's your mother or your partner who got the call, and they're telling you about it afterwards. Let them finish. If the first thing you say is that anybody could see it was a scam, they may stop talking before they get to the part about the code. Help them call the bank first. You can talk about the next call another day."
+      },
+      {
+        "kind": "paragraph",
+        "text": "While the bank is looking into it, I wouldn't promise that money to anybody. You may not know yet when you'll be able to use the account, or whether you'll get back anything that was taken, so ask the bank what's happening in your case. If the light bill or the rent is going to be late because of it, let them know before the due date."
+      },
+      {
+        "kind": "paragraph",
+        "text": "I'd save the bank's number in my phone today, copied from the back of the card. Then if somebody calls while you're at work and says your money is at risk, you can hang up and call the bank before you go back to what you were doing."
+      }
+    ],
+    "sources": []
+  },
+  {
     "slug": "you-paid-once-why-two-charges",
     "topic": "salary",
     "title": "You paid once. Why are there two charges?",
